@@ -1,0 +1,7 @@
+config MODULE_EMMC
+	bool "Enable eMMC FAT filesystem shell module"
+	default n
+	depends on SHELL && FILE_SYSTEM && FAT_FILESYSTEM_ELM
+	help
+	  Enable the emmc shell commands (ls, cat, echo, mkdir, rm) on the
+	  FAT filesystem mounted at /EMMC:.

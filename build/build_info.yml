@@ -1,0 +1,75 @@
+cmake:
+  application:
+    configuration-dir: '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample'
+    source-dir: '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample'
+  board:
+    name: 'zynqmp_apu'
+    path:
+     - '/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu'
+    qualifiers: 'zynqmp_apu/smp'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/ubuntu/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts'
+     - 'modules/axidma/axidma.overlay'
+     - 'modules/net/net.overlay'
+     - 'modules/uart1/uart1.overlay'
+     - 'modules/emmc/emmc.overlay'
+     - 'modules/spi_flash/spi_flash.overlay'
+    include-dirs:
+     - '/home/ubuntu/zephyrproject/modules/hal/atmel/include'
+     - '/home/ubuntu/zephyrproject/modules/hal/microchip/dts'
+     - '/home/ubuntu/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/include'
+     - '/home/ubuntu/zephyrproject/zephyr/include'
+     - '/home/ubuntu/zephyrproject/zephyr/include/zephyr'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/common'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/vendor'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/rx'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/x86'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/xtensa'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/sparc'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/riscv'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/posix'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/arm64'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/arm'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/arc'
+     - '/home/ubuntu/zephyrproject/zephyr/dts'
+    user-files:
+     - 'modules/axidma/axidma.overlay'
+     - 'modules/net/net.overlay'
+     - 'modules/uart1/uart1.overlay'
+     - 'modules/emmc/emmc.overlay'
+     - 'modules/spi_flash/spi_flash.overlay'
+  images:
+   - name: 'tfa'
+     source-dir: '/home/ubuntu/zephyrproject/modules/tee/tf-a/trusted-firmware-a'
+  kconfig:
+    files:
+     - '/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp_defconfig'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/prj.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/axidma/axidma.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/uart1/uart1.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/emmc/emmc.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/spi_flash/spi_flash.conf'
+    user-files:
+     - 'prj.conf'
+     - 'modules/axidma/axidma.conf'
+     - 'modules/net/net.conf'
+     - 'modules/uart1/uart1.conf'
+     - 'modules/emmc/emmc.conf'
+     - 'modules/spi_flash/spi_flash.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/ubuntu/zephyrproject/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.3.0'
+    zephyr-base: '/home/ubuntu/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/ubuntu/work/zephyr/zephyr/.venv/bin/west build -b zynqmp_apu/zynqmp_apu/smp -p always -- -DDTC_OVERLAY_FILE=modules/axidma/axidma.overlay;modules/net/net.overlay;modules/uart1/uart1.overlay;modules/emmc/emmc.overlay -DCONF_FILE=prj.conf;modules/axidma/axidma.conf;modules/net/net.conf;modules/uart1/uart1.conf;modules/emmc/emmc.conf'
+  topdir: '/home/ubuntu/zephyrproject'
+  version: '1.5.0'

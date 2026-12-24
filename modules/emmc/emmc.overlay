@@ -1,0 +1,60 @@
+/*
+ * eMMC/FAT filesystem definition on ZynqMP SDHCI1 (0xff170000).
+ *
+ * The backing store is the SD/eMMC card attached to sdhci1 via the MMC disk
+ * driver (disk-name "EMMC"). FATFS volume name must match disk-name, so the
+ * mount point is "/EMMC:".
+ */
+/ {
+	sdhci_ref_clk: sdhci_ref_clk {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		/* From pcw.dtsi &sdhci1: 0xb2cbcae = xlnx,sdio-clk-freq-hz */
+		clock-frequency = <187481262>;
+	};
+
+	/* Card partition table: define filesystem region offset/size (bytes).
+	 * reg = <offset_hi offset_lo size_hi size_lo>.
+	 * Adjust to relocate/resize the filesystem anywhere on the card.
+	 */
+	/* eMMC card region (offset/size in bytes). Not an MTD flash partition:
+	 * do not use "fixed-partitions" compatible, otherwise CONFIG_FLASH_MAP
+	 * would try to bind it to a flash device and fail linking.
+	 */
+	card_partitions {
+		#address-cells = <2>;
+		#size-cells = <2>;
+
+		emmc_part: partition@0 {
+			label = "emmc-fat";
+			reg = <0x0 0x0 0x0 0xC00000>;  /* 12 MiB */
+		};
+	};
+
+	fstab {
+		compatible = "zephyr,fstab";
+		emmcfs: emmcfs {
+			compatible = "zephyr,fstab,fatfs";
+			disk-access;
+			mount-point = "/EMMC:";
+		};
+	};
+};
+
+&amba {
+	sdhci1: mmc@ff170000 {
+		compatible = "xlnx,versal-8.9a";
+		reg = <0x0 0xff170000 0x0 0x10000>;
+		interrupts = <0x0 0x31 0x4 0xa0>;  /* GIC SPI 49, level-high */
+		clocks = <&sdhci_ref_clk>;
+		power-delay-ms = <100>;
+		status = "okay";
+
+		mmc {
+			compatible = "zephyr,mmc-disk";
+			bus-width = <8>;
+			disk-name = "EMMC";
+			partition = <&emmc_part>;
+		};
+	};
+};

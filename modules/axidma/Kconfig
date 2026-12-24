@@ -1,0 +1,6 @@
+config MODULE_AXIDMA
+	bool "Enable AXI DMA shell module"
+	default n
+	depends on SHELL && DMA && DMA_XILINX_AXI_DMA
+	help
+	  Enable the axidma shell commands: speed_test, validate_data and help.

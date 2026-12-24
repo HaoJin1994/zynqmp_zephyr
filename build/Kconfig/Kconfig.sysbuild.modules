@@ -1,0 +1,51 @@
+config ZEPHYR_CMSIS_MODULE
+   bool
+   default y
+config ZEPHYR_CMSIS_DSP_MODULE
+   bool
+   default y
+config ZEPHYR_CMSIS_NN_MODULE
+   bool
+   default y
+config ZEPHYR_FATFS_MODULE
+   bool
+   default y
+config ZEPHYR_ADI_MODULE
+   bool
+   default y
+config ZEPHYR_HAL_AMBIQ_MODULE
+   bool
+   default y
+config ZEPHYR_ATMEL_MODULE
+   bool
+   default y
+config ZEPHYR_HAL_ESPRESSIF_MODULE
+   bool
+   default y
+config ZEPHYR_HAL_ETHOS_U_MODULE
+   bool
+   default y
+config ZEPHYR_HAL_INTEL_MODULE
+   bool
+   default y
+config ZEPHYR_MICROCHIP_MODULE
+   bool
+   default y
+config ZEPHYR_NUVOTON_MODULE
+   bool
+   default y
+config ZEPHYR_OPENISA_MODULE
+   bool
+   default y
+config ZEPHYR_QUICKLOGIC_MODULE
+   bool
+   default y
+config ZEPHYR_LITTLEFS_MODULE
+   bool
+   default y
+config ZEPHYR_MCUBOOT_MODULE
+   bool
+   default y
+config ZEPHYR_TRUSTED_FIRMWARE_A_MODULE
+   bool
+   default y

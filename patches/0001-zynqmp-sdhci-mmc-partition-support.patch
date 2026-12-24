@@ -1,0 +1,231 @@
+diff --git a/drivers/disk/mmc_subsys.c b/drivers/disk/mmc_subsys.c
+index b8e81cd528f..3ee9d6c9ab7 100644
+--- a/drivers/disk/mmc_subsys.c
++++ b/drivers/disk/mmc_subsys.c
+@@ -22,6 +22,8 @@ enum sd_status {
+ struct mmc_config {
+ 	const struct device *host_controller;
+ 	uint8_t bus_width;
++	uint32_t start_sector;
++	uint32_t sector_count; /* 0 means whole card */
+ };
+ 
+ struct mmc_data {
+@@ -59,30 +61,57 @@ static int disk_mmc_access_status(struct disk_info *disk)
+ 	}
+ }
+ 
++/* Number of sectors visible through this disk interface:
++ * cfg->sector_count == 0 means from start_sector to end of card.
++ */
++static uint32_t mmc_sector_count(const struct sd_card *card, const struct mmc_config *cfg)
++{
++	uint32_t avail = (card->block_count > cfg->start_sector) ?
++		(card->block_count - cfg->start_sector) : 0U;
++
++	if (cfg->sector_count == 0U || cfg->sector_count > avail) {
++		return avail;
++	}
++	return cfg->sector_count;
++}
++
+ static int disk_mmc_access_read(struct disk_info *disk, uint8_t *buf,
+ 				 uint32_t sector, uint32_t count)
+ {
+ 	const struct device *dev = disk->dev;
++	const struct mmc_config *cfg = dev->config;
+ 	struct mmc_data *data = dev->data;
+ 
+-	return mmc_read_blocks(&data->card, buf, sector, count);
++	if (sector + count > mmc_sector_count(&data->card, cfg)) {
++		return -EINVAL;
++	}
++	return mmc_read_blocks(&data->card, buf, cfg->start_sector + sector, count);
+ }
+ 
+ static int disk_mmc_access_write(struct disk_info *disk, const uint8_t *buf,
+ 				 uint32_t sector, uint32_t count)
+ {
+ 	const struct device *dev = disk->dev;
++	const struct mmc_config *cfg = dev->config;
+ 	struct mmc_data *data = dev->data;
+ 
+-	return mmc_write_blocks(&data->card, buf, sector, count);
++	if (sector + count > mmc_sector_count(&data->card, cfg)) {
++		return -EINVAL;
++	}
++	return mmc_write_blocks(&data->card, buf, cfg->start_sector + sector, count);
+ }
+ 
+ static int disk_mmc_access_ioctl(struct disk_info *disk, uint8_t cmd, void *buf)
+ {
+ 	const struct device *dev = disk->dev;
++	const struct mmc_config *cfg = dev->config;
+ 	struct mmc_data *data = dev->data;
++	int ret;
+ 
+ 	switch (cmd) {
++	case DISK_IOCTL_GET_SECTOR_COUNT:
++		(*(uint32_t *)buf) = mmc_sector_count(&data->card, cfg);
++		return 0;
+ 	case DISK_IOCTL_CTRL_INIT:
+ 		return disk_mmc_access_init(disk);
+ 	case DISK_IOCTL_CTRL_DEINIT:
+@@ -118,10 +147,20 @@ static int disk_mmc_init(const struct device *dev)
+ 	return disk_access_register(data->disk_info);
+ }
+ 
++/* Optional fixed-partition phandle: reg = <offset size> in bytes, card sectors are 512 B */
++#define MMC_HAS_PARTITION(n) DT_INST_NODE_HAS_PROP(n, partition)
++#define MMC_PARTITION(n) DT_PHANDLE_BY_IDX(DT_DRV_INST(n), partition, 0)
++#define MMC_START_SECTOR(n) \
++	COND_CODE_1(MMC_HAS_PARTITION(n), (DT_REG_ADDR(MMC_PARTITION(n)) / 512), (0U))
++#define MMC_SECTOR_COUNT(n) \
++	COND_CODE_1(MMC_HAS_PARTITION(n), (DT_REG_SIZE(MMC_PARTITION(n)) / 512), (0U))
++
+ #define DISK_ACCESS_MMC_INIT(n)						\
+ 	static const struct mmc_config mmc_config_##n = {			\
+ 		.host_controller = DEVICE_DT_GET(DT_INST_PARENT(n)),		\
+ 		.bus_width = DT_INST_PROP(n, bus_width),			\
++		.start_sector = MMC_START_SECTOR(n),				\
++		.sector_count = MMC_SECTOR_COUNT(n),				\
+ 	};									\
+ 										\
+ 	static struct disk_info mmc_disk_##n = {				\
+diff --git a/drivers/sdhc/xlnx_sdhc.c b/drivers/sdhc/xlnx_sdhc.c
+index 03860f3892c..015a8ad5fab 100644
+--- a/drivers/sdhc/xlnx_sdhc.c
++++ b/drivers/sdhc/xlnx_sdhc.c
+@@ -22,6 +22,19 @@ LOG_MODULE_REGISTER(xlnx_sdhc, CONFIG_SD_LOG_LEVEL);
+ 
+ #define CHECK_BITS(b) ((uint64_t)1 << (b))
+ 
++/* ZynqMP SDHCI1 is on a 32-bit APB/AXI bridge: 64-bit MMIO accesses hang.
++ * Split them into two 32-bit accesses (SDHCI spec registers are 32-bit wide).
++ */
++#define XLNX_SDHC_READ64(reg_ptr) \
++	((uint64_t)sys_read32((uintptr_t)(reg_ptr)) | \
++	 ((uint64_t)sys_read32((uintptr_t)(reg_ptr) + 4) << 32))
++
++#define XLNX_SDHC_WRITE64(reg_ptr, val) \
++	do { \
++		sys_write32((uint32_t)(val), (uintptr_t)(reg_ptr)); \
++		sys_write32((uint32_t)((val) >> 32), (uintptr_t)(reg_ptr) + 4); \
++	} while (false)
++
+ #define XLNX_SDHC_SLOT_TYPE(dev) \
+ 	((((struct sd_data *)dev->data)->props.host_caps.slot_type != 0) ? \
+ 	 XLNX_SDHC_EMMC_SLOT : XLNX_SDHC_SD_SLOT)
+@@ -36,8 +49,8 @@ typedef struct {
+ 	uint16_t attribute;
+ 	/**< Length of current dma transfer max 64kb */
+ 	uint16_t length;
+-	/**< source/destination address for current dma transfer */
+-	uint64_t address;
++	/**< source/destination address for current dma transfer (32-bit ADMA2) */
++	uint32_t address;
+ } __packed adma2_descriptor;
+ 
+ /**
+@@ -215,7 +228,8 @@ static int xlnx_sdhc_setup_adma(const struct device *dev, const struct sdhc_data
+ 	dev_data->adma2_descrtbl[adma_table - 1U].length =
+ 		((data->blocks * data->block_size) - (descnum * XLNX_SDHC_DESC_MAX_LENGTH));
+ 
+-	reg->adma_sys_addr = ((uintptr_t)&(dev_data->adma2_descrtbl[0]) & ~(uintptr_t)0x0);
++	sys_write32((uint32_t)(uintptr_t)&(dev_data->adma2_descrtbl[0]),
++		    (uintptr_t)&reg->adma_sys_addr);
+ 
+ 	(void)sys_cache_data_flush_range((void *)dev_data->adma2_descrtbl,
+ 					sizeof(adma2_descriptor) * adma_table);
+@@ -563,16 +577,18 @@ static int xlnx_sdhc_host_props(const struct device *dev, struct sdhc_host_props
+ 	const struct xlnx_sdhc_config *config = dev->config;
+ 	const volatile struct reg_base *reg = (struct reg_base *)DEVICE_MMIO_GET(dev);
+ 	struct sd_data *dev_data = dev->data;
+-	const uint64_t cap = reg->capabilities;
+-	const uint64_t current = reg->max_current_cap;
++	const uint64_t cap = XLNX_SDHC_READ64(&reg->capabilities);
++	const uint64_t current = XLNX_SDHC_READ64(&reg->max_current_cap);
+ 
+-	props->f_max = SD_CLOCK_208MHZ;
++	/* ZynqMP SDIO1 (ref clk 187.5 MHz, no UHS tap-delay/PHY setup):
++	 * limit to 25 MHz / 3.3V default speed until data path is verified.
++	 */
++	props->f_max = SD_CLOCK_25MHZ;
+ 	props->f_min = SDMMC_CLOCK_400KHZ;
+ 
+ 	props->power_delay = config->powerdelay;
+ 
+-	props->host_caps.vol_180_support = XLNX_SDHC_GET_HOST_PROP_BIT(cap,
+-			XLNX_SDHC_1P8_VOL_SUPPORT);
++	props->host_caps.vol_180_support = 0;
+ 	props->host_caps.vol_300_support = XLNX_SDHC_GET_HOST_PROP_BIT(cap,
+ 			XLNX_SDHC_3P0_VOL_SUPPORT);
+ 	props->host_caps.vol_330_support = XLNX_SDHC_GET_HOST_PROP_BIT(cap,
+@@ -1196,8 +1212,8 @@ static int xlnx_sdhc_host_reset(const struct device *dev)
+ 	/* Data line time out interval */
+ 	reg->timeout_ctrl = XLNX_SDHC_DAT_LINE_TIMEOUT;
+ 
+-	/* Select ADMA2 */
+-	reg->host_ctrl1 = XLNX_SDHC_ADMA2_64;
++	/* Select 32-bit ADMA2 (ZynqMP UG1085 requirement) */
++	reg->host_ctrl1 = XLNX_SDHC_ADMA2_32;
+ 
+ 	reg->block_size = XLNX_SDHC_BLK_SIZE_512;
+ 
+diff --git a/drivers/sdhc/xlnx_sdhc.h b/drivers/sdhc/xlnx_sdhc.h
+index 546da1c7f7d..50bcedc2902 100644
+--- a/drivers/sdhc/xlnx_sdhc.h
++++ b/drivers/sdhc/xlnx_sdhc.h
+@@ -23,6 +23,8 @@
+ 
+ /* Bit map and constant values for ADMA2 Configuration */
+ #define XLNX_SDHC_ADMA2_64		0x18U
++/* ZynqMP (UG1085) requires 32-bit ADMA2 mode: 8-byte descriptors */
++#define XLNX_SDHC_ADMA2_32		0x10U
+ #define XLNX_SDHC_DESC_MAX_LENGTH	65536U
+ 
+ /* Bit map for present stage register */
+diff --git a/dts/bindings/sd/zephyr,mmc-disk.yaml b/dts/bindings/sd/zephyr,mmc-disk.yaml
+index 164af1159a4..66ebdf838e5 100644
+--- a/dts/bindings/sd/zephyr,mmc-disk.yaml
++++ b/dts/bindings/sd/zephyr,mmc-disk.yaml
+@@ -27,3 +27,11 @@ properties:
+     required: true
+     description: |
+       Disk name.
++
++  partition:
++    type: phandle
++    description: |
++      Optional fixed partition (offset/size in bytes) that defines the region
++      of the card exposed through this disk interface. If omitted, the whole
++      card is exposed. Allows placing the filesystem at any offset/size from
++      the devicetree.
+diff --git a/subsys/fs/fat_fs.c b/subsys/fs/fat_fs.c
+index 76ab9bb7192..5ebaece73e2 100644
+--- a/subsys/fs/fat_fs.c
++++ b/subsys/fs/fat_fs.c
+@@ -397,9 +397,23 @@ static int fatfs_closedir(struct fs_dir_t *zdp)
+ static int fatfs_stat(struct fs_mount_t *mountp,
+ 		      const char *path, struct fs_dirent *entry)
+ {
++	const char *rel = path + mountp->mountp_len;
+ 	FRESULT res;
+ 	FILINFO fno;
+ 
++	/* ELM FatFs f_stat() cannot stat the volume root: get_ldnumber() strips
++	 * the drive prefix ("EMMC:") leaving an empty path, and f_stat() rejects
++	 * it with FR_INVALID_NAME (-ENOENT). Report the mount point root as a
++	 * directory so VFS callers such as "fs cd /EMMC:" work, consistent with
++	 * littlefs/ext2.
++	 */
++	if (rel[0] == '\0' || (rel[0] == '/' && rel[1] == '\0')) {
++		entry->type = FS_DIR_ENTRY_DIR;
++		entry->name[0] = '\0';
++		entry->size = 0;
++		return 0;
++	}
++
+ 	res = f_stat(translate_path(path), &fno);
+ 	if (res == FR_OK) {
+ 		entry->type = ((fno.fattrib & AM_DIR) ?

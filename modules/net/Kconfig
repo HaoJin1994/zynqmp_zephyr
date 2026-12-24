@@ -1,0 +1,6 @@
+config MODULE_NET
+	bool "Enable network shell test module"
+	default n
+	depends on NETWORKING && NET_SOCKETS && SHELL
+	help
+	  Enable the nettest shell commands for IPv4 UDP/TCP loopback tests.

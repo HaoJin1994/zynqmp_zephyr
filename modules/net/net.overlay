@@ -1,0 +1,82 @@
+#include <zephyr/dt-bindings/ethernet/xlnx_gem.h>
+
+/*
+ * ZCU106 board configuration:
+ *   - GEM3 controller at 0xff0e0000
+ *   - GEM3 ref clock control register at 0xff5e005c (CRL_APB.GEM3_REF_CTRL)
+ *   - TI DP83867 PHY at MDIO address 0xc, RGMII with internal delays
+ *
+ * This mirrors the Linux device tree:
+ *   &gem3 {
+ *       phy-handle = <&phy0>;
+ *       phy-mode = "rgmii-id";
+ *       phy0: ethernet-phy@c {
+ *           compatible = "ethernet-phy-id2000.a231";
+ *           ti,rx-internal-delay = <0x8>;
+ *           ti,tx-internal-delay = <0xa>;
+ *           ti,dp83867-rxctrl-strap-quirk;
+ *       };
+ *   };
+ *
+ * Notes:
+ *   - Zephyr DP83867 binding uses compatible "ti,dp83867" and requires
+ *     "ti,interface-type" (Linux uses "phy-mode" instead).
+ *   - The PHY reset is driven by a TCA6416 I2C GPIO expander on the board.
+ *     Zephyr has no TCA6416 GPIO driver in this tree, so reset-gpios is
+ *     omitted here; the DP83867 performs an internal power-on reset.
+ */
+&amba {
+	gem3: ethernet@ff0e0000 {
+		compatible = "xlnx,gem-controller";
+		/* GEM3 register space is 0x10000 per system-top.dts; second
+		 * entry is CRL_APB.GEM3_REF_CTRL (clock control).
+		 */
+		reg = <0x0 0xff0e0000 0x0 0x10000>,
+		      <0x0 0xff5e005c 0x0 0x4>;
+		status = "okay";
+
+		gem3_mac: ethernet {
+			compatible = "xlnx,gem";
+			status = "okay";
+			/* GEM3: GIC SPI 63 (q0), 64 (q1) */
+			interrupts = <0 63 4 0xa0>, <0 64 4 0xa0>;
+			interrupt-names = "irq_0", "irq_1";
+			clock-frequency = <1500000000>;
+			amba-ahb-burst-length = <XLNX_GEM_AMBA_AHB_BURST_INCR16>;
+			hw-rx-buffer-size = <XLNX_GEM_HW_RX_BUFFER_SIZE_8KB>;
+			hw-rx-buffer-offset = <0>;
+			hw-tx-buffer-size-full;
+	
+			rx-buffer-descriptors = <128>;
+			tx-buffer-descriptors = <128>;
+			rx-buffer-size = <1536>;
+			tx-buffer-size = <1536>;
+			phy-handle = <&gem3_phy>;
+			/* Zephyr MAC binding has no "rgmii-id"; PHY internal
+			 * delays are configured by the DP83867 driver via
+			 * ti,interface-type = "rgmii-id" on the PHY node.
+			 */
+			phy-connection-type = "rgmii";
+			local-mac-address = [00 0a 35 00 00 02];
+			discard-rx-fcs;
+			unicast-hash;
+		};
+
+		gem3_mdio: mdio {
+			compatible = "xlnx,gem-mdio";
+			status = "okay";
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			gem3_phy: ethernet-phy@c {
+				compatible = "ti,dp83867";
+				reg = <0xc>;
+				status = "okay";
+				ti,interface-type = "rgmii-id";
+				ti,rx-internal-delay = <0x8>;
+				ti,tx-internal-delay = <0xa>;
+				ti,dp83867-rxctrl-strap-quirk;
+			};
+		};
+	};
+};

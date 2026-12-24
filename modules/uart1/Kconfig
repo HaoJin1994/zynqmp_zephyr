@@ -1,0 +1,7 @@
+config MODULE_UART1
+	bool "Enable UART1 shell test module"
+	default n
+	depends on SHELL && SERIAL && UART_INTERRUPT_DRIVEN
+	help
+	  Enable the uart1 shell commands for the ZynqMP PS UART1
+	  (serial@ff010000) interrupt-driven RX/TX test.

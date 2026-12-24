@@ -1,0 +1,17 @@
+/ {
+	chosen {
+		zephyr,sram = "/memory@0";
+	};
+};
+
+&amba {
+	axi_dma_0: dma@a0000000 {
+		compatible = "xlnx,axi-dma-1.00.a";
+		reg = <0x0 0xa0000000 0x0 0x10000>;
+		interrupts = <0 89 4 0xa0>, <0 90 4 0xa0>;
+		xlnx,addrwidth = <32>;
+		#dma-cells = <1>;
+		dma-channels = <2>;
+		status = "okay";
+	};
+};
