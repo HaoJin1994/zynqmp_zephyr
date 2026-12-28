@@ -1,0 +1,57 @@
+cmake:
+  application:
+    configuration-dir: '/home/ubuntu/zephyrproject/bootloader/mcuboot/boot/zephyr'
+    source-dir: '/home/ubuntu/zephyrproject/bootloader/mcuboot/boot/zephyr'
+  board:
+    name: 'zynqmp_apu'
+    path:
+     - '/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu'
+    qualifiers: 'zynqmp_apu/smp'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/ubuntu/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/sysbuild/mcuboot.overlay'
+    include-dirs:
+     - '/home/ubuntu/zephyrproject/modules/hal/atmel/include'
+     - '/home/ubuntu/zephyrproject/modules/hal/microchip/dts'
+     - '/home/ubuntu/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/ubuntu/zephyrproject/bootloader/mcuboot/boot/zephyr/include'
+     - '/home/ubuntu/zephyrproject/zephyr/include'
+     - '/home/ubuntu/zephyrproject/zephyr/include/zephyr'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/common'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/vendor'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/rx'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/x86'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/xtensa'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/sparc'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/riscv'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/posix'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/arm64'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/arm'
+     - '/home/ubuntu/zephyrproject/zephyr/dts/arc'
+     - '/home/ubuntu/zephyrproject/zephyr/dts'
+    user-files:
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/sysbuild/mcuboot.overlay'
+  images:
+   - name: 'tfa'
+     source-dir: '/home/ubuntu/zephyrproject/modules/tee/tf-a/trusted-firmware-a'
+  kconfig:
+    extra-user-files:
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/sysbuild/mcuboot.conf'
+    files:
+     - '/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp_defconfig'
+     - '/home/ubuntu/zephyrproject/bootloader/mcuboot/boot/zephyr/prj.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/sysbuild/mcuboot.conf'
+     - '/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/zephyr/.config.sysbuild'
+    user-files:
+     - '/home/ubuntu/zephyrproject/bootloader/mcuboot/boot/zephyr/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/ubuntu/zephyrproject/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.3.0'
+    zephyr-base: '/home/ubuntu/zephyrproject/zephyr'
+version: '0.1.0'

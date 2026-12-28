@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/CMakeFiles/zcu106_sample"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/CMakeFiles/zcu106_sample.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/CMakeFiles/zcu106_sample-complete.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-build.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-configure.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-download.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-install.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-mkdir.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-patch.rule"
+		},
+		{
+			"file" : "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"zcu106_sample"
+		],
+		"name" : "zcu106_sample"
+	}
+}

@@ -10,8 +10,8 @@ CONFIGS="${CONFIGS};modules/axidma/axidma.conf"
 OVERLAYS="${OVERLAYS:+${OVERLAYS};}modules/axidma/axidma.overlay"
 
 # ota 模块
-#CONFIGS="${CONFIGS};modules/ota/ota.conf"
-#OVERLAYS="${OVERLAYS};modules/ota/ota.overlay"
+CONFIGS="${CONFIGS};modules/ota/ota.conf"
+OVERLAYS="${OVERLAYS:+${OVERLAYS};}modules/ota/ota.overlay"
 
 # sensor 模块
 #CONFIGS="${CONFIGS};modules/sensor/sensor.conf"
@@ -64,6 +64,6 @@ echo "Overlays: ${OVERLAYS}"
 echo "Configs: ${CONFIGS}"
 echo "=========================="
 
-west build -b zynqmp_apu/zynqmp_apu/smp -p always -- \
+west build -b zynqmp_apu/zynqmp_apu/smp --sysbuild -p always -- \
   -DDTC_OVERLAY_FILE="${OVERLAYS}" \
   -DCONF_FILE="${CONFIGS}"

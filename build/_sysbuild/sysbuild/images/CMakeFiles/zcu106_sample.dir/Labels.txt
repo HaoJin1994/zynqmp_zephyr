@@ -1,0 +1,13 @@
+# Target labels
+ zcu106_sample
+# Source files and their labels
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/CMakeFiles/zcu106_sample
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/CMakeFiles/zcu106_sample.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/CMakeFiles/zcu106_sample-complete.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-build.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-configure.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-download.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-install.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-mkdir.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-patch.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/_sysbuild/sysbuild/images/zcu106_sample-prefix/src/zcu106_sample-stamp/zcu106_sample-update.rule

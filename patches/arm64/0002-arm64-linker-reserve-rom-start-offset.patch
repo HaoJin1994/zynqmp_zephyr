@@ -1,0 +1,27 @@
+arm64: linker: Honor CONFIG_ROM_START_OFFSET for MCUboot images
+
+Kconfig.zephyr sets CONFIG_ROM_START_OFFSET to 0x200 when
+CONFIG_BOOTLOADER_MCUBOOT is enabled, to reserve space for the MCUboot
+image header (matching imgtool --header-size). The ARM linker script
+includes snippets-rom-start.ld to reserve this space, but the arm64
+linker script does not, so the image header overlaps the vector table.
+
+Include snippets-rom-start.ld in the arm64 linker script before the
+AARCH64 image header and exception vector table.
+
+diff --git a/include/zephyr/arch/arm64/scripts/linker.ld b/include/zephyr/arch/arm64/scripts/linker.ld
+index 3bdc19cac69..9dfab173acc 100644
+--- a/include/zephyr/arch/arm64/scripts/linker.ld
++++ b/include/zephyr/arch/arm64/scripts/linker.ld
+@@ -111,6 +111,11 @@ SECTIONS
+         z_mapped_start = .;
+ #endif
+ 
++/* Reserve CONFIG_ROM_START_OFFSET (0x200) zero bytes for the MCUboot header,
++ * matching the ARM32 linker script and imgtool --header-size.
++ */
++#include <snippets-rom-start.ld>
++
+ #ifdef CONFIG_AARCH64_IMAGE_HEADER
+         KEEP(*(.image_header))
+         KEEP(*(".image_header.*"))

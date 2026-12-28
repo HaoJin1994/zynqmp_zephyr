@@ -1,6 +1,12 @@
 / {
+	/* RAM_LOAD application executes here, clear of MCUboot (BL33) at DDR 0x0 */
+	app_ddr: memory@10000000 {
+		compatible = "mmio-sram";
+		reg = <0x0 0x10000000 0x0 0x10000000>;
+	};
+
 	chosen {
-		zephyr,sram = "/memory@0";
+		zephyr,sram = "/memory@10000000";
 	};
 };
 

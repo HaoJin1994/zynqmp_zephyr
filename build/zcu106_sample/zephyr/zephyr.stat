@@ -1,0 +1,155 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x1000118c
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          8517928 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         3
+  Size of section headers:           64 (bytes)
+  Number of section headers:         55
+  Section header string table index: 54
+
+Section Headers:
+  [Nr] Name              Type             Address           Offset
+       Size              EntSize          Flags  Link  Info  Align
+  [ 0]                   NULL             0000000000000000  00000000
+       0000000000000000  0000000000000000           0     0     0
+  [ 1] text              PROGBITS         0000000010000000  00000800
+       0000000000051000  0000000000000000  AX       0     0     2048
+  [ 2] initlevel         PROGBITS         0000000010051000  00051800
+       00000000000002f0  0000000000000000   A       0     0     8
+  [ 3] device_area       PROGBITS         00000000100512f0  00051af0
+       0000000000000798  0000000000000000   A       0     0     8
+  [ 4] sw_isr_table      PROGBITS         0000000010051a88  00052288
+       0000000000000c30  0000000000000000   A       0     0     8
+  [ 5] dma_driver_a[...] PROGBITS         00000000100526b8  00052eb8
+       0000000000000050  0000000000000000   A       0     0     8
+  [ 6] flash_driver[...] PROGBITS         0000000010052708  00052f08
+       0000000000000030  0000000000000000   A       0     0     8
+  [ 7] gpio_driver_[...] PROGBITS         0000000010052738  00052f38
+       0000000000000090  0000000000000000   A       0     0     8
+  [ 8] i2c_driver_a[...] PROGBITS         00000000100527c8  00052fc8
+       0000000000000030  0000000000000000   A       0     0     8
+  [ 9] retained_mem[...] PROGBITS         00000000100527f8  00052ff8
+       0000000000000020  0000000000000000   A       0     0     8
+  [10] clock_contro[...] PROGBITS         0000000010052818  00053018
+       0000000000000038  0000000000000000   A       0     0     8
+  [11] mdio_driver_[...] PROGBITS         0000000010052850  00053050
+       0000000000000030  0000000000000000   A       0     0     8
+  [12] sdhc_driver_[...] PROGBITS         0000000010052880  00053080
+       0000000000000048  0000000000000000   A       0     0     8
+  [13] uart_driver_[...] PROGBITS         00000000100528c8  000530c8
+       0000000000000098  0000000000000000   A       0     0     8
+  [14] ethphy_drive[...] PROGBITS         0000000010052960  00053160
+       0000000000000050  0000000000000000   A       0     0     8
+  [15] net_l3_regis[...] PROGBITS         00000000100529b0  000531b0
+       0000000000000040  0000000000000000   A       0     0     8
+  [16] net_socket_r[...] PROGBITS         00000000100529f0  000531f0
+       0000000000000018  0000000000000000   A       0     0     8
+  [17] net_socket_s[...] PROGBITS         0000000010052a08  00053208
+       0000000000000030  0000000000000000   A       0     0     8
+  [18] log_const_area    PROGBITS         0000000010052a38  00053238
+       00000000000002e0  0000000000000000   A       0     0     8
+  [19] mcumgr_handl[...] PROGBITS         0000000010052d18  00053518
+       0000000000000018  0000000000000000  WA       0     0     8
+  [20] shell_area        PROGBITS         0000000010052d30  00053530
+       0000000000000060  0000000000000000   A       0     0     8
+  [21] shell_root_c[...] PROGBITS         0000000010052d90  00053590
+       00000000000000a0  0000000000000000   A       0     0     8
+  [22] shell_subcmd[...] PROGBITS         0000000010052e30  00053630
+       0000000000000438  0000000000000000   A       0     0     8
+  [23] shell_dynami[...] PROGBITS         0000000010053268  00053a68
+       0000000000000028  0000000000000000   A       0     0     8
+  [24] tbss              NOBITS           0000000010053290  00053a90
+       000000000000000c  0000000000000000 WAT       0     0     8
+  [25] rodata            PROGBITS         0000000010053290  00053a90
+       000000000000de4f  0000000000000000   A       0     0     8
+  [26] datas             PROGBITS         0000000010061100  00061900
+       0000000000002b3c  0000000000000000  WA       0     0     64
+  [27] nocache           NOBITS           0000000010063c3c  0006443c
+       00000000000013e4  0000000000000000  WA       0     0     4
+  [28] nocache_load      NOBITS           0000000010065020  0006443c
+       0000000000000fe0  0000000000000000  WA       0     0     1
+  [29] device_states     PROGBITS         0000000010066000  00065000
+       0000000000000038  0000000000000000  WA       0     0     1
+  [30] k_mem_slab_area   PROGBITS         0000000010066038  00065038
+       00000000000001c0  0000000000000000  WA       0     0     8
+  [31] k_heap_area       PROGBITS         00000000100661f8  000651f8
+       0000000000000090  0000000000000000  WA       0     0     8
+  [32] k_mutex_area      PROGBITS         0000000010066288  00065288
+       0000000000000140  0000000000000000  WA       0     0     8
+  [33] k_msgq_area       PROGBITS         00000000100663c8  000653c8
+       0000000000000068  0000000000000000  WA       0     0     8
+  [34] k_sem_area        PROGBITS         0000000010066430  00065430
+       00000000000000f0  0000000000000000  WA       0     0     8
+  [35] k_condvar_area    PROGBITS         0000000010066520  00065520
+       0000000000000010  0000000000000000  WA       0     0     8
+  [36] net_buf_pool_area PROGBITS         0000000010066530  00065530
+       0000000000000120  0000000000000000  WA       0     0     8
+  [37] net_if_area       PROGBITS         0000000010066650  00065650
+       0000000000000118  0000000000000000  WA       0     0     8
+  [38] net_if_dev_area   PROGBITS         0000000010066768  00065768
+       0000000000000038  0000000000000000  WA       0     0     8
+  [39] net_l2_area       PROGBITS         00000000100667a0  000657a0
+       0000000000000028  0000000000000000   A       0     0     8
+  [40] bss               NOBITS           0000000010067000  000657c8
+       000000000014e8e0  0000000000000000  WA       0     0     4096
+  [41] noinit            NOBITS           00000000101b58e0  000657c8
+       00000000000486a0  0000000000000000  WA       0     0     16
+  [42] .last_ram_section NOBITS           00000000101fdf80  000657c8
+       0000000000000080  0000000000000000  WA       0     0     1
+  [43] .comment          PROGBITS         0000000000000000  000657c8
+       0000000000000020  0000000000000001  MS       0     0     1
+  [44] .debug_aranges    PROGBITS         0000000000000000  000657f0
+       000000000000bfb0  0000000000000000           0     0     16
+  [45] .debug_info       PROGBITS         0000000000000000  000717a0
+       0000000000489fd6  0000000000000000           0     0     1
+  [46] .debug_abbrev     PROGBITS         0000000000000000  004fb776
+       000000000003f5ab  0000000000000000           0     0     1
+  [47] .debug_line       PROGBITS         0000000000000000  0053ad21
+       00000000000b8ffa  0000000000000000           0     0     1
+  [48] .debug_frame      PROGBITS         0000000000000000  005f3d20
+       000000000001c850  0000000000000000           0     0     8
+  [49] .debug_str        PROGBITS         0000000000000000  00610570
+       0000000000029ac9  0000000000000001  MS       0     0     1
+  [50] .debug_loc        PROGBITS         0000000000000000  0063a039
+       000000000016ae24  0000000000000000           0     0     1
+  [51] .debug_ranges     PROGBITS         0000000000000000  007a4e60
+       000000000003c270  0000000000000000           0     0     16
+  [52] .symtab           SYMTAB           0000000000000000  007e10d0
+       00000000000297f0  0000000000000018          53   4708     8
+  [53] .strtab           STRTAB           0000000000000000  0080a8c0
+       0000000000014d3b  0000000000000000           0     0     1
+  [54] .shstrtab         STRTAB           0000000000000000  0081f5fb
+       0000000000000329  0000000000000000           0     0     1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  LOAD           0x0000000000000800 0x0000000010000000 0x0000000010000000
+                 0x0000000000063c3c 0x0000000000066000  RWE    0x800
+  LOAD           0x0000000000065000 0x0000000010066000 0x0000000010066000
+                 0x00000000000007c8 0x0000000000198000  RW     0x1000
+  TLS            0x0000000000053a90 0x0000000010053290 0x0000000010053290
+                 0x0000000000000000 0x000000000000000c  R      0x8
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     text initlevel device_area sw_isr_table dma_driver_api_area flash_driver_api_area gpio_driver_api_area i2c_driver_api_area retained_mem_driver_api_area clock_control_driver_api_area mdio_driver_api_area sdhc_driver_api_area uart_driver_api_area ethphy_driver_api_area net_l3_register_area net_socket_register_area net_socket_service_desc_area log_const_area mcumgr_handler_area shell_area shell_root_cmds_area shell_subcmds_area shell_dynamic_subcmds_area rodata datas nocache nocache_load 
+   01     device_states k_mem_slab_area k_heap_area k_mutex_area k_msgq_area k_sem_area k_condvar_area net_buf_pool_area net_if_area net_if_dev_area net_l2_area bss noinit .last_ram_section 
+   02     tbss 

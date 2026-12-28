@@ -1,15 +1,20 @@
 /*
- * ZynqMP QSPI NOR flash layout:
- *   - 0x00000000 .. 0x03C00000 (60 MiB): image, reserved for firmware, not mounted
- *   - 0x03C00000 .. 0x04800000 (12 MiB): littlefs, mounted at /lfs by shell_littlefs_cmd.c
+ * ZynqMP QSPI NOR flash layout (shared with sysbuild/mcuboot.overlay):
+ *   0x0000000 .. 0x2000000 (32 MiB): BOOT.BIN / PDI (FSBL+PMUFW+bit+bl31+MCUboot)
+ *   0x2000000 .. 0x2C00000 (12 MiB): slot0_partition (primary MCUboot image)
+ *   0x2C00000 .. 0x3800000 (12 MiB): slot1_partition (secondary / OTA image)
+ *   0x3C00000 .. 0x4800000 (12 MiB): littlefs_partition (mounted at /lfs)
  */
 &qspi {
 	status = "okay";
+	dual-parallel;
 
 	flash0: flash@0 {
 		compatible = "jedec,spi-nor";
 		reg = <0>;
-		spi-max-frequency = <30000000>;
+		spi-max-frequency = <10000000>;
+		use-4b-addr-opcodes;
+		use-fast-read;
 		status = "okay";
 
 		partitions {
@@ -17,20 +22,30 @@
 			#address-cells = <1>;
 			#size-cells = <1>;
 
-			image_partition: partition@0 {
-				label = "image";
-				reg = <0x0 0x3c00000>;   /* 60 MiB */
+			slot0_partition: partition@2000000 {
+				label = "image-0";
+				reg = <0x2000000 0xc00000>;   /* 12 MiB */
+			};
+
+			slot1_partition: partition@2c00000 {
+				label = "image-1";
+				reg = <0x2c00000 0xc00000>;   /* 12 MiB */
 			};
 
 			littlefs_partition: partition@3c00000 {
 				label = "littlefs";
-				reg = <0x3c00000 0xc00000>;  /* 12 MiB: 60 MiB .. 72 MiB */
+				reg = <0x3c00000 0xc00000>;   /* 12 MiB */
 			};
 		};
 	};
 };
 
 / {
+	chosen {
+		zephyr,flash-controller = &flash0;
+		zephyr,flash = &flash0;
+	};
+
 	fstab {
 		compatible = "zephyr,fstab";
 		lfs1: lfs1 {

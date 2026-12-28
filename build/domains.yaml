@@ -1,0 +1,10 @@
+default: zcu106_sample
+build_dir: /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build
+domains:
+  - name: zcu106_sample
+    build_dir: /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample
+  - name: mcuboot
+    build_dir: /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot
+flash_order:
+  - mcuboot
+  - zcu106_sample

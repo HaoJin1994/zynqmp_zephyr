@@ -1,35 +1,94 @@
-/* sysbuild/mcuboot.overlay */
+/*
+ * MCUboot (BL33) devicetree, must match modules/spi_flash/spi_flash.overlay:
+ *   slot0_partition @ 0x2000000, 12 MiB
+ *   slot1_partition @ 0x2c00000, 12 MiB
+ */
+&qspi {
+	status = "okay";
+	dual-parallel;
 
-/ {
-    chosen {
+	flash0: flash@0 {
+		compatible = "jedec,spi-nor";
+		reg = <0>;
+		spi-max-frequency = <10000000>;
+		use-4b-addr-opcodes;
+		use-fast-read;
+		status = "okay";
 
-        zephyr,code-partition = &boot_partition;
-        zephyr,flash-controller = &flash; 
-        zephyr,flash = &flash0; 
-        zephyr,bootloader-info = &retention0; 
-    };
-    sram1_ret: memory@30000000 {
-        compatible = "zephyr,memory-region", "mmio-sram";
-        reg = <0x30000000 DT_SIZE_K(1)>;
-        zephyr,memory-region = "RetainedMem";
-        status = "okay";
+		partitions {
+			compatible = "fixed-partitions";
+			#address-cells = <1>;
+			#size-cells = <1>;
 
-        retainedmem {
-            compatible = "zephyr,retained-ram";
-            status = "okay";
-            #address-cells = <1>;
-            #size-cells = <1>;
+			slot0_partition: partition@2000000 {
+				label = "image-0";
+				reg = <0x2000000 0xc00000>;
+			};
 
-            retention0: retention@0 {
-                compatible = "zephyr,retention";
-                status = "okay";
-                reg = <0x0 0x40>;
-                prefix = [04 fa];
-                checksum = <1>;
-            };
-        };
-    };
+			slot1_partition: partition@2c00000 {
+				label = "image-1";
+				reg = <0x2c00000 0xc00000>;
+			};
+		};
+	};
 };
 
+/ {
+	chosen {
+		zephyr,flash-controller = &flash0;
+		zephyr,flash = &flash0;
+		zephyr,bootloader-info = &retention0;
+	};
 
+	/* QSPI MMIO mapping for MCUboot's own MMU (no app mmu_config.c here).
+	 * zephyr,memory-attr = 0x400000 -> ATTR_ARM64_DEVICE (MT_DEVICE_nGnRnE),
+	 * same as PL_MMIO_ATTRS in app src/mmu_config.c.
+	 */
+	qspi_mmio: memory@ff0f0000 {
+		compatible = "zephyr,memory-region";
+		reg = <0x0 0xff0f0000 0x0 0x1000>;
+		zephyr,memory-region = "QSPI_MMIO";
+		zephyr,memory-attr = <0x400000>;
+		status = "okay";
+	};
 
+	/* RAM_LOAD target: MCUboot's MMU must map the app load address so
+	 * boot_copy_image_to_sram() can write it. Use Normal non-cacheable
+	 * (0 -> MT_NORMAL_NC | MT_P_RW_U_NA) so the copied image goes straight
+	 * to DDR; ARM64 has no sys_cache_data_flush_all(), so a WB mapping would
+	 * leave dirty lines unwritten when we disable D-cache before chain-load.
+	 */
+	app_load_ram: memory@10000000 {
+		compatible = "zephyr,memory-region";
+		reg = <0x0 0x10000000 0x0 0x10000000>;
+		zephyr,memory-region = "AppLoadRam";
+		zephyr,memory-attr = <0>;
+		status = "okay";
+	};
+};
+
+/* OCM (0xfffc0000, 256 KiB) retains content across warm reset.
+ * TF-A BL31 sits at 0xfffea000..0x100000000, so 0xfffc0000 is free.
+ * Extend the board's existing node to avoid redefinition warnings.
+ */
+&psu_ocm_ram_0_memory {
+	compatible = "zephyr,memory-region", "mmio-sram", "xlnx,psu-ocm-ram-0-1.0";
+	zephyr,memory-region = "RetainedMem";
+	zephyr,memory-attr = <0>;
+	status = "okay";
+
+	retainedmem {
+		compatible = "zephyr,retained-ram";
+		status = "okay";
+		#address-cells = <1>;
+		#size-cells = <1>;
+
+		retention0: retention@0 {
+			compatible = "zephyr,retention";
+			status = "okay";
+			reg = <0x0 0x40>;
+			prefix = [04 fa];
+			checksum = <1>;
+		};
+	};
+};

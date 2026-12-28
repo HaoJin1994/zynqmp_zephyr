@@ -1,0 +1,98 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x1084
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          1565160 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         2
+  Size of section headers:           64 (bytes)
+  Number of section headers:         28
+  Section header string table index: 27
+
+Section Headers:
+  [Nr] Name              Type             Address           Offset
+       Size              EntSize          Flags  Link  Info  Align
+  [ 0]                   NULL             0000000000000000  00000000
+       0000000000000000  0000000000000000           0     0     0
+  [ 1] text              PROGBITS         0000000000000000  00001000
+       000000000000d000  0000000000000000  AX       0     0     2048
+  [ 2] initlevel         PROGBITS         000000000000d000  0000e000
+       00000000000000a0  0000000000000000   A       0     0     8
+  [ 3] device_area       PROGBITS         000000000000d0a0  0000e0a0
+       0000000000000200  0000000000000000   A       0     0     8
+  [ 4] sw_isr_table      PROGBITS         000000000000d2a0  0000e2a0
+       0000000000000c30  0000000000000000   A       0     0     8
+  [ 5] flash_driver[...] PROGBITS         000000000000ded0  0000eed0
+       0000000000000030  0000000000000000   A       0     0     8
+  [ 6] retained_mem[...] PROGBITS         000000000000df00  0000ef00
+       0000000000000020  0000000000000000   A       0     0     8
+  [ 7] uart_driver_[...] PROGBITS         000000000000df20  0000ef20
+       0000000000000028  0000000000000000   A       0     0     8
+  [ 8] log_const_area    PROGBITS         000000000000df48  0000ef48
+       0000000000000010  0000000000000000   A       0     0     8
+  [ 9] tbss              NOBITS           000000000000df58  0000ef58
+       0000000000000008  0000000000000000 WAT       0     0     8
+  [10] rodata            PROGBITS         000000000000df58  0000ef58
+       0000000000000a27  0000000000000000   A       0     0     8
+  [11] datas             PROGBITS         000000000000e980  0000f980
+       00000000000007de  0000000000000000  WA       0     0     8
+  [12] device_states     PROGBITS         000000000000f15e  0001015e
+       0000000000000012  0000000000000000  WA       0     0     1
+  [13] bss               NOBITS           0000000000010000  00010170
+       000000000040d66d  0000000000000000  WA       0     0     4096
+  [14] noinit            NOBITS           000000000041d670  00010170
+       0000000000004800  0000000000000000  WA       0     0     16
+  [15] .last_ram_section NOBITS           0000000000421e70  00010170
+       0000000000000190  0000000000000000  WA       0     0     1
+  [16] .comment          PROGBITS         0000000000000000  00010170
+       0000000000000020  0000000000000001  MS       0     0     1
+  [17] .debug_aranges    PROGBITS         0000000000000000  00010190
+       0000000000002d70  0000000000000000           0     0     16
+  [18] .debug_info       PROGBITS         0000000000000000  00012f00
+       00000000000bfc75  0000000000000000           0     0     1
+  [19] .debug_abbrev     PROGBITS         0000000000000000  000d2b75
+       000000000000f999  0000000000000000           0     0     1
+  [20] .debug_line       PROGBITS         0000000000000000  000e250e
+       0000000000029749  0000000000000000           0     0     1
+  [21] .debug_frame      PROGBITS         0000000000000000  0010bc58
+       0000000000005a40  0000000000000000           0     0     8
+  [22] .debug_str        PROGBITS         0000000000000000  00111698
+       0000000000009fff  0000000000000001  MS       0     0     1
+  [23] .debug_loc        PROGBITS         0000000000000000  0011b697
+       000000000004237d  0000000000000000           0     0     1
+  [24] .debug_ranges     PROGBITS         0000000000000000  0015da20
+       000000000000e690  0000000000000000           0     0     16
+  [25] .symtab           SYMTAB           0000000000000000  0016c0b0
+       000000000000ac98  0000000000000018          26   830     8
+  [26] .strtab           STRTAB           0000000000000000  00176d48
+       000000000000735a  0000000000000000           0     0     1
+  [27] .shstrtab         STRTAB           0000000000000000  0017e0a2
+       0000000000000142  0000000000000000           0     0     1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  LOAD           0x0000000000001000 0x0000000000000000 0x0000000000000000
+                 0x000000000000f170 0x0000000000422000  RWE    0x1000
+  TLS            0x000000000000ef58 0x000000000000df58 0x000000000000df58
+                 0x0000000000000000 0x0000000000000008  R      0x8
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     text initlevel device_area sw_isr_table flash_driver_api_area retained_mem_driver_api_area uart_driver_api_area log_const_area rodata datas device_states bss noinit .last_ram_section 
+   01     tbss 

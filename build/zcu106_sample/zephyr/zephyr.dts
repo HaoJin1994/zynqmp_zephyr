@@ -1,0 +1,992 @@
+/dts-v1/;
+
+/* node '/' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:16 */
+/ {
+	compatible = "xlnx,zcu106"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:17 */
+	#address-cells = < 0x2 >;   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:18 */
+	#size-cells = < 0x2 >;      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:19 */
+	model = "Xilinx ZynqMP";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:20 */
+	board = "zcu106";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:21 */
+	device_id = "xczu7ev";      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:22 */
+	slrcount = < 0x1 >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:23 */
+	family = "ZynqMP";          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:24 */
+	speed_grade = "2";          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:25 */
+	pruned-sdt = < 0x1 >;       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:26 */
+
+	/* node '/cpus' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:28 */
+	cpus_a53: cpus {
+		phandle = < 0x9f >;       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:29 */
+		#address-cells = < 0x1 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:30 */
+		#size-cells = < 0x0 >;    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:31 */
+
+		/* node '/cpus/cpu@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:33 */
+		psu_cortexa53_0: cpu@0 {
+			phandle = < 0x8e >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:34 */
+			compatible = "arm,cortex-a53"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:35 */
+			device_type = "cpu";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:36 */
+			enable-method = "psci";        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:37 */
+			reg = < 0x0 >;                 /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:38 */
+		};
+
+		/* node '/cpus/cpu@1' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:41 */
+		psu_cortexa53_1: cpu1: cpu@1 {
+			phandle = < 0x8f >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:42 */
+			device_type = "cpu";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:13 */
+			compatible = "arm,cortex-a53"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:14 */
+			reg = < 0x1 >;                 /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:15 */
+			enable-method = "psci";        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:16 */
+		};
+
+		/* node '/cpus/cpu@2' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:49 */
+		psu_cortexa53_2: cpu2: cpu@2 {
+			phandle = < 0x90 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:50 */
+			device_type = "cpu";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:20 */
+			compatible = "arm,cortex-a53"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:21 */
+			reg = < 0x2 >;                 /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:22 */
+			enable-method = "psci";        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:23 */
+		};
+
+		/* node '/cpus/cpu@3' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:57 */
+		psu_cortexa53_3: cpu3: cpu@3 {
+			phandle = < 0x91 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:58 */
+			device_type = "cpu";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:27 */
+			compatible = "arm,cortex-a53"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:28 */
+			reg = < 0x3 >;                 /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:29 */
+			enable-method = "psci";        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu_zynqmp_apu_smp.dts:30 */
+		};
+	};
+
+	/* node '/timer' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:66 */
+	timer {
+		compatible = "arm,armv8-timer";                                                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:67 */
+		interrupt-parent = < &gic >;                                                          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:68 */
+		interrupts = < 0x1 0xd 0x4 0xa4 0x1 0xe 0x4 0xa4 0x1 0xb 0x4 0xa4 0x1 0xa 0x4 0xa4 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:69 */
+	};
+
+	/* node '/axi' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:72 */
+	amba: axi {
+		phandle = < 0x1 >;           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:73 */
+		compatible = "simple-bus";   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:74 */
+		bootph-all;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:75 */
+		#address-cells = < 0x2 >;    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:76 */
+		#size-cells = < 0x2 >;       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:77 */
+		ranges;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:78 */
+		interrupt-parent = < &gic >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:79 */
+
+		/* node '/axi/dma-controller@fd500000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:83 */
+		fpd_dma_chan1: dma-controller@fd500000 {
+			phandle = < 0x3d >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:84 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:85 */
+			reg = < 0x0 0xfd500000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:86 */
+			interrupts = < 0x0 0x7c 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:87 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:88 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:89 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:90 */
+		};
+
+		/* node '/axi/dma-controller@fd510000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:93 */
+		fpd_dma_chan2: dma-controller@fd510000 {
+			phandle = < 0x3e >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:94 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:95 */
+			reg = < 0x0 0xfd510000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:96 */
+			interrupts = < 0x0 0x7d 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:97 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:98 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:99 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:100 */
+		};
+
+		/* node '/axi/dma-controller@fd520000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:103 */
+		fpd_dma_chan3: dma-controller@fd520000 {
+			phandle = < 0x3f >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:104 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:105 */
+			reg = < 0x0 0xfd520000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:106 */
+			interrupts = < 0x0 0x7e 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:107 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:108 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:109 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:110 */
+		};
+
+		/* node '/axi/dma-controller@fd530000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:113 */
+		fpd_dma_chan4: dma-controller@fd530000 {
+			phandle = < 0x40 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:114 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:115 */
+			reg = < 0x0 0xfd530000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:116 */
+			interrupts = < 0x0 0x7f 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:117 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:118 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:119 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:120 */
+		};
+
+		/* node '/axi/dma-controller@fd540000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:123 */
+		fpd_dma_chan5: dma-controller@fd540000 {
+			phandle = < 0x41 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:124 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:125 */
+			reg = < 0x0 0xfd540000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:126 */
+			interrupts = < 0x0 0x80 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:127 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:128 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:129 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:130 */
+		};
+
+		/* node '/axi/dma-controller@fd550000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:133 */
+		fpd_dma_chan6: dma-controller@fd550000 {
+			phandle = < 0x42 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:134 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:135 */
+			reg = < 0x0 0xfd550000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:136 */
+			interrupts = < 0x0 0x81 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:137 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:138 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:139 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:140 */
+		};
+
+		/* node '/axi/dma-controller@fd560000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:143 */
+		fpd_dma_chan7: dma-controller@fd560000 {
+			phandle = < 0x43 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:144 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:145 */
+			reg = < 0x0 0xfd560000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:146 */
+			interrupts = < 0x0 0x82 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:147 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:148 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:149 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:150 */
+		};
+
+		/* node '/axi/dma-controller@fd570000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:153 */
+		fpd_dma_chan8: dma-controller@fd570000 {
+			phandle = < 0x44 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:154 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:155 */
+			reg = < 0x0 0xfd570000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:156 */
+			interrupts = < 0x0 0x83 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:157 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:158 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:159 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:160 */
+		};
+
+		/* node '/axi/dma-controller@ffa80000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:167 */
+		lpd_dma_chan1: dma-controller@ffa80000 {
+			phandle = < 0xd >;                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:168 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:169 */
+			reg = < 0x0 0xffa80000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:170 */
+			interrupts = < 0x0 0x4d 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:171 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:172 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:173 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:174 */
+		};
+
+		/* node '/axi/dma-controller@ffa90000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:177 */
+		lpd_dma_chan2: dma-controller@ffa90000 {
+			phandle = < 0xe >;                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:178 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:179 */
+			reg = < 0x0 0xffa90000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:180 */
+			interrupts = < 0x0 0x4e 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:181 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:182 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:183 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:184 */
+		};
+
+		/* node '/axi/dma-controller@ffaa0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:187 */
+		lpd_dma_chan3: dma-controller@ffaa0000 {
+			phandle = < 0xf >;                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:188 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:189 */
+			reg = < 0x0 0xffaa0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:190 */
+			interrupts = < 0x0 0x4f 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:191 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:192 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:193 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:194 */
+		};
+
+		/* node '/axi/dma-controller@ffab0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:197 */
+		lpd_dma_chan4: dma-controller@ffab0000 {
+			phandle = < 0x10 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:198 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:199 */
+			reg = < 0x0 0xffab0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:200 */
+			interrupts = < 0x0 0x50 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:201 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:202 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:203 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:204 */
+		};
+
+		/* node '/axi/dma-controller@ffac0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:207 */
+		lpd_dma_chan5: dma-controller@ffac0000 {
+			phandle = < 0x11 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:208 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:209 */
+			reg = < 0x0 0xffac0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:210 */
+			interrupts = < 0x0 0x51 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:211 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:212 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:213 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:214 */
+		};
+
+		/* node '/axi/dma-controller@ffad0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:217 */
+		lpd_dma_chan6: dma-controller@ffad0000 {
+			phandle = < 0x12 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:218 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:219 */
+			reg = < 0x0 0xffad0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:220 */
+			interrupts = < 0x0 0x52 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:221 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:222 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:223 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:224 */
+		};
+
+		/* node '/axi/dma-controller@ffae0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:227 */
+		lpd_dma_chan7: dma-controller@ffae0000 {
+			phandle = < 0x13 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:228 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:229 */
+			reg = < 0x0 0xffae0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:230 */
+			interrupts = < 0x0 0x53 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:231 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:232 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:233 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:234 */
+		};
+
+		/* node '/axi/dma-controller@ffaf0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:237 */
+		lpd_dma_chan8: dma-controller@ffaf0000 {
+			phandle = < 0x14 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:238 */
+			compatible = "xlnx,zynqmp-dma-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:239 */
+			reg = < 0x0 0xffaf0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:240 */
+			interrupts = < 0x0 0x54 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:241 */
+			clock-names = "clk_main",
+			              "clk_apb";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:242 */
+			#dma-cells = < 0x1 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:243 */
+			clocks = < &adma_ref_clk >,
+			         < &adma_ref_clk >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:244 */
+		};
+
+		/* node '/axi/gpio@ff0a0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:247 */
+		gpio: gpio@ff0a0000 {
+			phandle = < 0x45 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:248 */
+			compatible = "xlnx,ps-gpio";         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:249 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:250 */
+			interrupts = < 0x0 0x10 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:251 */
+			reg = < 0x0 0xff0a0000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:252 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:253 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:254 */
+
+			/* node '/axi/gpio@ff0a0000/gpio_bank@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:256 */
+			gpio_bank0: gpio_bank@0 {
+				compatible = "xlnx,ps-gpio-bank"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:257 */
+				reg = < 0x0 >;                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:258 */
+				#gpio-cells = < 0x2 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:259 */
+				gpio-controller;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:260 */
+				ngpios = < 0x1a >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:261 */
+			};
+
+			/* node '/axi/gpio@ff0a0000/gpio_bank@1' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:264 */
+			gpio_bank1: gpio_bank@1 {
+				compatible = "xlnx,ps-gpio-bank"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:265 */
+				reg = < 0x1 >;                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:266 */
+				#gpio-cells = < 0x2 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:267 */
+				gpio-controller;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:268 */
+				ngpios = < 0x1a >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:269 */
+			};
+
+			/* node '/axi/gpio@ff0a0000/gpio_bank@2' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:272 */
+			gpio_bank2: gpio_bank@2 {
+				compatible = "xlnx,ps-gpio-bank"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:273 */
+				reg = < 0x2 >;                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:274 */
+				#gpio-cells = < 0x2 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:275 */
+				gpio-controller;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:276 */
+				ngpios = < 0x1a >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:277 */
+			};
+
+			/* node '/axi/gpio@ff0a0000/gpio_bank@3' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:280 */
+			gpio_bank3: gpio_bank@3 {
+				compatible = "xlnx,ps-gpio-bank"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:281 */
+				reg = < 0x3 >;                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:282 */
+				#gpio-cells = < 0x2 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:283 */
+				gpio-controller;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:284 */
+				ngpios = < 0x20 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:285 */
+			};
+
+			/* node '/axi/gpio@ff0a0000/gpio_bank@4' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:288 */
+			gpio_bank4: gpio_bank@4 {
+				compatible = "xlnx,ps-gpio-bank"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:289 */
+				reg = < 0x4 >;                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:290 */
+				#gpio-cells = < 0x2 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:291 */
+				gpio-controller;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:292 */
+				ngpios = < 0x20 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:293 */
+			};
+
+			/* node '/axi/gpio@ff0a0000/gpio_bank@5' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:296 */
+			gpio_bank5: gpio_bank@5 {
+				compatible = "xlnx,ps-gpio-bank"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:297 */
+				reg = < 0x5 >;                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:298 */
+				#gpio-cells = < 0x2 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:299 */
+				gpio-controller;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:300 */
+				ngpios = < 0x20 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:301 */
+			};
+		};
+
+		/* node '/axi/i2c@ff020000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:305 */
+		i2c0: i2c@ff020000 {
+			phandle = < 0x47 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:306 */
+			compatible = "cdns,i2c";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:307 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:308 */
+			interrupt-parent = < &gic >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:309 */
+			interrupts = < 0x0 0x11 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:310 */
+			clock-frequency = < 0x61a80 >;       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:311 */
+			reg = < 0x0 0xff020000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:312 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:313 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:314 */
+			fifo-depth = < 0x10 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:315 */
+			clocks = < &i2c0_ref_clock >;        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:316 */
+		};
+
+		/* node '/axi/i2c@ff030000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:319 */
+		i2c1: i2c@ff030000 {
+			phandle = < 0x48 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:320 */
+			compatible = "cdns,i2c";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:321 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:322 */
+			interrupt-parent = < &gic >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:323 */
+			interrupts = < 0x0 0x12 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:324 */
+			clock-frequency = < 0x61a80 >;       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:325 */
+			reg = < 0x0 0xff030000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:326 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:327 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:328 */
+			fifo-depth = < 0x10 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:329 */
+			clocks = < &i2c1_ref_clock >;        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:330 */
+		};
+
+		/* node '/axi/spi@ff0f0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:333 */
+		qspi: spi@ff0f0000 {
+			phandle = < 0x5c >;                                               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:334 */
+			compatible = "xlnx,zynqmp-qspi-1.0";                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:335 */
+			interrupts = < 0x0 0xf 0x4 0xa0 >;                                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:337 */
+			reg = < 0x0 0xff0f0000 0x0 0x1000 0x0 0xc0000000 0x0 0x8000000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:338 */
+			#address-cells = < 0x1 >;                                         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:339 */
+			#size-cells = < 0x0 >;                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:340 */
+			clock-frequency = < 0x7732877 >;                                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:341 */
+			status = "okay";                                                  /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:9 */
+			dual-parallel;                                                    /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:10 */
+
+			/* node '/axi/spi@ff0f0000/flash@0' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:12 */
+			flash0: flash@0 {
+				compatible = "jedec,spi-nor";     /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:13 */
+				reg = < 0x0 >;                    /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:14 */
+				spi-max-frequency = < 0x989680 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:15 */
+				use-4b-addr-opcodes;              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:16 */
+				use-fast-read;                    /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:17 */
+				status = "okay";                  /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:18 */
+
+				/* node '/axi/spi@ff0f0000/flash@0/partitions' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:20 */
+				partitions {
+					compatible = "fixed-partitions"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:21 */
+					#address-cells = < 0x1 >;        /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:22 */
+					#size-cells = < 0x1 >;           /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:23 */
+
+					/* node '/axi/spi@ff0f0000/flash@0/partitions/partition@2000000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:25 */
+					slot0_partition: partition@2000000 {
+						label = "image-0";            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:26 */
+						reg = < 0x2000000 0xc00000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:27 */
+					};
+
+					/* node '/axi/spi@ff0f0000/flash@0/partitions/partition@2c00000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:30 */
+					slot1_partition: partition@2c00000 {
+						label = "image-1";            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:31 */
+						reg = < 0x2c00000 0xc00000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:32 */
+					};
+
+					/* node '/axi/spi@ff0f0000/flash@0/partitions/partition@3c00000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:35 */
+					littlefs_partition: partition@3c00000 {
+						label = "littlefs";           /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:36 */
+						reg = < 0x3c00000 0xc00000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:37 */
+						phandle = < 0x15 >;           /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:54 */
+					};
+				};
+			};
+		};
+
+		/* node '/axi/rtc@ffa60000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:344 */
+		rtc: rtc@ffa60000 {
+			phandle = < 0x65 >;                                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:345 */
+			compatible = "xlnx,zynqmp-rtc";                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:346 */
+			status = "okay";                                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:347 */
+			reg = < 0x0 0xffa60000 0x0 0x100 >;                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:348 */
+			interrupt-parent = < &gic >;                          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:349 */
+			interrupts = < 0x0 0x1a 0x4 0xa0 0x0 0x1b 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:350 */
+			interrupt-names = "alarm",
+			                  "sec";                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:351 */
+			clock-frequency = < 0x8000 >;                         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:352 */
+
+			/* node '/axi/rtc@ffa60000/rtc-counter' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:354 */
+			rtc-counter {
+				compatible = "zephyr,rtc-counter"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:355 */
+				status = "okay";                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:356 */
+				alarms-count = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:357 */
+			};
+		};
+
+		/* node '/axi/timer@ff110000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:361 */
+		ttc0: timer@ff110000 {
+			phandle = < 0x6c >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:362 */
+			compatible = "xlnx,ttc";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:363 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:364 */
+			reg = < 0x0 0xff110000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:365 */
+			timer-width = < 0x20 >;              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:366 */
+			clock-frequency = < 0x5f5e100 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:367 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:368 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:369 */
+
+			/* node '/axi/timer@ff110000/counter@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:371 */
+			ttc0_timer0: counter@0 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:372 */
+				reg = < 0x0 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:373 */
+				interrupts = < 0x0 0x24 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:374 */
+			};
+
+			/* node '/axi/timer@ff110000/counter@1' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:377 */
+			ttc0_timer1: counter@1 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:378 */
+				reg = < 0x1 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:379 */
+				interrupts = < 0x0 0x25 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:380 */
+			};
+
+			/* node '/axi/timer@ff110000/counter@2' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:383 */
+			ttc0_timer2: counter@2 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:384 */
+				reg = < 0x2 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:385 */
+				interrupts = < 0x0 0x26 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:386 */
+			};
+		};
+
+		/* node '/axi/timer@ff120000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:390 */
+		ttc1: timer@ff120000 {
+			phandle = < 0x6d >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:391 */
+			compatible = "xlnx,ttc";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:392 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:393 */
+			reg = < 0x0 0xff120000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:394 */
+			timer-width = < 0x20 >;              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:395 */
+			clock-frequency = < 0x5f5e100 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:396 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:397 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:398 */
+
+			/* node '/axi/timer@ff120000/counter@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:400 */
+			ttc1_timer0: counter@0 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:401 */
+				reg = < 0x0 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:402 */
+				interrupts = < 0x0 0x27 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:403 */
+			};
+
+			/* node '/axi/timer@ff120000/counter@1' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:406 */
+			ttc1_timer1: counter@1 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:407 */
+				reg = < 0x1 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:408 */
+				interrupts = < 0x0 0x28 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:409 */
+			};
+
+			/* node '/axi/timer@ff120000/counter@2' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:412 */
+			ttc1_timer2: counter@2 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:413 */
+				reg = < 0x2 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:414 */
+				interrupts = < 0x0 0x29 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:415 */
+			};
+		};
+
+		/* node '/axi/timer@ff130000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:419 */
+		ttc2: timer@ff130000 {
+			phandle = < 0x6e >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:420 */
+			compatible = "xlnx,ttc";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:421 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:422 */
+			reg = < 0x0 0xff130000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:423 */
+			timer-width = < 0x20 >;              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:424 */
+			clock-frequency = < 0x5f5e100 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:425 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:426 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:427 */
+
+			/* node '/axi/timer@ff130000/counter@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:429 */
+			ttc2_timer0: counter@0 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:430 */
+				reg = < 0x0 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:431 */
+				interrupts = < 0x0 0x2a 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:432 */
+			};
+
+			/* node '/axi/timer@ff130000/counter@1' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:435 */
+			ttc2_timer1: counter@1 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:436 */
+				reg = < 0x1 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:437 */
+				interrupts = < 0x0 0x2b 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:438 */
+			};
+
+			/* node '/axi/timer@ff130000/counter@2' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:441 */
+			ttc2_timer2: counter@2 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:442 */
+				reg = < 0x2 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:443 */
+				interrupts = < 0x0 0x2c 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:444 */
+			};
+		};
+
+		/* node '/axi/timer@ff140000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:448 */
+		ttc3: timer@ff140000 {
+			phandle = < 0x6f >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:449 */
+			compatible = "xlnx,ttc";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:450 */
+			status = "okay";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:451 */
+			reg = < 0x0 0xff140000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:452 */
+			timer-width = < 0x20 >;              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:453 */
+			clock-frequency = < 0x5f5e100 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:454 */
+			#address-cells = < 0x1 >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:455 */
+			#size-cells = < 0x0 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:456 */
+
+			/* node '/axi/timer@ff140000/counter@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:458 */
+			ttc3_timer0: counter@0 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:459 */
+				reg = < 0x0 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:460 */
+				interrupts = < 0x0 0x2d 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:461 */
+			};
+
+			/* node '/axi/timer@ff140000/counter@1' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:464 */
+			ttc3_timer1: counter@1 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:465 */
+				reg = < 0x1 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:466 */
+				interrupts = < 0x0 0x2e 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:467 */
+			};
+
+			/* node '/axi/timer@ff140000/counter@2' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:470 */
+			ttc3_timer2: counter@2 {
+				compatible = "xlnx,ttc-counter";    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:471 */
+				reg = < 0x2 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:472 */
+				interrupts = < 0x0 0x2f 0x4 0xa0 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:473 */
+			};
+		};
+
+		/* node '/axi/serial@ff000000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:477 */
+		uart0: serial@ff000000 {
+			phandle = < 0x70 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:478 */
+			compatible = "xlnx,xuartps";         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:479 */
+			interrupt-parent = < &gic >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:480 */
+			interrupts = < 0x0 0x15 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:481 */
+			reg = < 0x0 0xff000000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:482 */
+			clock-frequency = < 0x5f5b9f5 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:483 */
+			current-speed = < 0x1c200 >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:484 */
+		};
+
+		/* node '/axi/serial@ff010000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:487 */
+		uart1: serial@ff010000 {
+			phandle = < 0x71 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:488 */
+			compatible = "xlnx,xuartps";         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:489 */
+			interrupt-parent = < &gic >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:490 */
+			interrupts = < 0x0 0x16 0x4 0xa0 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:491 */
+			reg = < 0x0 0xff010000 0x0 0x1000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:492 */
+			clock-frequency = < 0x5f5b9f5 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:493 */
+			status = "okay";                     /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/uart1/uart1.overlay:2 */
+			current-speed = < 0x1c200 >;         /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/uart1/uart1.overlay:3 */
+		};
+
+		/* node '/axi/ipi@ff300000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:498 */
+		ipi0: ipi@ff300000 {
+			phandle = < 0x8 >;                      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:499 */
+			status = "okay";                        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:500 */
+			compatible = "xlnx,zynqmp-ipi-mailbox"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:501 */
+			interrupt-parent = < &gic >;            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:502 */
+			interrupts = < 0x0 0x23 0x4 0xa0 >;     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:503 */
+			reg = < 0x0 0xff300000 0x0 0x20 >;      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:504 */
+			#address-cells = < 0x2 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:505 */
+			#size-cells = < 0x2 >;                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:506 */
+			local-ipi-id = < 0x0 >;                 /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:507 */
+			reg-names = "host_ipi_reg";             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:508 */
+
+			/* node '/axi/ipi@ff300000/ipi@ff990480' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:510 */
+			ipi_0_to_ipi_0: ipi@ff990480 {
+				phandle = < 0xd3 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:511 */
+				reg = < 0x0 0xff990480 0x0 0x20 0x0 0xff9904a0 0x0 0x20 0x0 0xff990480 0x0 0x20 0x0 0xff9904a0
+				        0x0 0x20 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:512 */
+				reg-names = "local_request_region",
+				            "local_response_region",
+				            "remote_request_region",
+				            "remote_response_region";                                                          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:513 */
+				remote-ipi-id = < 0x0 >;                                                                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:514 */
+			};
+
+			/* node '/axi/ipi@ff300000/ipi@ff990400' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:517 */
+			ipi_0_to_ipi_1: ipi@ff990400 {
+				phandle = < 0xd4 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:518 */
+				reg = < 0x0 0xff990400 0x0 0x20 0x0 0xff990420 0x0 0x20 0x0 0xff990080 0x0 0x20 0x0 0xff9900a0
+				        0x0 0x20 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:519 */
+				reg-names = "local_request_region",
+				            "local_response_region",
+				            "remote_request_region",
+				            "remote_response_region";                                                          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:520 */
+				remote-ipi-id = < 0x1 >;                                                                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:521 */
+			};
+
+			/* node '/axi/ipi@ff300000/ipi@ff990440' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:524 */
+			ipi_0_to_ipi_2: ipi@ff990440 {
+				phandle = < 0xd5 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:525 */
+				reg = < 0x0 0xff990440 0x0 0x20 0x0 0xff990460 0x0 0x20 0x0 0xff990280 0x0 0x20 0x0 0xff9902a0
+				        0x0 0x20 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:526 */
+				reg-names = "local_request_region",
+				            "local_response_region",
+				            "remote_request_region",
+				            "remote_response_region";                                                          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:527 */
+				remote-ipi-id = < 0x2 >;                                                                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:528 */
+			};
+
+			/* node '/axi/ipi@ff300000/ipi@ff9905c0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:531 */
+			ipi_0_to_ipi_6: ipi@ff9905c0 {
+				phandle = < 0xd9 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:532 */
+				reg = < 0x0 0xff9905c0 0x0 0x20 0x0 0xff9905e0 0x0 0x20 0x0 0xff990e80 0x0 0x20 0x0 0xff990ea0
+				        0x0 0x20 >;                                                                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:533 */
+				reg-names = "local_request_region",
+				            "local_response_region",
+				            "remote_request_region",
+				            "remote_response_region";                                                          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:534 */
+				remote-ipi-id = < 0x3 >;                                                                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:535 */
+			};
+		};
+
+		/* node '/axi/psu_r5_tcm_ram@ffe00000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:539 */
+		psu_r5_tcm_ram_global: psu_r5_tcm_ram@ffe00000 {
+			phandle = < 0x62 >;                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:540 */
+			compatible = "xlnx,psu-r5-tcm-ram-1.0",
+			             "mmio-sram";               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:541 */
+			status = "okay";                        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:542 */
+			reg = < 0x0 0xffe00000 0x0 0x40000 >;   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:543 */
+		};
+
+		/* node '/axi/psu_r5_1_btcm_global@ffeb0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:546 */
+		psu_r5_1_btcm_global: psu_r5_1_btcm_global@ffeb0000 {
+			phandle = < 0x61 >;                           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:547 */
+			compatible = "xlnx,psu-r5-1-btcm-global-1.0",
+			             "mmio-sram";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:548 */
+			status = "okay";                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:549 */
+			reg = < 0x0 0xffeb0000 0x0 0x10000 >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:550 */
+		};
+
+		/* node '/axi/psu_r5_1_atcm_global@ffe90000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:553 */
+		psu_r5_1_atcm_global: psu_r5_1_atcm_global@ffe90000 {
+			phandle = < 0x60 >;                           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:554 */
+			compatible = "xlnx,psu-r5-1-atcm-global-1.0",
+			             "mmio-sram";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:555 */
+			status = "okay";                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:556 */
+			reg = < 0x0 0xffe90000 0x0 0x10000 >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:557 */
+		};
+
+		/* node '/axi/psu_r5_0_btcm_lockstep@ffe30000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:560 */
+		psu_r5_0_btcm_lockstep: psu_r5_0_btcm_lockstep@ffe30000 {
+			phandle = < 0x109 >;                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:561 */
+			compatible = "xlnx,psu-r5-0-btcm-lockstep-1.0",
+			             "mmio-sram";                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:562 */
+			status = "okay";                                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:563 */
+			reg = < 0x0 0xffe30000 0x0 0x10000 >;           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:564 */
+		};
+
+		/* node '/axi/psu_r5_0_btcm_global@ffe20000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:567 */
+		psu_r5_0_btcm_global: psu_r5_0_btcm_global@ffe20000 {
+			phandle = < 0x5f >;                           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:568 */
+			compatible = "xlnx,psu-r5-0-btcm-global-1.0",
+			             "mmio-sram";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:569 */
+			status = "okay";                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:570 */
+			reg = < 0x0 0xffe20000 0x0 0x10000 >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:571 */
+		};
+
+		/* node '/axi/psu_r5_0_atcm_lockstep@ffe10000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:574 */
+		psu_r5_0_atcm_lockstep: psu_r5_0_atcm_lockstep@ffe10000 {
+			phandle = < 0x10a >;                            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:575 */
+			compatible = "xlnx,psu-r5-0-atcm-lockstep-1.0",
+			             "mmio-sram";                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:576 */
+			status = "okay";                                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:577 */
+			reg = < 0x0 0xffe10000 0x0 0x10000 >;           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:578 */
+		};
+
+		/* node '/axi/psu_r5_0_atcm_global@ffe00000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:581 */
+		psu_r5_0_atcm_global: psu_r5_0_atcm_global@ffe00000 {
+			phandle = < 0x5e >;                           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:582 */
+			compatible = "xlnx,psu-r5-0-atcm-global-1.0",
+			             "mmio-sram";                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:583 */
+			status = "okay";                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:584 */
+			reg = < 0x0 0xffe00000 0x0 0x10000 >;         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:585 */
+		};
+
+		/* node '/axi/psu_qspi_linear@c0000000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:588 */
+		psu_qspi_linear_0: psu_qspi_linear@c0000000 {
+			phandle = < 0x10e >;                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:589 */
+			reg = < 0x0 0xc0000000 0x0 0x20000000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:590 */
+		};
+
+		/* node '/axi/interrupt-controller@f9010000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:593 */
+		gic: interrupt-controller@f9010000 {
+			phandle = < 0xc >;                                                                       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:594 */
+			compatible = "arm,gic-400",
+			             "arm,gic-v2",
+			             "arm,gic";                                                                  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:595 */
+			#interrupt-cells = < 0x4 >;                                                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:596 */
+			reg = < 0x0 0xf9010000 0x0 0x10000 0x0 0xf9020000 0x0 0x20000 0x0 0xf9040000 0x0 0x20000
+			        0x0 0xf9060000 0x0 0x20000 >;                                                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:597 */
+			interrupt-controller;                                                                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:598 */
+			status = "okay";                                                                         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:599 */
+		};
+
+		/* node '/axi/dma@a0000000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:14 */
+		axi_dma_0: dma@a0000000 {
+			compatible = "xlnx,axi-dma-1.00.a";   /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:15 */
+			reg = < 0x0 0xa0000000 0x0 0x10000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:16 */
+			interrupts = < 0x0 0x59 0x4 0xa0 >,
+			             < 0x0 0x5a 0x4 0xa0 >;   /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:17 */
+			xlnx,addrwidth = < 0x20 >;            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:18 */
+			#dma-cells = < 0x1 >;                 /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:19 */
+			dma-channels = < 0x2 >;               /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:20 */
+			status = "okay";                      /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:21 */
+		};
+
+		/* node '/axi/ethernet@ff0e0000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:29 */
+		gem3: ethernet@ff0e0000 {
+			compatible = "xlnx,gem-controller";   /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:30 */
+			reg = < 0x0 0xff0e0000 0x0 0x10000 >,
+			      < 0x0 0xff5e005c 0x0 0x4 >;     /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:34 */
+			status = "okay";                      /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:36 */
+
+			/* node '/axi/ethernet@ff0e0000/ethernet' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:38 */
+			gem3_mac: ethernet {
+				compatible = "xlnx,gem";                   /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:39 */
+				status = "okay";                           /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:40 */
+				interrupts = < 0x0 0x3f 0x4 0xa0 >,
+				             < 0x0 0x40 0x4 0xa0 >;        /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:42 */
+				interrupt-names = "irq_0",
+				                  "irq_1";                 /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:43 */
+				clock-frequency = < 0x59682f00 >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:44 */
+				amba-ahb-burst-length = < 0x10 >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:45 */
+				hw-rx-buffer-size = < 0x3 >;               /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:46 */
+				hw-rx-buffer-offset = < 0x0 >;             /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:47 */
+				hw-tx-buffer-size-full;                    /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:48 */
+				rx-buffer-descriptors = < 0x80 >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:50 */
+				tx-buffer-descriptors = < 0x80 >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:51 */
+				rx-buffer-size = < 0x600 >;                /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:52 */
+				tx-buffer-size = < 0x600 >;                /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:53 */
+				phy-handle = < &gem3_phy >;                /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:54 */
+				phy-connection-type = "rgmii";             /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:59 */
+				local-mac-address = [ 00 0A 35 00 00 02 ]; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:60 */
+				discard-rx-fcs;                            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:61 */
+				unicast-hash;                              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:62 */
+			};
+
+			/* node '/axi/ethernet@ff0e0000/mdio' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:65 */
+			gem3_mdio: mdio {
+				compatible = "xlnx,gem-mdio"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:66 */
+				status = "okay";              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:67 */
+				#address-cells = < 0x1 >;     /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:68 */
+				#size-cells = < 0x0 >;        /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:69 */
+
+				/* node '/axi/ethernet@ff0e0000/mdio/ethernet-phy@c' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:71 */
+				gem3_phy: ethernet-phy@c {
+					compatible = "ti,dp83867";      /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:72 */
+					reg = < 0xc >;                  /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:73 */
+					status = "okay";                /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:74 */
+					ti,interface-type = "rgmii-id"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:75 */
+					ti,rx-internal-delay = < 0x8 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:76 */
+					ti,tx-internal-delay = < 0xa >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:77 */
+					ti,dp83867-rxctrl-strap-quirk;  /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:78 */
+					phandle = < 0x5 >;              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/net/net.overlay:54 */
+				};
+			};
+		};
+
+		/* node '/axi/mmc@ff170000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:45 */
+		sdhci1: mmc@ff170000 {
+			compatible = "xlnx,versal-8.9a";      /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:46 */
+			reg = < 0x0 0xff170000 0x0 0x10000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:47 */
+			interrupts = < 0x0 0x31 0x4 0xa0 >;   /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:48 */
+			clocks = < &sdhci_ref_clk >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:49 */
+			power-delay-ms = < 0x64 >;            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:50 */
+			status = "okay";                      /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:51 */
+
+			/* node '/axi/mmc@ff170000/mmc' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:53 */
+			mmc {
+				compatible = "zephyr,mmc-disk"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:54 */
+				bus-width = < 0x8 >;            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:55 */
+				disk-name = "EMMC";             /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:56 */
+				partition = < &emmc_part >;     /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:57 */
+			};
+		};
+	};
+
+	/* node '/memory@FFFC0000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:603 */
+	psu_ocm_ram_0_memory: memory@FFFC0000 {
+		phandle = < 0x7 >;                     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:604 */
+		reg = < 0x0 0xfffc0000 0x0 0x40000 >;  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:606 */
+		compatible = "zephyr,memory-region",
+		             "mmio-sram",
+		             "xlnx,psu-ocm-ram-0-1.0"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:14 */
+		zephyr,memory-region = "RetainedMem";  /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:15 */
+		zephyr,memory-attr = < 0x0 >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:16 */
+		status = "okay";                       /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:17 */
+
+		/* node '/memory@FFFC0000/retainedmem' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:19 */
+		retainedmem {
+			compatible = "zephyr,retained-ram"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:20 */
+			status = "okay";                    /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:21 */
+			#address-cells = < 0x1 >;           /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:22 */
+			#size-cells = < 0x1 >;              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:23 */
+
+			/* node '/memory@FFFC0000/retainedmem/retention@0' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:25 */
+			retention0: retention@0 {
+				compatible = "zephyr,retention"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:26 */
+				status = "okay";                 /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:27 */
+				reg = < 0x0 0x40 >;              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:28 */
+				prefix = [ 04 FA ];              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:29 */
+				checksum = < 0x1 >;              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:30 */
+			};
+		};
+	};
+
+	/* node '/memory@0' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:609 */
+	psu_ddr_0_memory: memory@0 {
+		phandle = < 0x9 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:610 */
+		compatible = "xlnx,psu-ddr-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:611 */
+		xlnx,ip-name = "psu_ddr";         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:612 */
+		device_type = "memory";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:613 */
+		memory_type = "memory";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:614 */
+		reg = < 0x0 0x0 0x0 0x7ff00000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:615 */
+	};
+
+	/* node '/memory@800000000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:618 */
+	psu_ddr_1_memory: memory@800000000 {
+		phandle = < 0xa >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:619 */
+		compatible = "xlnx,psu-ddr-1.0";  /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:620 */
+		xlnx,ip-name = "psu_ddr";         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:621 */
+		device_type = "memory";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:622 */
+		memory_type = "memory";           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:623 */
+		reg = < 0x8 0x0 0x0 0x80000000 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:624 */
+	};
+
+	/* node '/memory@c0000000' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:627 */
+	psu_qspi_linear_0_memory: memory@c0000000 {
+		phandle = < 0x5d >;                             /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:628 */
+		compatible = "xlnx,psu-qspi-linear-1.0-memory"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:629 */
+		xlnx,ip-name = "psu_qspi_linear";               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:630 */
+		device_type = "memory";                         /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:631 */
+		memory_type = "linear_flash";                   /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:632 */
+		reg = < 0x0 0xc0000000 0x0 0x20000000 >;        /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:633 */
+	};
+
+	/* node '/chosen' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:636 */
+	chosen {
+		bootargs = "earlycon console=ttyPS0,115200 clk_ignore_unused init_fatal_sh=1"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:637 */
+		stdout-path = "serial0:115200n8";                                              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:638 */
+		zephyr,console = "serial0";                                                    /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:639 */
+		zephyr,shell-uart = "serial0";                                                 /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:640 */
+		zephyr,sram = "/memory@10000000";                                              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:9 */
+		zephyr,bootloader-info = &retention0;                                          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/ota/ota.overlay:9 */
+		zephyr,flash-controller = &flash0;                                             /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:45 */
+		zephyr,flash = &flash0;                                                        /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:46 */
+	};
+
+	/* node '/aliases' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:644 */
+	aliases {
+		serial0 = "/axi/serial@ff000000";      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:645 */
+		spi0 = "/axi/spi@ff0f0000";            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:646 */
+		serial1 = "/axi/serial@ff010000";      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:647 */
+		i2c0 = "/axi/i2c@ff030000";            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:648 */
+		i2c1 = "/axi/i2c@ff020000";            /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:649 */
+		rtc = "/axi/rtc@ffa60000/rtc-counter"; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:650 */
+	};
+
+	/* node '/adma_ref_clk' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:653 */
+	adma_ref_clk: adma_ref_clk {
+		compatible = "fixed-clock";       /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:654 */
+		#clock-cells = < 0x0 >;           /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:655 */
+		clock-frequency = < 0x1ad27480 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:656 */
+		phandle = < 0x2 >;                /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:90 */
+	};
+
+	/* node '/i2c0_ref_clock' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:659 */
+	i2c0_ref_clock: i2c0_ref_clock {
+		compatible = "fixed-clock";      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:660 */
+		#clock-cells = < 0x0 >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:661 */
+		clock-frequency = < 0x5f5b9f5 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:662 */
+		phandle = < 0x3 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:316 */
+	};
+
+	/* node '/i2c1_ref_clock' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:665 */
+	i2c1_ref_clock: i2c1_ref_clock {
+		compatible = "fixed-clock";      /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:666 */
+		#clock-cells = < 0x0 >;          /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:667 */
+		clock-frequency = < 0x5f5b9f5 >; /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:668 */
+		phandle = < 0x4 >;               /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:330 */
+	};
+
+	/* node '/psci' defined in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:671 */
+	psci {
+		compatible = "arm,psci-0.2",
+		             "arm,psci";     /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:672 */
+		method = "smc";              /* in zephyr/boards/amd/zynqmp_apu/zynqmp_apu.dts:673 */
+	};
+
+	/* node '/memory@10000000' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:3 */
+	app_ddr: memory@10000000 {
+		compatible = "mmio-sram";                /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:4 */
+		reg = < 0x0 0x10000000 0x0 0x10000000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/axidma/axidma.overlay:5 */
+	};
+
+	/* node '/fstab' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:49 */
+	fstab {
+		compatible = "zephyr,fstab"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:35 */
+
+		/* node '/fstab/lfs1' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:51 */
+		lfs1: lfs1 {
+			compatible = "zephyr,fstab,littlefs"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:52 */
+			mount-point = "/lfs";                 /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:53 */
+			partition = < &littlefs_partition >;  /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:54 */
+			read-size = < 0x10 >;                 /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:55 */
+			prog-size = < 0x10 >;                 /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:56 */
+			cache-size = < 0x40 >;                /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:57 */
+			lookahead-size = < 0x20 >;            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:58 */
+			block-cycles = < 0x200 >;             /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/spi_flash/spi_flash.overlay:59 */
+		};
+
+		/* node '/fstab/emmcfs' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:36 */
+		emmcfs: emmcfs {
+			compatible = "zephyr,fstab,fatfs"; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:37 */
+			disk-access;                       /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:38 */
+			mount-point = "/EMMC:";            /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:39 */
+		};
+	};
+
+	/* node '/sdhci_ref_clk' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:9 */
+	sdhci_ref_clk: sdhci_ref_clk {
+		compatible = "fixed-clock";      /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:10 */
+		#clock-cells = < 0x0 >;          /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:11 */
+		clock-frequency = < 0xb2cbcae >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:13 */
+		phandle = < 0x6 >;               /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:49 */
+	};
+
+	/* node '/card_partitions' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:24 */
+	card_partitions {
+		#address-cells = < 0x2 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:25 */
+		#size-cells = < 0x2 >;    /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:26 */
+
+		/* node '/card_partitions/partition@0' defined in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:28 */
+		emmc_part: partition@0 {
+			label = "emmc-fat";             /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:29 */
+			reg = < 0x0 0x0 0x0 0xc00000 >; /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:30 */
+			phandle = < 0xb >;              /* in ../work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/zephyr/modules/emmc/emmc.overlay:57 */
+		};
+	};
+};

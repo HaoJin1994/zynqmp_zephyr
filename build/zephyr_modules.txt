@@ -15,3 +15,4 @@
 "littlefs":"/home/ubuntu/zephyrproject/modules/fs/littlefs":"${ZEPHYR_LITTLEFS_CMAKE_DIR}"
 "mcuboot":"/home/ubuntu/zephyrproject/bootloader/mcuboot":"/home/ubuntu/zephyrproject/bootloader/mcuboot/boot/bootutil/zephyr"
 "trusted-firmware-a":"/home/ubuntu/zephyrproject/modules/tee/tf-a/trusted-firmware-a":"${ZEPHYR_TRUSTED_FIRMWARE_A_CMAKE_DIR}"
+"zcbor":"/home/ubuntu/zephyrproject/modules/lib/zcbor":"${ZEPHYR_ZCBOR_CMAKE_DIR}"

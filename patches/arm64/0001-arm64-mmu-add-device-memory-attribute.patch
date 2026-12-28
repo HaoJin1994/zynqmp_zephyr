@@ -1,0 +1,70 @@
+arm64: mmu: Add ATTR_ARM64_DEVICE (Device-nGnRnE) memory attribute
+
+The arm64 MMU translation helper only handles cacheable/non-cacheable Normal
+memory, so MMIO regions described via zephyr,memory-attr cannot be mapped as
+Device memory. On SoCs such as ZynqMP, peripheral registers (QSPI, GEM,
+DMA, I2C) require strongly ordered Device-nGnRnE mappings.
+
+Add ATTR_ARM64_DEVICE / DT_MEM_ARM64_MMU_DEVICE, accept it in the supported
+attribute mask, and map such regions to MT_DEVICE_nGnRnE in
+DT_MEM_ATTR_TO_MT().
+
+diff --git a/include/zephyr/arch/arm64/arm_mmu.h b/include/zephyr/arch/arm64/arm_mmu.h
+index 0a2ae06bb15..05389314d5d 100644
+--- a/include/zephyr/arch/arm64/arm_mmu.h
++++ b/include/zephyr/arch/arm64/arm_mmu.h
+@@ -212,11 +212,13 @@ struct arm_mmu_ptables {
+  * @param dt_attr The DT memory attribute value from zephyr,memory-attr.
+  */
+ #define DT_MEM_ATTR_TO_MT(dt_attr)						\
+-	((DT_MEM_ATTR_GET(dt_attr) & DT_MEM_CACHEABLE) ?			\
+-		((_DT_MEM_ARM64_ARCH_BITS(dt_attr) & ATTR_ARM64_CACHE_WB) ?	\
+-			(MT_NORMAL | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE) :	\
+-			(MT_NORMAL_WT | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE)) : \
+-		(MT_NORMAL_NC | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE))
++	((_DT_MEM_ARM64_ARCH_BITS(dt_attr) & ATTR_ARM64_DEVICE) ?		\
++		(MT_DEVICE_nGnRnE | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE) : \
++		((DT_MEM_ATTR_GET(dt_attr) & DT_MEM_CACHEABLE) ?		\
++			((_DT_MEM_ARM64_ARCH_BITS(dt_attr) & ATTR_ARM64_CACHE_WB) ? \
++				(MT_NORMAL | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE) : \
++				(MT_NORMAL_WT | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE)) : \
++			(MT_NORMAL_NC | MT_P_RW_U_NA | MT_DEFAULT_SECURE_STATE)))
+ 
+ /**
+  * @brief Auto-generate MMU region entry from a DT node's zephyr,memory-attr.
+@@ -244,10 +246,11 @@ struct arm_mmu_ptables {
+ /**
+  * @brief Mask of all zephyr,memory-attr bits supported by the ARM64 MMU.
+  *
+- * Only DT_MEM_CACHEABLE and ATTR_ARM64_CACHE_WB are supported.
++ * DT_MEM_CACHEABLE, ATTR_ARM64_CACHE_WB and ATTR_ARM64_DEVICE are supported.
+  */
+ #define _DT_MEM_ARM64_SUPPORTED_MASK \
+-	(DT_MEM_CACHEABLE | DT_MEM_ARM64(ATTR_ARM64_CACHE_WB))
++	(DT_MEM_CACHEABLE | DT_MEM_ARM64(ATTR_ARM64_CACHE_WB) | \
++	 DT_MEM_ARM64(ATTR_ARM64_DEVICE))
+ 
+ /**
+  * @brief Check whether a DT memory attribute value is valid for the ARM64 MMU.
+diff --git a/include/zephyr/dt-bindings/memory-attr/memory-attr-arm64.h b/include/zephyr/dt-bindings/memory-attr/memory-attr-arm64.h
+index c22ace4555f..48a15644d3f 100644
+--- a/include/zephyr/dt-bindings/memory-attr/memory-attr-arm64.h
++++ b/include/zephyr/dt-bindings/memory-attr/memory-attr-arm64.h
+@@ -40,6 +40,8 @@
+ 
+ /** @brief Write-Back cache policy (only meaningful with DT_MEM_CACHEABLE). */
+ #define ATTR_ARM64_CACHE_WB		BIT(1)
++/** @brief Device-nGnRnE memory (strongly ordered, for MMIO registers). */
++#define ATTR_ARM64_DEVICE		BIT(2)
+ 
+ /*
+  * Convenience macros: combinations of generic + arch-specific attributes.
+@@ -49,6 +51,8 @@
+  * sub-attributes rather than standalone one-hot enumerations.
+  */
+ 
++/** @brief Device-nGnRnE memory (MMIO). */
++#define DT_MEM_ARM64_MMU_DEVICE		(DT_MEM_ARM64(ATTR_ARM64_DEVICE))
+ /** @brief Normal non-cacheable memory. */
+ #define DT_MEM_ARM64_MMU_NORMAL_NC	(0)
+ /** @brief Normal write-through cacheable memory. */

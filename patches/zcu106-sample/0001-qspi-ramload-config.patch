@@ -1,0 +1,279 @@
+diff --git a/build.sh b/build.sh
+index 1c4457a..e9c562a 100755
+--- a/build.sh
++++ b/build.sh
+@@ -10,8 +10,8 @@ CONFIGS="${CONFIGS};modules/axidma/axidma.conf"
+ OVERLAYS="${OVERLAYS:+${OVERLAYS};}modules/axidma/axidma.overlay"
+ 
+ # ota 模块
+-#CONFIGS="${CONFIGS};modules/ota/ota.conf"
+-#OVERLAYS="${OVERLAYS};modules/ota/ota.overlay"
++CONFIGS="${CONFIGS};modules/ota/ota.conf"
++OVERLAYS="${OVERLAYS:+${OVERLAYS};}modules/ota/ota.overlay"
+ 
+ # sensor 模块
+ #CONFIGS="${CONFIGS};modules/sensor/sensor.conf"
+@@ -64,6 +64,6 @@ echo "Overlays: ${OVERLAYS}"
+ echo "Configs: ${CONFIGS}"
+ echo "=========================="
+ 
+-west build -b zynqmp_apu/zynqmp_apu/smp -p always -- \
++west build -b zynqmp_apu/zynqmp_apu/smp --sysbuild -p always -- \
+   -DDTC_OVERLAY_FILE="${OVERLAYS}" \
+   -DCONF_FILE="${CONFIGS}"
+diff --git a/modules/axidma/axidma.overlay b/modules/axidma/axidma.overlay
+index 2e61882..6d99774 100644
+--- a/modules/axidma/axidma.overlay
++++ b/modules/axidma/axidma.overlay
+@@ -1,6 +1,12 @@
+ / {
++	/* RAM_LOAD application executes here, clear of MCUboot (BL33) at DDR 0x0 */
++	app_ddr: memory@10000000 {
++		compatible = "mmio-sram";
++		reg = <0x0 0x10000000 0x0 0x10000000>;
++	};
++
+ 	chosen {
+-		zephyr,sram = "/memory@0";
++		zephyr,sram = "/memory@10000000";
+ 	};
+ };
+ 
+diff --git a/modules/spi_flash/spi_flash.overlay b/modules/spi_flash/spi_flash.overlay
+index 90fb4e3..17d193e 100644
+--- a/modules/spi_flash/spi_flash.overlay
++++ b/modules/spi_flash/spi_flash.overlay
+@@ -1,15 +1,20 @@
+ /*
+- * ZynqMP QSPI NOR flash layout:
+- *   - 0x00000000 .. 0x03C00000 (60 MiB): image, reserved for firmware, not mounted
+- *   - 0x03C00000 .. 0x04800000 (12 MiB): littlefs, mounted at /lfs by shell_littlefs_cmd.c
++ * ZynqMP QSPI NOR flash layout (shared with sysbuild/mcuboot.overlay):
++ *   0x0000000 .. 0x2000000 (32 MiB): BOOT.BIN / PDI (FSBL+PMUFW+bit+bl31+MCUboot)
++ *   0x2000000 .. 0x2C00000 (12 MiB): slot0_partition (primary MCUboot image)
++ *   0x2C00000 .. 0x3800000 (12 MiB): slot1_partition (secondary / OTA image)
++ *   0x3C00000 .. 0x4800000 (12 MiB): littlefs_partition (mounted at /lfs)
+  */
+ &qspi {
+ 	status = "okay";
++	dual-parallel;
+ 
+ 	flash0: flash@0 {
+ 		compatible = "jedec,spi-nor";
+ 		reg = <0>;
+-		spi-max-frequency = <30000000>;
++		spi-max-frequency = <10000000>;
++		use-4b-addr-opcodes;
++		use-fast-read;
+ 		status = "okay";
+ 
+ 		partitions {
+@@ -17,20 +22,30 @@
+ 			#address-cells = <1>;
+ 			#size-cells = <1>;
+ 
+-			image_partition: partition@0 {
+-				label = "image";
+-				reg = <0x0 0x3c00000>;   /* 60 MiB */
++			slot0_partition: partition@2000000 {
++				label = "image-0";
++				reg = <0x2000000 0xc00000>;   /* 12 MiB */
++			};
++
++			slot1_partition: partition@2c00000 {
++				label = "image-1";
++				reg = <0x2c00000 0xc00000>;   /* 12 MiB */
+ 			};
+ 
+ 			littlefs_partition: partition@3c00000 {
+ 				label = "littlefs";
+-				reg = <0x3c00000 0xc00000>;  /* 12 MiB: 60 MiB .. 72 MiB */
++				reg = <0x3c00000 0xc00000>;   /* 12 MiB */
+ 			};
+ 		};
+ 	};
+ };
+ 
+ / {
++	chosen {
++		zephyr,flash-controller = &flash0;
++		zephyr,flash = &flash0;
++	};
++
+ 	fstab {
+ 		compatible = "zephyr,fstab";
+ 		lfs1: lfs1 {
+diff --git a/sysbuild/mcuboot.conf b/sysbuild/mcuboot.conf
+index 4a05a4a..2393179 100644
+--- a/sysbuild/mcuboot.conf
++++ b/sysbuild/mcuboot.conf
+@@ -1,22 +1,26 @@
+-# 基础
++# MCUboot (BL33) on ZynqMP APU, RAM_LOAD mode reading images from QSPI NOR.
+ CONFIG_PRINTK=y
+ CONFIG_BOOT_BANNER=y
+ 
+-# MCUboot 在内部 Flash
+-CONFIG_FLASH_SIZE=64
+-
+-# Flash 驱动
+-CONFIG_FLASH=y
+-CONFIG_FLASH_MAP=y
+-CONFIG_FLASH_STM32_XSPI=y
++# QSPI NOR driver (GQSPI) for slot0/slot1
++CONFIG_SPI=y
+ CONFIG_SPI_NOR=y
++CONFIG_SPI_NOR_SFDP_RUNTIME=y
+ CONFIG_SPI_NOR_FLASH_LAYOUT_PAGE_SIZE=4096
++CONFIG_FLASH=y
++CONFIG_FLASH_MAP=y
++CONFIG_FLASH_PAGE_LAYOUT=y
+ 
++# RAM_LOAD: MCUboot itself executes from DDR loaded by FSBL/TF-A,
++# no XIP flash, no code partition needed.
++CONFIG_XIP=n
++# Bootloader runs on core 0 only; secondary cores stay parked so the
++# chain-loaded SMP application can bring them up cleanly.
++CONFIG_MP_MAX_NUM_CPUS=1
+ 
+-
+-CONFIG_RETAINED_MEM=y #启用RETAINED内存驱动
+-CONFIG_RETENTION=y #启用 Retention 系统
+-CONFIG_BOOT_SHARE_DATA=y #启用共享数据
+-CONFIG_BOOT_SHARE_DATA_BOOTINFO=y #启用引导信息共享数据类型
+-CONFIG_BOOT_SHARE_BACKEND_RETENTION=y #使用 retention/blinfo 子系统存储共享数据
+-
++# Share MCUboot slot/RAM-load info with the app via OCM retention (blinfo)
++CONFIG_RETAINED_MEM=y
++CONFIG_RETENTION=y
++CONFIG_BOOT_SHARE_DATA=y
++CONFIG_BOOT_SHARE_DATA_BOOTINFO=y
++CONFIG_BOOT_SHARE_BACKEND_RETENTION=y
+diff --git a/sysbuild/mcuboot.overlay b/sysbuild/mcuboot.overlay
+index bbdd39a..79a92a8 100644
+--- a/sysbuild/mcuboot.overlay
++++ b/sysbuild/mcuboot.overlay
+@@ -1,35 +1,94 @@
+-/* sysbuild/mcuboot.overlay */
++/*
++ * MCUboot (BL33) devicetree, must match modules/spi_flash/spi_flash.overlay:
++ *   slot0_partition @ 0x2000000, 12 MiB
++ *   slot1_partition @ 0x2c00000, 12 MiB
++ */
++&qspi {
++	status = "okay";
++	dual-parallel;
++
++	flash0: flash@0 {
++		compatible = "jedec,spi-nor";
++		reg = <0>;
++		spi-max-frequency = <10000000>;
++		use-4b-addr-opcodes;
++		use-fast-read;
++		status = "okay";
++
++		partitions {
++			compatible = "fixed-partitions";
++			#address-cells = <1>;
++			#size-cells = <1>;
++
++			slot0_partition: partition@2000000 {
++				label = "image-0";
++				reg = <0x2000000 0xc00000>;
++			};
++
++			slot1_partition: partition@2c00000 {
++				label = "image-1";
++				reg = <0x2c00000 0xc00000>;
++			};
++		};
++	};
++};
+ 
+ / {
+-    chosen {
+-
+-        zephyr,code-partition = &boot_partition;
+-        zephyr,flash-controller = &flash; 
+-        zephyr,flash = &flash0; 
+-        zephyr,bootloader-info = &retention0; 
+-    };
+-    sram1_ret: memory@30000000 {
+-        compatible = "zephyr,memory-region", "mmio-sram";
+-        reg = <0x30000000 DT_SIZE_K(1)>;
+-        zephyr,memory-region = "RetainedMem";
+-        status = "okay";
+-
+-        retainedmem {
+-            compatible = "zephyr,retained-ram";
+-            status = "okay";
+-            #address-cells = <1>;
+-            #size-cells = <1>;
+-
+-            retention0: retention@0 {
+-                compatible = "zephyr,retention";
+-                status = "okay";
+-                reg = <0x0 0x40>;
+-                prefix = [04 fa];
+-                checksum = <1>;
+-            };
+-        };
+-    };
++	chosen {
++		zephyr,flash-controller = &flash0;
++		zephyr,flash = &flash0;
++		zephyr,bootloader-info = &retention0;
++	};
++
++	/* QSPI MMIO mapping for MCUboot's own MMU (no app mmu_config.c here).
++	 * zephyr,memory-attr = 0x400000 -> ATTR_ARM64_DEVICE (MT_DEVICE_nGnRnE),
++	 * same as PL_MMIO_ATTRS in app src/mmu_config.c.
++	 */
++	qspi_mmio: memory@ff0f0000 {
++		compatible = "zephyr,memory-region";
++		reg = <0x0 0xff0f0000 0x0 0x1000>;
++		zephyr,memory-region = "QSPI_MMIO";
++		zephyr,memory-attr = <0x400000>;
++		status = "okay";
++	};
++
++	/* RAM_LOAD target: MCUboot's MMU must map the app load address so
++	 * boot_copy_image_to_sram() can write it. Use Normal non-cacheable
++	 * (0 -> MT_NORMAL_NC | MT_P_RW_U_NA) so the copied image goes straight
++	 * to DDR; ARM64 has no sys_cache_data_flush_all(), so a WB mapping would
++	 * leave dirty lines unwritten when we disable D-cache before chain-load.
++	 */
++	app_load_ram: memory@10000000 {
++		compatible = "zephyr,memory-region";
++		reg = <0x0 0x10000000 0x0 0x10000000>;
++		zephyr,memory-region = "AppLoadRam";
++		zephyr,memory-attr = <0>;
++		status = "okay";
++	};
+ };
+ 
++/* OCM (0xfffc0000, 256 KiB) retains content across warm reset.
++ * TF-A BL31 sits at 0xfffea000..0x100000000, so 0xfffc0000 is free.
++ * Extend the board's existing node to avoid redefinition warnings.
++ */
++&psu_ocm_ram_0_memory {
++	compatible = "zephyr,memory-region", "mmio-sram", "xlnx,psu-ocm-ram-0-1.0";
++	zephyr,memory-region = "RetainedMem";
++	zephyr,memory-attr = <0>;
++	status = "okay";
+ 
++	retainedmem {
++		compatible = "zephyr,retained-ram";
++		status = "okay";
++		#address-cells = <1>;
++		#size-cells = <1>;
+ 
++		retention0: retention@0 {
++			compatible = "zephyr,retention";
++			status = "okay";
++			reg = <0x0 0x40>;
++			prefix = [04 fa];
++			checksum = <1>;
++		};
++	};
++};

@@ -1,29 +1,33 @@
-
+/*
+ * Must match sysbuild/mcuboot.overlay: OCM (0xfffc0000, 256 KiB) retains
+ * content across warm reset and is used for MCUboot -> app bootinfo sharing.
+ * TF-A BL31 sits at 0xfffea000..0x100000000, so 0xfffc0000 is free.
+ */
 
 / {
 	chosen {
 		zephyr,bootloader-info = &retention0;
 	};
+};
 
-	sram1_ret: memory@30000000 {
-		compatible = "zephyr,memory-region", "mmio-sram";
-		reg = <0x30000000 DT_SIZE_K(1)>;
-		zephyr,memory-region = "RetainedMem";
+&psu_ocm_ram_0_memory {
+	compatible = "zephyr,memory-region", "mmio-sram", "xlnx,psu-ocm-ram-0-1.0";
+	zephyr,memory-region = "RetainedMem";
+	zephyr,memory-attr = <0>;
+	status = "okay";
+
+	retainedmem {
+		compatible = "zephyr,retained-ram";
 		status = "okay";
+		#address-cells = <1>;
+		#size-cells = <1>;
 
-		retainedmem {
-			compatible = "zephyr,retained-ram";
+		retention0: retention@0 {
+			compatible = "zephyr,retention";
 			status = "okay";
-			#address-cells = <1>;
-			#size-cells = <1>;
-
-			retention0: retention@0 {
-				compatible = "zephyr,retention";
-				status = "okay";
-				reg = <0x0 0x40>;
-				prefix = [04 fa];
-				checksum = <1>;
-			};
+			reg = <0x0 0x40>;
+			prefix = [04 fa];
+			checksum = <1>;
 		};
 	};
 };

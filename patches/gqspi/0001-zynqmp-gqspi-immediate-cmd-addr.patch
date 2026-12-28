@@ -1,0 +1,460 @@
+diff --git a/drivers/spi/spi_xlnx_zynqmp_gqspi.c b/drivers/spi/spi_xlnx_zynqmp_gqspi.c
+index 2711f22c79c..6fcdade8d4d 100644
+--- a/drivers/spi/spi_xlnx_zynqmp_gqspi.c
++++ b/drivers/spi/spi_xlnx_zynqmp_gqspi.c
+@@ -6,6 +6,7 @@
+ 
+ #define DT_DRV_COMPAT xlnx_zynqmp_qspi_1_0
+ 
++#include <string.h>
+ #include <zephyr/device.h>
+ #include <zephyr/drivers/spi.h>
+ #include <zephyr/rtio/rtio.h>
+@@ -141,17 +142,31 @@ enum ZynqMPGQSPIRegisters {
+ #define GQSPI_SELECT_MODE_DUALSPI	0x2
+ #define GQSPI_SELECT_MODE_QUADSPI	0x4
+ 
++/* Dual-parallel (two 4-bit memories striped across both buses/CS) */
++#define GQSPI_DP_BUS_CS_MASK                                                                       \
++	(GQSPI_GEN_FIFO_BUS_LOWER_MASK | GQSPI_GEN_FIFO_BUS_UPPER_MASK |                          \
++	 GQSPI_GEN_FIFO_CS_LOWER_MASK | GQSPI_GEN_FIFO_CS_UPPER_MASK)
++/* U-Boot SPI_XFER_ON_LOWER: only lower bus driven, both CS asserted (RDID/SFDP/RDEAR) */
++#define GQSPI_DP_REG_BUS_CS_MASK                                                                   \
++	(GQSPI_GEN_FIFO_BUS_LOWER_MASK | GQSPI_GEN_FIFO_CS_LOWER_MASK |                          \
++	 GQSPI_GEN_FIFO_CS_UPPER_MASK)
++#define GQSPI_DP_EAR_BANK_SHIFT 24
++#define GQSPI_DP_QUAD_DUMMY_CYCLES 8
++
+ struct xlnx_zynqmp_gqspi_config {
+ 	mm_reg_t base;
+ 	void (*irq_config_func)(const struct device *dev);
+ 	uint32_t ref_clock_freq;
+ 	bool shared_data_bus;
++	bool dual_parallel;
+ };
+ 
+ struct xlnx_zynqmp_gqspi_data {
+ 	struct spi_context ctx;
+ 	uint32_t spi_cfg;
+ 	struct k_event event;
++	uint8_t ear_bank;
++	uint32_t dp_bus_cs;
+ };
+ 
+ static inline uint32_t xlnx_zynqmp_gqspi_read32(const struct device *dev,
+@@ -170,6 +185,182 @@ static inline void xlnx_zynqmp_gqspi_write32(const struct device *dev,
+ 	sys_write32(value, config->base + (mm_reg_t)reg);
+ }
+ 
++/* Dual-parallel helpers: mirror the U-Boot zynqmp_gqspi sequence, where each
++ * GenFIFO entry is started and drained before the next one is written.
++ */
++static void xlnx_zynqmp_gqspi_dp_fill_gen_fifo(const struct device *dev, uint32_t entry)
++{
++	struct xlnx_zynqmp_gqspi_data *data = dev->data;
++	uint32_t isr;
++	int tries = 100000;
++
++	xlnx_zynqmp_gqspi_write32(dev, GQSPI_GEN_FIFO, entry);
++	xlnx_zynqmp_gqspi_write32(dev, GQSPI_CFG,
++				  data->spi_cfg | GQSPI_CFG_START_GEN_FIFO_MASK);
++	do {
++		isr = xlnx_zynqmp_gqspi_read32(dev, GQSPI_ISR);
++		if (isr & GQSPI_INT_GEN_FIFO_EMPTY) {
++			break;
++		}
++	} while (--tries);
++	LOG_DBG("DP GFIFO_CMD: 0x%08x, ISR: 0x%08x", entry, isr);
++}
++
++struct xlnx_zynqmp_gqspi_dp_cmd {
++	uint8_t bytes[4];
++	size_t len;
++	bool has_dummy;
++	bool quad_data;
++	bool stripe;
++	bool has_addr;
++	uint8_t ear_bank;
++};
++
++/* Translate a Zephyr spi_nor 3/4-byte-address command into the dual-parallel
++ * equivalent: 3-byte physical address (logical/2), 4-byte opcodes replaced
++ * with their 3-byte counterpart, and Quad Fast Read for fast reads (so the
++ * striped data phase uses both 4-bit buses as U-Boot does).
++ * Returns false for commands with no flash-array address (RDID, RDSR, SFDP),
++ * which are broadcast to both chips on the lower bus without array striping.
++ */
++static bool xlnx_zynqmp_gqspi_dp_parse_cmd(const uint8_t *tx, size_t tx_len,
++					   struct xlnx_zynqmp_gqspi_dp_cmd *info)
++{
++	uint8_t op = tx[0];
++	uint8_t op3b = op;
++	uint8_t addr_bytes = 0;
++	uint32_t logical_addr = 0;
++	uint32_t phys_addr;
++
++	memset(info, 0, sizeof(*info));
++
++	switch (op) {
++	case 0x0C: /* FAST_READ4 */
++	case 0x6C: /* QREAD_4B */
++	case 0x0B: /* FAST_READ */
++	case 0x6B: /* QREAD */
++		op3b = 0x6B;
++		addr_bytes = (op == 0x0C || op == 0x6C) ? 4 : 3;
++		info->has_dummy = true;
++		info->quad_data = true;
++		info->stripe = true;
++		break;
++	case 0x13: /* READ4 */
++	case 0x03: /* READ */
++		op3b = 0x03;
++		addr_bytes = (op == 0x13) ? 4 : 3;
++		break;
++	case 0x3C: /* DREAD_4B */
++	case 0x3B: /* DREAD */
++		op3b = 0x3B;
++		addr_bytes = (op == 0x3C) ? 4 : 3;
++		info->has_dummy = true;
++		info->stripe = true;
++		break;
++	case 0xBC: /* 2READ_4B */
++	case 0xBB: /* 2READ */
++		op3b = 0xBB;
++		addr_bytes = (op == 0xBC) ? 4 : 3;
++		info->has_dummy = true;
++		info->stripe = true;
++		break;
++	case 0xEC: /* 4READ_4B */
++	case 0xEB: /* 4READ */
++		op3b = 0xEB;
++		addr_bytes = (op == 0xEC) ? 4 : 3;
++		info->has_dummy = true;
++		info->quad_data = true;
++		info->stripe = true;
++		break;
++	case 0x12: /* PP_4B */
++	case 0x02: /* PP */
++		op3b = 0x02;
++		addr_bytes = (op == 0x12) ? 4 : 3;
++		info->stripe = true;
++		break;
++	case 0x34: /* PP_1_1_4_4B */
++	case 0x32: /* PP_1_1_4 */
++		op3b = 0x32;
++		addr_bytes = (op == 0x34) ? 4 : 3;
++		info->quad_data = true;
++		info->stripe = true;
++		break;
++	case 0x3E: /* PP_1_4_4_4B */
++	case 0x38: /* PP_1_4_4 */
++		op3b = 0x38;
++		addr_bytes = (op == 0x3E) ? 4 : 3;
++		info->quad_data = true;
++		info->stripe = true;
++		break;
++	case 0x21: /* SE_4B */
++	case 0x20: /* SE */
++		op3b = 0x20;
++		addr_bytes = (op == 0x21) ? 4 : 3;
++		break;
++	case 0x5C: /* BE_32K_4B */
++	case 0x52: /* BE_32K */
++		op3b = 0x52;
++		addr_bytes = (op == 0x5C) ? 4 : 3;
++		break;
++	case 0xDC: /* BE_4B */
++	case 0xD8: /* BE */
++		op3b = 0xD8;
++		addr_bytes = (op == 0xDC) ? 4 : 3;
++		break;
++	default:
++		return false;
++	}
++
++	if (tx_len < 1 + addr_bytes) {
++		return false;
++	}
++	for (size_t i = 0; i < addr_bytes; i++) {
++		logical_addr = (logical_addr << 8) | tx[1 + i];
++	}
++
++	phys_addr = logical_addr >> 1;
++	info->bytes[0] = op3b;
++	info->bytes[1] = (phys_addr >> 16) & 0xff;
++	info->bytes[2] = (phys_addr >> 8) & 0xff;
++	info->bytes[3] = phys_addr & 0xff;
++	info->len = 4;
++	info->has_addr = true;
++	info->ear_bank = (phys_addr >> GQSPI_DP_EAR_BANK_SHIFT) & 0x07;
++
++	return true;
++}
++
++/* Update the Micron Extended Address Register on both chips (WREN, WREAR,
++ * WRDI), as U-Boot's write_bar() does for 3-byte addressing with dual parallel.
++ */
++static void xlnx_zynqmp_gqspi_dp_set_ear(const struct device *dev, uint8_t bank)
++{
++	struct xlnx_zynqmp_gqspi_data *data = dev->data;
++	const uint32_t base = (GQSPI_GEN_FIFO_SPI_MODE_SINGLE << GQSPI_GEN_FIFO_SPI_MODE_SHIFT) |
++			      GQSPI_DP_BUS_CS_MASK;
++	const uint32_t cs_assert = base | GQSPI_CS_SETUP_CYCLES;
++	const uint32_t cs_deassert =
++		(GQSPI_GEN_FIFO_SPI_MODE_SINGLE << GQSPI_GEN_FIFO_SPI_MODE_SHIFT) |
++		GQSPI_GEN_FIFO_BUS_LOWER_MASK | GQSPI_GEN_FIFO_BUS_UPPER_MASK | GQSPI_CS_HOLD_CYCLES;
++	const uint32_t tx_entry = base | GQSPI_GEN_FIFO_TX_EN_MASK;
++
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, cs_assert);
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, tx_entry | 0x06); /* WREN */
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, cs_deassert);
++
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, cs_assert);
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, tx_entry | 0xC5); /* WREAR */
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, tx_entry | bank);
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, cs_deassert);
++
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, cs_assert);
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, tx_entry | 0x04); /* WRDI */
++	xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, cs_deassert);
++
++	data->ear_bank = bank;
++	LOG_DBG("DP EAR bank set to %u", bank);
++}
++
+ static void xlnx_zynqmp_gqspi_cs_control(const struct device *dev, bool on)
+ {
+ 	const struct xlnx_zynqmp_gqspi_config *config = dev->config;
+@@ -177,16 +368,20 @@ static void xlnx_zynqmp_gqspi_cs_control(const struct device *dev, bool on)
+ 	struct spi_context *ctx = &data->ctx;
+ 	uint32_t genfifo_entry = GQSPI_GEN_FIFO_SPI_MODE_SINGLE << GQSPI_GEN_FIFO_SPI_MODE_SHIFT;
+ 
+-	if (ctx->config->slave == 1 && !config->shared_data_bus) {
++	if (config->dual_parallel) {
++		genfifo_entry |= data->dp_bus_cs;
++	} else if (ctx->config->slave == 1 && !config->shared_data_bus) {
+ 		genfifo_entry |= GQSPI_GEN_FIFO_BUS_UPPER_MASK;
+ 	} else {
+ 		genfifo_entry |= GQSPI_GEN_FIFO_BUS_LOWER_MASK;
+ 	}
+ 	if (on) {
+-		if (ctx->config->slave == 1) {
+-			genfifo_entry |= GQSPI_GEN_FIFO_CS_UPPER_MASK;
+-		} else {
+-			genfifo_entry |= GQSPI_GEN_FIFO_CS_LOWER_MASK;
++		if (!config->dual_parallel) {
++			if (ctx->config->slave == 1) {
++				genfifo_entry |= GQSPI_GEN_FIFO_CS_UPPER_MASK;
++			} else {
++				genfifo_entry |= GQSPI_GEN_FIFO_CS_LOWER_MASK;
++			}
+ 		}
+ 		genfifo_entry |= GQSPI_CS_SETUP_CYCLES;
+ 	} else {
+@@ -194,6 +389,10 @@ static void xlnx_zynqmp_gqspi_cs_control(const struct device *dev, bool on)
+ 			/* Skip slave select de-assert */
+ 			return;
+ 		}
++		if (config->dual_parallel) {
++			genfifo_entry &= ~(GQSPI_GEN_FIFO_CS_LOWER_MASK |
++					   GQSPI_GEN_FIFO_CS_UPPER_MASK);
++		}
+ 		genfifo_entry |= GQSPI_CS_HOLD_CYCLES;
+ 	}
+ 
+@@ -390,11 +589,86 @@ static int xlnx_zynqmp_gqspi_transceive(const struct device *dev, const struct s
+ 		goto out;
+ 	}
+ 
++	struct xlnx_zynqmp_gqspi_dp_cmd dp_cmd = {0};
++	bool dp_active = false;
++	const uint8_t *imm_buf = tx_bufs && tx_bufs->count ? tx_bufs->buffers[0].buf : NULL;
++	size_t imm_len = tx_bufs && tx_bufs->count ? tx_bufs->buffers[0].len : 0;
++	data->dp_bus_cs = GQSPI_DP_BUS_CS_MASK;
++
++	if (config->dual_parallel && imm_buf && imm_len && imm_len <= 16) {
++		dp_active = xlnx_zynqmp_gqspi_dp_parse_cmd(imm_buf, imm_len, &dp_cmd);
++		if (dp_active) {
++			imm_buf = dp_cmd.bytes;
++			imm_len = dp_cmd.len;
++			LOG_DBG("DP cmd op=0x%02x addr=0x%02x%02x%02x bank=%u dummy=%d quad=%d "
++				"stripe=%d",
++				dp_cmd.bytes[0], dp_cmd.bytes[1], dp_cmd.bytes[2], dp_cmd.bytes[3],
++				dp_cmd.ear_bank, dp_cmd.has_dummy, dp_cmd.quad_data, dp_cmd.stripe);
++			if (dp_cmd.has_addr && dp_cmd.ear_bank != data->ear_bank) {
++				xlnx_zynqmp_gqspi_dp_set_ear(dev, dp_cmd.ear_bank);
++				/* EAR sequence used the FIFOs; reset them before this transfer */
++				xlnx_zynqmp_gqspi_write32(dev, GQSPI_FIFO_CTRL,
++							  GQSPI_FIFO_CTRL_RST_RX_FIFO_MASK |
++								  GQSPI_FIFO_CTRL_RST_TX_FIFO_MASK |
++								  GQSPI_FIFO_CTRL_RST_GEN_FIFO_MASK);
++			}
++		} else {
++			/* U-Boot sets SPI_XFER_LOWER (0x7000, lower bus + both CS) for
++			 * RDID / READ_SFDP / RDEAR, and uses 0xF000 for status reads.
++			 */
++			switch (imm_buf[0]) {
++			case 0x9F: /* RDID */
++			case 0x5A: /* READ_SFDP */
++			case 0xC5: /* RDEAR */
++				data->dp_bus_cs = GQSPI_DP_REG_BUS_CS_MASK;
++				break;
++			default:
++				break;
++			}
++		}
++	}
++
+ 	spi_context_buffers_setup(ctx, tx_bufs, rx_bufs, 1);
+ 
+ 	xlnx_zynqmp_gqspi_cs_control(dev, true);
+ 
+-	for (size_t buf = 0; buf < num_bufs; buf++) {
++	/* Send short command/address buffers as GenFIFO immediate data entries,
++	 * starting and draining the GenFIFO after each entry, as in the U-Boot
++	 * zynqmp_gqspi driver. TX FIFO DATA_XFER entries fail to address 4-byte
++	 * SPI NOR offsets on this controller.
++	 */
++	bool immediate_tx = (config->dual_parallel || (tx_bufs && tx_bufs->count == 1)) &&
++			    imm_buf && imm_len && imm_len <= 16;
++	if (immediate_tx) {
++		uint32_t genfifo_entry =
++			(GQSPI_GEN_FIFO_SPI_MODE_SINGLE << GQSPI_GEN_FIFO_SPI_MODE_SHIFT) |
++			GQSPI_GEN_FIFO_TX_EN_MASK |
++			(config->dual_parallel
++				 ? data->dp_bus_cs
++				 : (GQSPI_GEN_FIFO_CS_LOWER_MASK | GQSPI_GEN_FIFO_BUS_LOWER_MASK));
++
++		for (size_t i = 0; i < imm_len; i++) {
++			xlnx_zynqmp_gqspi_dp_fill_gen_fifo(dev, genfifo_entry | imm_buf[i]);
++			LOG_DBG("Immediate TX byte %zu: 0x%02x", i, imm_buf[i]);
++		}
++		spi_context_update_tx(ctx, 1, ctx->tx_len);
++	}
++
++	/* Quad Fast Read needs 8 dummy SCK cycles with no TX/RX, broadcast to
++	 * both chips (no stripe), matching U-Boot's 0xFD08 GenFIFO entry.
++	 */
++	if (config->dual_parallel && dp_active && dp_cmd.has_dummy) {
++		uint32_t dummy_entry = data->dp_bus_cs |
++				       (GQSPI_GEN_FIFO_SPI_MODE_QUAD << GQSPI_GEN_FIFO_SPI_MODE_SHIFT) |
++				       GQSPI_GEN_FIFO_DATA_XFER_MASK | GQSPI_DP_QUAD_DUMMY_CYCLES;
++		xlnx_zynqmp_gqspi_write32(dev, GQSPI_GEN_FIFO, dummy_entry);
++		LOG_DBG("DP dummy entry: 0x%08x", dummy_entry);
++	}
++
++	/* When command/address was sent via immediate entries, buf 0 (the dummy
++	 * RX placeholder matching the TX buffer) must not generate extra clocks.
++	 */
++	for (size_t buf = immediate_tx ? 1 : 0; buf < num_bufs; buf++) {
+ 		uint32_t genfifo_entry = GQSPI_GEN_FIFO_DATA_XFER_MASK;
+ 		size_t tx_bytes = 0;
+ 		size_t rx_bytes = 0;
+@@ -424,7 +698,28 @@ static int xlnx_zynqmp_gqspi_transceive(const struct device *dev, const struct s
+ 		}
+ 		transfer_bytes = max(tx_bytes, rx_bytes);
+ 
+-		if (ctx->config->slave == 1) {
++		if (config->dual_parallel) {
++			genfifo_entry |= data->dp_bus_cs;
++			if (dp_active && dp_cmd.stripe) {
++				genfifo_entry |= GQSPI_GEN_FIFO_STRIPE_MASK;
++			}
++			/* U-Boot's zynqmp_qspi_update_stripe() returns true for
++			 * RDID/SFDP/RDSR in dual-parallel, so register/ID RX uses
++			 * STRIPE. For status reads (1 byte), U-Boot's read_sr()
++			 * clocks 2 bytes (val[0] |= val[1]) even though Zephyr asks
++			 * for 1; a 1-byte RX with no STRIPE never fills RX FIFO.
++			 * Clock 2 striped bytes; service_fifos() only consumes 1.
++			 */
++			if (!dp_active && (genfifo_entry & GQSPI_GEN_FIFO_RX_EN_MASK) &&
++			    !(genfifo_entry & GQSPI_GEN_FIFO_TX_EN_MASK)) {
++				genfifo_entry |= GQSPI_GEN_FIFO_STRIPE_MASK;
++				if (transfer_bytes == 1) {
++					transfer_bytes = 2;
++				}
++				LOG_DBG("DP reg RX: stripe, %zu bytes, genfifo_entry: 0x%08x",
++					transfer_bytes, genfifo_entry);
++			}
++		} else if (ctx->config->slave == 1) {
+ 			genfifo_entry |= GQSPI_GEN_FIFO_CS_UPPER_MASK;
+ 			genfifo_entry |= config->shared_data_bus ? GQSPI_GEN_FIFO_BUS_LOWER_MASK
+ 								 : GQSPI_GEN_FIFO_BUS_UPPER_MASK;
+@@ -432,6 +727,9 @@ static int xlnx_zynqmp_gqspi_transceive(const struct device *dev, const struct s
+ 			genfifo_entry |=
+ 				GQSPI_GEN_FIFO_CS_LOWER_MASK | GQSPI_GEN_FIFO_BUS_LOWER_MASK;
+ 		}
++		if (config->dual_parallel && dp_active && dp_cmd.quad_data) {
++			bus_width = GQSPI_SELECT_MODE_QUADSPI;
++		}
+ 		switch (bus_width) {
+ 		case GQSPI_SELECT_MODE_DUALSPI:
+ 			genfifo_entry |= GQSPI_GEN_FIFO_SPI_MODE_DUAL
+@@ -597,6 +895,7 @@ static int xlnx_zynqmp_gqspi_init(const struct device *dev)
+ 	struct xlnx_zynqmp_gqspi_data *data = dev->data;
+ 
+ 	k_event_init(&data->event);
++	data->ear_bank = 0xff; /* Unknown until first dual-parallel access */
+ 
+ 	/* Ensure that GQSPI (vs. LQSPI) mode is active */
+ 	xlnx_zynqmp_gqspi_write32(dev, GQSPI_SEL, GQSPI_SEL_GQSPI_MASK);
+@@ -641,6 +940,33 @@ static int xlnx_zynqmp_gqspi_init(const struct device *dev)
+ 
+ 	spi_context_unlock_unconditionally(&data->ctx);
+ 
++	/* One-shot diagnostic: read 4 bytes at several offsets using the same
++	 * 0x0C FAST_READ4 4-byte-address path as the SPI NOR driver.
++	 */
++	static const uint32_t diag_addrs[] = {0x0, 0x1000000, 0x2000000, 0x2c00000};
++	const struct spi_config diag_cfg = {
++		.operation = SPI_OP_MODE_MASTER | SPI_WORD_SET(8),
++		.frequency = 10000000,
++		.slave = 0,
++	};
++	for (size_t i = 0; i < ARRAY_SIZE(diag_addrs); i++) {
++		uint32_t a = diag_addrs[i];
++		uint8_t tx[6] = {0x0c, (a >> 24) & 0xff, (a >> 16) & 0xff,
++				 (a >> 8) & 0xff, a & 0xff, 0x00};
++		uint8_t rx[4] = {0};
++		const struct spi_buf txb = {.buf = tx, .len = sizeof(tx)};
++		const struct spi_buf rxb[2] = {
++			{.buf = NULL, .len = sizeof(tx)},
++			{.buf = rx, .len = sizeof(rx)},
++		};
++		const struct spi_buf_set txs = {.buffers = &txb, .count = 1};
++		const struct spi_buf_set rxs = {.buffers = rxb, .count = 2};
++
++		int rc = xlnx_zynqmp_gqspi_transceive(dev, &diag_cfg, &txs, &rxs, false, NULL, NULL);
++		LOG_INF("DIAG read4 @0x%08x rc=%d: %02x %02x %02x %02x",
++			diag_addrs[i], rc, rx[0], rx[1], rx[2], rx[3]);
++	}
++
+ 	return 0;
+ }
+ 
+@@ -662,7 +988,8 @@ static const struct spi_driver_api xlnx_zynqmp_gqspi_driver_api = {
+ 		.base = DT_INST_REG_ADDR(n),                                                       \
+ 		.irq_config_func = xlnx_zynqmp_gqspi_config_func_##n,                              \
+ 		.ref_clock_freq = DT_INST_PROP(n, clock_frequency),                                \
+-		.shared_data_bus = DT_INST_NODE_HAS_PROP(n, shared_data_bus)};                     \
++		.shared_data_bus = DT_INST_NODE_HAS_PROP(n, shared_data_bus),                      \
++		.dual_parallel = DT_INST_NODE_HAS_PROP(n, dual_parallel)};                         \
+                                                                                                    \
+ 	static struct xlnx_zynqmp_gqspi_data xlnx_zynqmp_gqspi_data_##n = {                        \
+ 		SPI_CONTEXT_INIT_LOCK(xlnx_zynqmp_gqspi_data_##n, ctx),                            \
+diff --git a/dts/bindings/spi/xlnx,zynqmp-qspi-1.0.yaml b/dts/bindings/spi/xlnx,zynqmp-qspi-1.0.yaml
+index 54ca7e1ac76..ee152c697c9 100644
+--- a/dts/bindings/spi/xlnx,zynqmp-qspi-1.0.yaml
++++ b/dts/bindings/spi/xlnx,zynqmp-qspi-1.0.yaml
+@@ -24,3 +24,11 @@ properties:
+     description: |
+       Indicates that both "lower" and "upper" chip selects are used with
+       the "lower" data bus, rather than each using a dedicated data bus.
++
++  dual-parallel:
++    type: boolean
++    description: |
++      Indicates two identical QSPI memories connected in dual-parallel
++      (striped) mode: both buses and both chip selects are driven together,
++      the logical address is divided by two, and the Micron Extended Address
++      Register (EAR) selects the 16 MiB bank.

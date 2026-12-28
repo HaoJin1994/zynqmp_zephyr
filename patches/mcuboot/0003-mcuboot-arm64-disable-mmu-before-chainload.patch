@@ -1,0 +1,33 @@
+diff --git a/boot/zephyr/main.c b/boot/zephyr/main.c
+index 1494002e..8b220add 100644
+--- a/boot/zephyr/main.c
++++ b/boot/zephyr/main.c
+@@ -413,6 +413,28 @@ static void do_boot(struct boot_rsp *rsp)
+ 
+     /* Lock interrupts and dive into the entry point */
+     irq_lock();
++#if defined(CONFIG_ARM64)
++    /* Chain-loading on ARM64: the application's z_arm64_mm_init() expects
++     * SCTLR_EL1.M == 0 (MMU off) and builds its own page tables. Flush the
++     * data cache so the RAM-loaded image is visible, disable MMU/caches and
++     * invalidate TLBs before jumping to the physical load address.
++     */
++#if defined(CONFIG_BOOT_DISABLE_CACHES)
++    sys_cache_data_flush_all();
++    sys_cache_instr_flush_all();
++#endif
++    __asm__ volatile(
++        "dsb sy\n"
++        "mrs x0, sctlr_el1\n"
++        "bic x0, x0, #(1 << 0)\n"   /* SCTLR_M: MMU enable */
++        "bic x0, x0, #(1 << 2)\n"   /* SCTLR_C: data cache enable */
++        "msr sctlr_el1, x0\n"
++        "isb\n"
++        "tlbi vmalle1\n"
++        "dsb sy\n"
++        "isb\n"
++        : : : "x0", "memory");
++#endif
+     ((void (*)(void))start)();
+ }
+ #endif

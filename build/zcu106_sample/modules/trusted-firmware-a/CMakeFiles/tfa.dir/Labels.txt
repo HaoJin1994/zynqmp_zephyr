@@ -1,0 +1,13 @@
+# Target labels
+ tfa
+# Source files and their labels
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/CMakeFiles/tfa
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/CMakeFiles/tfa.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/CMakeFiles/tfa-complete.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-build.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-configure.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-download.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-install.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-mkdir.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-patch.rule
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/zcu106_sample/modules/trusted-firmware-a/tfa-prefix/src/tfa-stamp/tfa-update.rule

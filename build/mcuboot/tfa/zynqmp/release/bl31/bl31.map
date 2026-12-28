@@ -1,0 +1,1538 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/sip_svc_setup.o (symbol from plugin) (pm_setup)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_psci.o (symbol from plugin) (pm_get_shutdown_scope)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o) (pm_api_pinctrl_get_num_pins)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o) (pm_api_ioctl)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o) (pm_api_clock_get_num_clocks)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o) (pm_get_proc)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o) (pm_ipi_init)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memcpy.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o) (memcpy)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memmove.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt.o (symbol from plugin) (memmove)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/tf_log.o (symbol from plugin) (vprintf)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_fixup.o (symbol from plugin) (snprintf)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strlcpy.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_wrappers.o (symbol from plugin) (strlcpy)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strnlen.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_ro.o (symbol from plugin) (strnlen)
+/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memset.o)
+                              /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o) (memset)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .rodata.gic_reg_name
+                0x0000000000000000       0x92 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .rodata.cci_reg_name
+                0x0000000000000000       0x31 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .text.asm.crash_panic
+                0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+ .text.asm.console_cdns_core_getc
+                0x0000000000000000       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+ .text.asm.console_cdns_getc
+                0x0000000000000000        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .text.asm.flush_dcache_to_popa_range
+                0x0000000000000000       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .text.asm.flush_dcache_to_popa_range_mte2
+                0x0000000000000000       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .text.asm.dcsw_op_louis
+                0x0000000000000000       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .text.asm.dcsw_op_level3
+                0x0000000000000000       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.smc  0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.memcpy16
+                0x0000000000000000       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.disable_mmu_el3
+                0x0000000000000000       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.disable_mmu_icache_el3
+                0x0000000000000000        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.disable_mmu_el1
+                0x0000000000000000       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.disable_mmu_icache_el1
+                0x0000000000000000        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text.asm.fixup_gdt_reloc
+                0x0000000000000000       0x98 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .rodata.aem_generic_regs
+                0x0000000000000000        0x1 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .text.asm.aem_generic_cpu_reg_dump
+                0x0000000000000000        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .rodata.gic_reg_name
+                0x0000000000000000       0x92 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .rodata.cci_reg_name
+                0x0000000000000000       0x31 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.erratum_cortex_a53_826319_wa
+                0x0000000000000000       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.erratum_cortex_a53_836870_wa
+                0x0000000000000000       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .rodata.cortex_a53_regs
+                0x0000000000000000       0x36 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.cortex_a53_cpu_reg_dump
+                0x0000000000000000       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+ .text.asm.psci_do_pwrup_cache_maintenance
+                0x0000000000000000       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+ .text.asm.enable_mmu_direct_el1
+                0x0000000000000000       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+ .text.asm.enable_mmu_direct_el2
+                0x0000000000000000       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .text.asm.plat_report_exception
+                0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .text.asm.bl1_plat_prepare_exit
+                0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .text.asm.bl32_plat_enable_mmu
+                0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .text.asm.plat_handle_uncontainable_ea
+                0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .text.asm.plat_handle_double_fault
+                0x0000000000000000        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .text.pm_get_chipid
+                0x0000000000000000       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memcpy.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memcpy.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memcpy.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memmove.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memmove.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memmove.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .text.printf   0x0000000000000000       0x54 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .text.unsigned_num_print
+                0x0000000000000000      0x130 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .rodata.vsnprintf.str1.1
+                0x0000000000000000        0x3 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .text.vsnprintf
+                0x0000000000000000      0x558 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .rodata.vsnprintf
+                0x0000000000000000       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .text.snprintf
+                0x0000000000000000       0x50 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .comment       0x0000000000000000       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(snprintf.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strlcpy.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strlcpy.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strlcpy.o)
+ .text.strlcpy  0x0000000000000000       0x3c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strlcpy.o)
+ .comment       0x0000000000000000       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strlcpy.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strnlen.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strnlen.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strnlen.o)
+ .text.strnlen  0x0000000000000000       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strnlen.o)
+ .comment       0x0000000000000000       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(strnlen.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memset.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memset.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memset.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x00000000fffea000 0x0000000000016000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+                0x00000000fffea000                RAM_REGION_START = ORIGIN (RAM)
+                0x0000000000016000                RAM_REGION_LENGTH = LENGTH (RAM)
+                0x00000000fffea000                . = 0xfffea000
+                0x0000000000000001                ASSERT ((. == ALIGN (0x1000)), BL31_BASE address is not aligned on a page boundary.)
+                0x00000000fffea000                __BL31_START__ = .
+
+.text           0x00000000fffea000     0x8000
+                0x0000000000000001                ASSERT ((. == ALIGN (0x1000)), .text is not aligned on a page boundary.)
+                0x00000000fffea000                __TEXT_START__ = .
+ *bl31_entrypoint.o(SORT_BY_ALIGNMENT(.text*))
+ .text.asm.bl31_entrypoint
+                0x00000000fffea000      0x16c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+                0x00000000fffea000                bl31_entrypoint
+ .text.asm.bl31_warm_entrypoint
+                0x00000000fffea16c       0xc4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+                0x00000000fffea16c                bl31_warm_entrypoint
+ *(SORT_BY_ALIGNMENT(SORT_BY_NAME(.text*)))
+ .text.asm.plat_secondary_cold_boot_setup
+                0x00000000fffea230       0x28 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+                0x00000000fffea230                plat_secondary_cold_boot_setup
+ .text          0x00000000fffea258     0x3788 /tmp/ccPtnAi6.ltrans0.ltrans.o
+                0x00000000fffeb8ac                handle_sysreg_trap
+                0x00000000fffeb8b4                inject_undef64
+                0x00000000fffebaf8                get_interrupt_type_handler
+                0x00000000fffebb00                gicv2_cpuif_enable
+                0x00000000fffebcec                console_register
+                0x00000000fffebd20                putchar
+                0x00000000fffebdc8                tf_log
+                0x00000000fffebff8                bl31_main
+                0x00000000fffec4e4                bl31_setup
+                0x00000000fffeca40                mdelay
+                0x00000000fffecab4                bakery_lock_get
+                0x00000000fffecbdc                bakery_lock_release
+                0x00000000fffed4c4                psci_warmboot_entrypoint
+                0x00000000fffed694                plat_ic_get_pending_interrupt_type
+                0x00000000fffed6c8                ipi_mb_open
+                0x00000000fffed6f8                ipi_mb_enquire_status
+                0x00000000fffed73c                ipi_mb_notify
+                0x00000000fffed778                ipi_mb_ack
+                0x00000000fffed7a0                ipi_mb_enable_irq
+ .text.asm._cpu_data_by_index
+                0x00000000fffed9e0       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data.o
+                0x00000000fffed9e0                _cpu_data_by_index
+ .text.asm.aem_generic_cluster_pwr_dwn
+                0x00000000fffed9f8       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .text.asm.aem_generic_core_pwr_dwn
+                0x00000000fffeda10       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .text.asm.aem_generic_reset_func
+                0x00000000fffeda44       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .text.asm.asm_print_hex
+                0x00000000fffeda5c       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+                0x00000000fffeda5c                asm_print_hex
+                0x00000000fffeda60                asm_print_hex_bits
+ .text.asm.asm_print_newline
+                0x00000000fffeda8c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+                0x00000000fffeda8c                asm_print_newline
+ .text.asm.asm_print_str
+                0x00000000fffeda94       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+                0x00000000fffeda94                asm_print_str
+ .text.asm.bl31_plat_enable_mmu
+                0x00000000fffedaac        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+                0x00000000fffedaac                bl31_plat_enable_mmu
+ .text.asm.check_erratum_cortex_a53_1530924
+                0x00000000fffedab0        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_819472
+                0x00000000fffedab8        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_824069
+                0x00000000fffedac4        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_826319
+                0x00000000fffedad0        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_827319
+                0x00000000fffedadc        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_835769
+                0x00000000fffedae8       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_836870
+                0x00000000fffedb0c        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_843419
+                0x00000000fffedb18       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.check_erratum_cortex_a53_855873
+                0x00000000fffedb3c        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.clean_dcache_range
+                0x00000000fffedb48       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+                0x00000000fffedb48                clean_dcache_range
+ .text.asm.console_cdns_core_flush
+                0x00000000fffedb80       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+                0x00000000fffedb80                console_cdns_core_flush
+ .text.asm.console_cdns_core_init
+                0x00000000fffedb94       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+                0x00000000fffedb94                console_cdns_core_init
+ .text.asm.console_cdns_core_putc
+                0x00000000fffedbb0       0x28 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+                0x00000000fffedbb0                console_cdns_core_putc
+ .text.asm.console_cdns_flush
+                0x00000000fffedbd8        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+                0x00000000fffedbd8                console_cdns_flush
+ .text.asm.console_cdns_putc
+                0x00000000fffedbe0        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+                0x00000000fffedbe0                console_cdns_putc
+ .text.asm.console_cdns_register
+                0x00000000fffedbe8       0x48 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+                0x00000000fffedbe8                console_cdns_register
+ .text.asm.cortex_a53_cluster_pwr_dwn
+                0x00000000fffedc30       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.cortex_a53_core_pwr_dwn
+                0x00000000fffedc54       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.cortex_a53_disable_dcache
+                0x00000000fffedc6c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.cortex_a53_disable_smp
+                0x00000000fffedc80       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.cortex_a53_reset_func
+                0x00000000fffedc98       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .text.asm.cpu_get_rev_var
+                0x00000000fffedcd8       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+                0x00000000fffedcd8                cpu_get_rev_var
+ .text.asm.dcsw_op_all
+                0x00000000fffedce8       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+                0x00000000fffedce8                dcsw_op_all
+ .text.asm.dcsw_op_level1
+                0x00000000fffedcfc       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+                0x00000000fffedcfc                dcsw_op_level1
+ .text.asm.dcsw_op_level2
+                0x00000000fffedd0c       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+                0x00000000fffedd0c                dcsw_op_level2
+ .text.asm.do_dcsw_op
+                0x00000000fffedd1c       0xfc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .text.asm.el3_exit
+                0x00000000fffede18       0xc0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+                0x00000000fffede18                el3_exit
+ .text.asm.el3_panic
+                0x00000000fffeded8       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+                0x00000000fffeded8                el3_panic
+ .text.asm.elx_panic
+                0x00000000fffedf08        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+                0x00000000fffedf08                elx_panic
+ .text.asm.enable_mmu_direct_el3
+                0x00000000fffedf0c       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+                0x00000000fffedf0c                enable_mmu_direct_el3
+ .text.asm.flush_dcache_range
+                0x00000000fffedf64       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+                0x00000000fffedf64                flush_dcache_range
+ .text.asm.get_cpu_ops_ptr
+                0x00000000fffedf9c       0x48 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+                0x00000000fffedf9c                get_cpu_ops_ptr
+ .text.asm.handle_interrupt_exception
+                0x00000000fffedfe4       0x54 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .text.asm.imp_def_el3_handler
+                0x00000000fffee038       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .text.asm.init_cpu_ops
+                0x00000000fffee070       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+                0x00000000fffee070                init_cpu_ops
+ .text.asm.inv_dcache_range
+                0x00000000fffee090       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+                0x00000000fffee090                inv_dcache_range
+ .text.asm.plat_crash_console_flush
+                0x00000000fffee0c8       0x54 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+                0x00000000fffee0c8                plat_crash_console_flush
+ .text.asm.plat_crash_console_init
+                0x00000000fffee11c       0x48 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+                0x00000000fffee11c                plat_crash_console_init
+ .text.asm.plat_crash_console_putc
+                0x00000000fffee164       0x84 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+                0x00000000fffee164                plat_crash_console_putc
+ .text.asm.plat_disable_acp
+                0x00000000fffee1e8        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+                0x00000000fffee1e8                plat_disable_acp
+ .text.asm.plat_get_my_stack
+                0x00000000fffee1ec       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+                0x00000000fffee1ec                plat_get_my_stack
+ .text.asm.plat_handle_el3_ea
+                0x00000000fffee208        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+                0x00000000fffee208                plat_handle_el3_ea
+ .text.asm.plat_is_my_cpu_primary
+                0x00000000fffee20c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+                0x00000000fffee20c                plat_is_my_cpu_primary
+ .text.asm.plat_my_core_pos
+                0x00000000fffee220        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+                0x00000000fffee220                plat_my_core_pos
+ .text.asm.plat_panic_handler
+                0x00000000fffee228        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+                0x00000000fffee228                plat_panic_handler
+ .text.asm.plat_reset_handler
+                0x00000000fffee230        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+                0x00000000fffee230                plat_reset_handler
+ .text.asm.plat_set_my_stack
+                0x00000000fffee234       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+                0x00000000fffee234                plat_set_my_stack
+ .text.asm.platform_mem_init
+                0x00000000fffee244        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+                0x00000000fffee244                platform_mem_init
+ .text.asm.prepare_cpu_pwr_dwn
+                0x00000000fffee248       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+                0x00000000fffee248                prepare_cpu_pwr_dwn
+ .text.asm.prepare_el3_entry
+                0x00000000fffee26c       0x9c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+                0x00000000fffee26c                prepare_el3_entry
+ .text.asm.psci_do_pwrdown_cache_maintenance
+                0x00000000fffee308       0x3c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+                0x00000000fffee308                psci_do_pwrdown_cache_maintenance
+ .text.asm.psci_power_down_wfi
+                0x00000000fffee344        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+                0x00000000fffee344                psci_power_down_wfi
+ .text.asm.reflect_pending_async_ea_to_lower_el
+                0x00000000fffee350       0x80 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .text.asm.report_unhandled_exception
+                0x00000000fffee3d0        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+                0x00000000fffee3d0                report_unhandled_exception
+                0x00000000fffee3d0                report_unhandled_interrupt
+ .text.asm.restore_gp_pmcr_pauth_regs
+                0x00000000fffee3d4       0x50 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+                0x00000000fffee3d4                restore_gp_pmcr_pauth_regs
+ .text.asm.save_and_update_ptw_el1_sys_regs
+                0x00000000fffee424       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+                0x00000000fffee424                save_and_update_ptw_el1_sys_regs
+ .text.asm.spin_lock
+                0x00000000fffee458       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+                0x00000000fffee458                spin_lock
+ .text.asm.spin_unlock
+                0x00000000fffee478        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+                0x00000000fffee478                spin_unlock
+ .text.asm.sync_exception_handler
+                0x00000000fffee480      0x110 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .text.asm.zeromem
+                0x00000000fffee590        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+                0x00000000fffee590                zeromem
+ .text.asm.zeromem_dczva
+                0x00000000fffee598       0xe8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+                0x00000000fffee598                zero_normalmem
+ .text.asm.zynqmp_calc_core_pos
+                0x00000000fffee680       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+                0x00000000fffee680                zynqmp_calc_core_pos
+ .text.check_api_dependency
+                0x00000000fffee690       0xa8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffee690                check_api_dependency
+ .text.memcpy   0x00000000fffee738       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memcpy.o)
+                0x00000000fffee738                memcpy
+ .text.memmove  0x00000000fffee758       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memmove.o)
+                0x00000000fffee758                memmove
+ .text.memset   0x00000000fffee78c       0x74 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memset.o)
+                0x00000000fffee78c                memset
+ .text.pm_abort_suspend
+                0x00000000fffee800       0x48 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffee800                pm_abort_suspend
+ .text.pm_aes_engine
+                0x00000000fffee848       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffee848                pm_aes_engine
+ .text.pm_api_clock_get_attributes
+                0x00000000fffee878       0x44 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffee878                pm_api_clock_get_attributes
+ .text.pm_api_clock_get_fixedfactor_params
+                0x00000000fffee8bc       0xa0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffee8bc                pm_api_clock_get_fixedfactor_params
+ .text.pm_api_clock_get_max_divisor
+                0x00000000fffee95c       0x7c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffee95c                pm_api_clock_get_max_divisor
+ .text.pm_api_clock_get_name
+                0x00000000fffee9d8       0xa0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffee9d8                pm_api_clock_get_name
+ .text.pm_api_clock_get_num_clocks
+                0x00000000fffeea78       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffeea78                pm_api_clock_get_num_clocks
+ .text.pm_api_clock_get_parents
+                0x00000000fffeea88       0xcc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffeea88                pm_api_clock_get_parents
+ .text.pm_api_clock_get_topology
+                0x00000000fffeeb54       0xd4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffeeb54                pm_api_clock_get_topology
+ .text.pm_api_ioctl
+                0x00000000fffeec28      0x4a4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+                0x00000000fffeec28                pm_api_ioctl
+ .text.pm_api_pinctrl_get_function_groups
+                0x00000000fffef0cc       0xa0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                0x00000000fffef0cc                pm_api_pinctrl_get_function_groups
+ .text.pm_api_pinctrl_get_function_name
+                0x00000000fffef16c       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                0x00000000fffef16c                pm_api_pinctrl_get_function_name
+ .text.pm_api_pinctrl_get_num_func_groups
+                0x00000000fffef1a0       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                0x00000000fffef1a0                pm_api_pinctrl_get_num_func_groups
+ .text.pm_api_pinctrl_get_num_functions
+                0x00000000fffef1d4       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                0x00000000fffef1d4                pm_api_pinctrl_get_num_functions
+ .text.pm_api_pinctrl_get_num_pins
+                0x00000000fffef1e4       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                0x00000000fffef1e4                pm_api_pinctrl_get_num_pins
+ .text.pm_api_pinctrl_get_pin_groups
+                0x00000000fffef1f4       0xb0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+                0x00000000fffef1f4                pm_api_pinctrl_get_pin_groups
+ .text.pm_client_abort_suspend
+                0x00000000fffef2a4       0x50 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000fffef2a4                pm_client_abort_suspend
+ .text.pm_client_suspend
+                0x00000000fffef2f4      0x154 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000fffef2f4                pm_client_suspend
+ .text.pm_client_wakeup
+                0x00000000fffef448       0x64 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000fffef448                pm_client_wakeup
+ .text.pm_clock_disable
+                0x00000000fffef4ac       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffef4ac                pm_clock_disable
+ .text.pm_clock_enable
+                0x00000000fffef4e4       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffef4e4                pm_clock_enable
+ .text.pm_clock_gate
+                0x00000000fffef51c       0x54 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .text.pm_clock_get_pll
+                0x00000000fffef570       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef570                pm_clock_get_pll
+ .text.pm_clock_get_pll_by_related_clk
+                0x00000000fffef5b0       0x64 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef5b0                pm_clock_get_pll_by_related_clk
+ .text.pm_clock_get_pll_mode
+                0x00000000fffef614       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef614                pm_clock_get_pll_mode
+ .text.pm_clock_get_pll_node_id
+                0x00000000fffef64c       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef64c                pm_clock_get_pll_node_id
+ .text.pm_clock_getdivider
+                0x00000000fffef67c       0xf4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffef67c                pm_clock_getdivider
+ .text.pm_clock_getparent
+                0x00000000fffef770       0x68 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffef770                pm_clock_getparent
+ .text.pm_clock_getstate
+                0x00000000fffef7d8       0x64 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffef7d8                pm_clock_getstate
+ .text.pm_clock_has_div
+                0x00000000fffef83c       0x6c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef83c                pm_clock_has_div
+ .text.pm_clock_id_is_valid
+                0x00000000fffef8a8       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef8a8                pm_clock_id_is_valid
+ .text.pm_clock_pll_disable
+                0x00000000fffef8dc       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef8dc                pm_clock_pll_disable
+ .text.pm_clock_pll_enable
+                0x00000000fffef8f4       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef8f4                pm_clock_pll_enable
+ .text.pm_clock_pll_get_parent
+                0x00000000fffef924       0x64 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef924                pm_clock_pll_get_parent
+ .text.pm_clock_pll_get_state
+                0x00000000fffef988       0x50 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef988                pm_clock_pll_get_state
+ .text.pm_clock_pll_set_parent
+                0x00000000fffef9d8       0x4c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffef9d8                pm_clock_pll_set_parent
+ .text.pm_clock_set_pll_mode
+                0x00000000fffefa24       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000fffefa24                pm_clock_set_pll_mode
+ .text.pm_clock_setdivider
+                0x00000000fffefa58       0xa0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefa58                pm_clock_setdivider
+ .text.pm_clock_setparent
+                0x00000000fffefaf8       0x6c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefaf8                pm_clock_setparent
+ .text.pm_clock_valid
+                0x00000000fffefb64       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .text.pm_efuse_access
+                0x00000000fffefb98       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefb98                pm_efuse_access
+ .text.pm_feature_check
+                0x00000000fffefbc8      0x138 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefbc8                pm_feature_check
+ .text.pm_force_powerdown
+                0x00000000fffefd00       0x48 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefd00                pm_force_powerdown
+ .text.pm_fpga_get_status
+                0x00000000fffefd48       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefd48                pm_fpga_get_status
+ .text.pm_fpga_load
+                0x00000000fffefd78       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefd78                pm_fpga_load
+ .text.pm_fpga_read
+                0x00000000fffefdb0       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefdb0                pm_fpga_read
+ .text.pm_get_api_version
+                0x00000000fffefde8       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefde8                pm_get_api_version
+ .text.pm_get_callbackdata
+                0x00000000fffefe18       0x5c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefe18                pm_get_callbackdata
+ .text.pm_get_node_status
+                0x00000000fffefe74       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefe74                pm_get_node_status
+ .text.pm_get_proc
+                0x00000000fffefea8       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000fffefea8                pm_get_proc
+ .text.pm_get_shutdown_scope
+                0x00000000fffefec4        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefec4                pm_get_shutdown_scope
+ .text.pm_ioctl
+                0x00000000fffefed0        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000fffefed0                pm_ioctl
+ .text.pm_ioctl_sd_dll_reset
+                0x00000000fffefed4       0x8c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ .text.pm_ipi_buff_read_callb
+                0x00000000fffeff60       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000fffeff60                pm_ipi_buff_read_callb
+ .text.pm_ipi_init
+                0x00000000fffeff90        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000fffeff90                pm_ipi_init
+ .text.pm_ipi_irq_clear
+                0x00000000fffeff9c        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000fffeff9c                pm_ipi_irq_clear
+ .text.pm_ipi_irq_enable
+                0x00000000fffeffa8        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000fffeffa8                pm_ipi_irq_enable
+ .text.pm_ipi_irq_status
+                0x00000000fffeffb4       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000fffeffb4                pm_ipi_irq_status
+ .text.pm_ipi_send
+                0x00000000fffeffd4       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000fffeffd4                pm_ipi_send
+ .text.pm_ipi_send_common.isra.0
+                0x00000000ffff002c       0x3c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+ .text.pm_ipi_send_non_blocking
+                0x00000000ffff0068       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000ffff0068                pm_ipi_send_non_blocking
+ .text.pm_ipi_send_sync
+                0x00000000ffff00c0       0xa4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+                0x00000000ffff00c0                pm_ipi_send_sync
+ .text.pm_mmio_read
+                0x00000000ffff0164       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0164                pm_mmio_read
+ .text.pm_mmio_write
+                0x00000000ffff0198       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0198                pm_mmio_write
+ .text.pm_pll_get_mode
+                0x00000000ffff01d0       0x48 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff01d0                pm_pll_get_mode
+ .text.pm_pll_get_parameter
+                0x00000000ffff0218       0x4c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0218                pm_pll_get_parameter
+ .text.pm_pll_set_mode
+                0x00000000ffff0264       0x50 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0264                pm_pll_set_mode
+ .text.pm_pll_set_parameter
+                0x00000000ffff02b4       0x54 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff02b4                pm_pll_set_parameter
+ .text.pm_query_data
+                0x00000000ffff0308       0xfc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0308                pm_query_data
+ .text.pm_register_access
+                0x00000000ffff0404       0x7c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0404                pm_register_access
+ .text.pm_req_node
+                0x00000000ffff0480       0x4c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0480                pm_req_node
+ .text.pm_req_suspend
+                0x00000000ffff04cc       0x4c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff04cc                pm_req_suspend
+ .text.pm_req_wakeup
+                0x00000000ffff0518       0x5c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0518                pm_req_wakeup
+ .text.pm_rsa_core
+                0x00000000ffff0574       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0574                pm_rsa_core
+ .text.pm_secure_image
+                0x00000000ffff05ac       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff05ac                pm_secure_image
+ .text.pm_secure_rsaaes
+                0x00000000ffff05e4       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff05e4                pm_secure_rsaaes
+ .text.pm_self_suspend
+                0x00000000ffff061c       0x78 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff061c                pm_self_suspend
+ .text.pm_set_requirement
+                0x00000000ffff0694       0x4c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0694                pm_set_requirement
+ .text.pm_set_suspend_mode
+                0x00000000ffff06e0       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000ffff06e0                pm_set_suspend_mode
+ .text.pm_set_wakeup_source
+                0x00000000ffff0700       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0700                pm_set_wakeup_source
+ .text.pm_setup
+                0x00000000ffff0738       0x88 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+                0x00000000ffff0738                pm_setup
+ .text.pm_sha_hash
+                0x00000000ffff07c0       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff07c0                pm_sha_hash
+ .text.pm_smc_handler
+                0x00000000ffff07f8      0x328 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+                0x00000000ffff07f8                pm_smc_handler
+ .text.pm_system_shutdown
+                0x00000000ffff0b20       0x44 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+                0x00000000ffff0b20                pm_system_shutdown
+ .text.tfa_ioctl_bitmask
+                0x00000000ffff0b64       0xac /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+                0x00000000ffff0b64                tfa_ioctl_bitmask
+ .text.unsigned_num_print.part.0
+                0x00000000ffff0c10       0xf4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .text.vprintf  0x00000000ffff0d04      0x4a0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+                0x00000000ffff0d04                vprintf
+ *(SORT_BY_ALIGNMENT(.vectors))
+ *fill*         0x00000000ffff11a4      0x65c 
+ .vectors       0x00000000ffff1800      0x800 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+                0x00000000ffff1800                sync_exception_sp_el0
+                0x00000000ffff1800                runtime_exceptions
+                0x00000000ffff1880                irq_sp_el0
+                0x00000000ffff1900                fiq_sp_el0
+                0x00000000ffff1980                serror_sp_el0
+                0x00000000ffff1a00                sync_exception_sp_elx
+                0x00000000ffff1a80                irq_sp_elx
+                0x00000000ffff1b00                fiq_sp_elx
+                0x00000000ffff1b80                serror_sp_elx
+                0x00000000ffff1c00                sync_exception_aarch64
+                0x00000000ffff1c80                irq_aarch64
+                0x00000000ffff1d00                fiq_aarch64
+                0x00000000ffff1d80                serror_aarch64
+                0x00000000ffff1e00                sync_exception_aarch32
+                0x00000000ffff1e80                irq_aarch32
+                0x00000000ffff1f00                fiq_aarch32
+                0x00000000ffff1f80                serror_aarch32
+                0x00000000ffff2000                __TEXT_END_UNALIGNED__ = .
+                0x00000000ffff2000                . = ALIGN (0x1000)
+                0x00000000ffff2000                __TEXT_END__ = .
+
+.iplt           0x00000000ffff2000        0x0
+ .iplt          0x00000000ffff2000        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+
+.rodata         0x00000000ffff2000     0x1000
+                0x00000000ffff2000                __RODATA_START__ = .
+ *(SORT_BY_ALIGNMENT(.rodata*))
+ .rodata.str1.8
+                0x00000000ffff2000       0x6a /tmp/ccPtnAi6.ltrans0.ltrans.o
+ *fill*         0x00000000ffff206a        0x6 
+ .rodata        0x00000000ffff2070      0x2ac /tmp/ccPtnAi6.ltrans0.ltrans.o
+ *fill*         0x00000000ffff231c        0x4 
+ .rodata.errata_entries
+                0x00000000ffff2320       0x90 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .rodata.zynqmp_pin_groups
+                0x00000000ffff23b0      0x270 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .rodata.pm_procs_all
+                0x00000000ffff2620       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .rodata.apu_ipi
+                0x00000000ffff2660       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .rodata.pm_smc_handler
+                0x00000000ffff2670       0x7e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ *fill*         0x00000000ffff26ee        0x2 
+ .rodata.pm_query_data
+                0x00000000ffff26f0        0xd /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ *fill*         0x00000000ffff26fd        0x3 
+ .rodata.pm_api_ioctl
+                0x00000000ffff2700       0x26 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ *fill*         0x00000000ffff2726        0x2 
+ .rodata        0x00000000ffff2728       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ .rodata.pm_clk_invalid_list
+                0x00000000ffff2768       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .rodata.irq_node_map
+                0x00000000ffff27c0      0x154 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .rodata.vprintf
+                0x00000000ffff2914       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .rodata.str1.1
+                0x00000000ffff2944      0x281 /tmp/ccPtnAi6.ltrans0.ltrans.o
+ .rodata.panic_str
+                0x00000000ffff2bc5       0x11 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+ .rodata.errata_entries
+                0x00000000ffff2bd6        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .rodata.pm_setup.str1.1
+                0x00000000ffff2bd6       0x93 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .rodata.tfa_expected_ver_id
+                0x00000000ffff2c69       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .rodata.api_dep_table
+                0x00000000ffff2ca9       0x50 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .rodata.pm_api_pinctrl_get_function_name.str1.1
+                0x00000000ffff2cf9       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .rodata.pm_api_clock_get_name.str1.1
+                0x00000000ffff2d09        0xb /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .rodata.vprintf.str1.1
+                0x00000000ffff2d14        0x3 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+                0x00000000ffff2d18                . = ALIGN (0x8)
+ *fill*         0x00000000ffff2d17        0x1 
+                0x00000000ffff2d18                __RT_SVC_DESCS_START__ = .
+ *(SORT_BY_ALIGNMENT(.rt_svc_descs))
+ .rt_svc_descs  0x00000000ffff2d18       0x60 /tmp/ccPtnAi6.ltrans0.ltrans.o
+                0x00000000ffff2d78                __RT_SVC_DESCS_END__ = .
+                0x00000000ffff2d78                . = ALIGN (0x8)
+                0x00000000ffff2d78                __FCONF_POPULATOR_START__ = .
+ *(SORT_BY_ALIGNMENT(.fconf_populator))
+                0x00000000ffff2d78                __FCONF_POPULATOR_END__ = .
+                0x00000000ffff2d78                . = ALIGN (0x8)
+                0x00000000ffff2d78                __PMF_SVC_DESCS_START__ = .
+ *(SORT_BY_ALIGNMENT(.pmf_svc_descs))
+                0x00000000ffff2d78                __PMF_SVC_DESCS_END__ = .
+                0x00000000ffff2d78                . = ALIGN (0x8)
+                0x00000000ffff2d78                __PARSER_LIB_DESCS_START__ = .
+ *(SORT_BY_ALIGNMENT(.img_parser_lib_descs))
+                0x00000000ffff2d78                __PARSER_LIB_DESCS_END__ = .
+                0x00000000ffff2d78                . = ALIGN (0x8)
+                0x00000000ffff2d78                __CPU_OPS_START__ = .
+ *(SORT_BY_ALIGNMENT(.cpu_ops))
+ .cpu_ops       0x00000000ffff2d78       0x70 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .cpu_ops       0x00000000ffff2de8       0x38 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+                0x00000000ffff2e20                __CPU_OPS_END__ = .
+                0x00000000ffff2e20                . = ALIGN (0x8)
+                0x00000000ffff2e20                __GOT_START__ = .
+ *(SORT_BY_ALIGNMENT(.got))
+                0x00000000ffff2e20                __GOT_END__ = .
+                0x00000000ffff2e20                . = ALIGN (0x8)
+                0x00000000ffff2e20                __pubsub_psci_cpu_on_finish_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_psci_cpu_on_finish))
+                0x00000000ffff2e20                __pubsub_psci_cpu_on_finish_end = .
+                0x00000000ffff2e20                __pubsub_psci_suspend_pwrdown_start_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_psci_suspend_pwrdown_start))
+                0x00000000ffff2e20                __pubsub_psci_suspend_pwrdown_start_end = .
+                0x00000000ffff2e20                __pubsub_psci_suspend_pwrdown_finish_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_psci_suspend_pwrdown_finish))
+                0x00000000ffff2e20                __pubsub_psci_suspend_pwrdown_finish_end = .
+                0x00000000ffff2e20                __pubsub_cm_entering_secure_world_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_cm_entering_secure_world))
+                0x00000000ffff2e20                __pubsub_cm_entering_secure_world_end = .
+                0x00000000ffff2e20                __pubsub_cm_exited_secure_world_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_cm_exited_secure_world))
+                0x00000000ffff2e20                __pubsub_cm_exited_secure_world_end = .
+                0x00000000ffff2e20                __pubsub_cm_entering_normal_world_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_cm_entering_normal_world))
+                0x00000000ffff2e20                __pubsub_cm_entering_normal_world_end = .
+                0x00000000ffff2e20                __pubsub_cm_exited_normal_world_start = .
+ *(SORT_BY_ALIGNMENT(.__pubsub_cm_exited_normal_world))
+                0x00000000ffff2e20                __pubsub_cm_exited_normal_world_end = .
+                0x00000000ffff2e20                __RODATA_END_UNALIGNED__ = .
+                0x00000000ffff3000                . = ALIGN (0x1000)
+ *fill*         0x00000000ffff2e20      0x1e0 
+                0x00000000ffff3000                __RODATA_END__ = .
+                0x0000000000000001                ASSERT ((__CPU_OPS_END__ > __CPU_OPS_START__), cpu_ops not defined for this platform.)
+                0x00000000ffff3000                __RW_START__ = .
+
+.data           0x00000000ffff3000     0x34e3
+                0x00000000ffff3000                __DATA_START__ = .
+ *(SORT_BY_ALIGNMENT(.data*))
+ .data          0x00000000ffff3000       0x68 /tmp/ccPtnAi6.ltrans0.ltrans.o
+ .data.crash_console_reg_stash
+                0x00000000ffff3068       0x28 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .data.clocks   0x00000000ffff3090     0x1530 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.primary_proc
+                0x00000000ffff45c0        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000ffff45c0                primary_proc
+ .data.crash_console_spinlock
+                0x00000000ffff45c8        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .data.pm_shutdown_scope
+                0x00000000ffff45cc        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .data.pm_plls  0x00000000ffff45d0       0x8c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.107
+                0x00000000ffff465c        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.106
+                0x00000000ffff4668        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.105
+                0x00000000ffff4674        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.104
+                0x00000000ffff4680        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.103
+                0x00000000ffff468c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.102
+                0x00000000ffff46a0        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.101
+                0x00000000ffff46a8        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.100
+                0x00000000ffff46b0        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.99
+                0x00000000ffff46bc        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.98
+                0x00000000ffff46c4        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.97
+                0x00000000ffff46cc        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.96
+                0x00000000ffff46d4        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.95
+                0x00000000ffff46dc        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.94
+                0x00000000ffff46e4        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.93
+                0x00000000ffff46ec        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.92
+                0x00000000ffff46f4        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.91
+                0x00000000ffff46fc        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.90
+                0x00000000ffff4704        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.89
+                0x00000000ffff470c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.88
+                0x00000000ffff4714        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.87
+                0x00000000ffff471c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.86
+                0x00000000ffff4724        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.85
+                0x00000000ffff472c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.84
+                0x00000000ffff4740       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.83
+                0x00000000ffff4754       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.82
+                0x00000000ffff4768       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.81
+                0x00000000ffff477c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.80
+                0x00000000ffff4790       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.79
+                0x00000000ffff47b4       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.78
+                0x00000000ffff47c8       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.77
+                0x00000000ffff47dc       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.76
+                0x00000000ffff47f0       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.75
+                0x00000000ffff4804       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.74
+                0x00000000ffff4818       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.73
+                0x00000000ffff482c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.72
+                0x00000000ffff4840       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.71
+                0x00000000ffff4854       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.70
+                0x00000000ffff4868        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.69
+                0x00000000ffff4874       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.68
+                0x00000000ffff4888       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.67
+                0x00000000ffff489c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.66
+                0x00000000ffff48b0       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.65
+                0x00000000ffff48c4       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.64
+                0x00000000ffff48d8       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.63
+                0x00000000ffff48ec       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.62
+                0x00000000ffff4900       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.61
+                0x00000000ffff4914       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.60
+                0x00000000ffff4928       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.59
+                0x00000000ffff493c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.58
+                0x00000000ffff4950       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.57
+                0x00000000ffff4964       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.56
+                0x00000000ffff4978       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.55
+                0x00000000ffff498c        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.54
+                0x00000000ffff4998        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.53
+                0x00000000ffff49a4        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.52
+                0x00000000ffff49b0        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.51
+                0x00000000ffff49bc       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.50
+                0x00000000ffff49d0       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.49
+                0x00000000ffff49e4       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.48
+                0x00000000ffff49f8       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.47
+                0x00000000ffff4a0c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.46
+                0x00000000ffff4a20       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.45
+                0x00000000ffff4a34       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.44
+                0x00000000ffff4a48       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.43
+                0x00000000ffff4a5c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.42
+                0x00000000ffff4a70       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.41
+                0x00000000ffff4a84       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.40
+                0x00000000ffff4a98       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.39
+                0x00000000ffff4aac        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.38
+                0x00000000ffff4ab8       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.37
+                0x00000000ffff4acc       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.36
+                0x00000000ffff4ae0       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.35
+                0x00000000ffff4af4       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.34
+                0x00000000ffff4b08       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.33
+                0x00000000ffff4b1c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.32
+                0x00000000ffff4b30       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.31
+                0x00000000ffff4b44        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.30
+                0x00000000ffff4b4c       0x14 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.29
+                0x00000000ffff4b60        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.28
+                0x00000000ffff4b6c       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.27
+                0x00000000ffff4b90        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.26
+                0x00000000ffff4b9c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.25
+                0x00000000ffff4ba4       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.24
+                0x00000000ffff4bc8        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.23
+                0x00000000ffff4bd0        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.22
+                0x00000000ffff4bdc       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.21
+                0x00000000ffff4c00        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.20
+                0x00000000ffff4c0c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.19
+                0x00000000ffff4c14       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.18
+                0x00000000ffff4c38        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.17
+                0x00000000ffff4c40        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.16
+                0x00000000ffff4c4c       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.15
+                0x00000000ffff4c70        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.14
+                0x00000000ffff4c7c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.13
+                0x00000000ffff4c84       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.12
+                0x00000000ffff4ca8        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.11
+                0x00000000ffff4cb0        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.10
+                0x00000000ffff4cbc       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.9
+                0x00000000ffff4ce0        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.8
+                0x00000000ffff4cec        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.7
+                0x00000000ffff4cf4       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.6
+                0x00000000ffff4d18        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.5
+                0x00000000ffff4d20        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.4
+                0x00000000ffff4d2c       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.3
+                0x00000000ffff4d50        0xc /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.2
+                0x00000000ffff4d5c        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.1
+                0x00000000ffff4d64       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.0
+                0x00000000ffff4d88        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.can_mio_parents
+                0x00000000ffff4d90      0x13c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.__compound_literal.77
+                0x00000000ffff4ecc       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.76
+                0x00000000ffff4ee8       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.75
+                0x00000000ffff4f0c       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.74
+                0x00000000ffff4f30       0x22 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.73
+                0x00000000ffff4f52       0x22 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.72
+                0x00000000ffff4f74       0x22 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.71
+                0x00000000ffff4f96       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.70
+                0x00000000ffff4fba       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.69
+                0x00000000ffff4fda       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.68
+                0x00000000ffff4ffa       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.67
+                0x00000000ffff501a       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.66
+                0x00000000ffff503a       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.65
+                0x00000000ffff506a       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.64
+                0x00000000ffff5086       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.63
+                0x00000000ffff50b6       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.62
+                0x00000000ffff50d2       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.61
+                0x00000000ffff50ee       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.60
+                0x00000000ffff510a       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.59
+                0x00000000ffff5126       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.58
+                0x00000000ffff5142       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.57
+                0x00000000ffff515e       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.56
+                0x00000000ffff517a       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.55
+                0x00000000ffff5196       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.54
+                0x00000000ffff51b2       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.53
+                0x00000000ffff51ce       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.52
+                0x00000000ffff51ea       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.51
+                0x00000000ffff5206       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.50
+                0x00000000ffff5236       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.49
+                0x00000000ffff5266       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.48
+                0x00000000ffff5286       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.47
+                0x00000000ffff52aa       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.46
+                0x00000000ffff52ce       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.45
+                0x00000000ffff52f2       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.44
+                0x00000000ffff5312       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.43
+                0x00000000ffff5332       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.42
+                0x00000000ffff5352       0x26 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.41
+                0x00000000ffff5378       0x24 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.40
+                0x00000000ffff539c       0x34 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.39
+                0x00000000ffff53d0       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.38
+                0x00000000ffff53f0       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.37
+                0x00000000ffff5420       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.36
+                0x00000000ffff543c       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.35
+                0x00000000ffff5458       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.34
+                0x00000000ffff5474       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.33
+                0x00000000ffff5490       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.32
+                0x00000000ffff54ac       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.31
+                0x00000000ffff54c8       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.30
+                0x00000000ffff54e4       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.29
+                0x00000000ffff5500       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.28
+                0x00000000ffff551c       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.27
+                0x00000000ffff5538       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.26
+                0x00000000ffff5554       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.25
+                0x00000000ffff5572       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.24
+                0x00000000ffff558e       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.23
+                0x00000000ffff55aa       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.22
+                0x00000000ffff55c6       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.21
+                0x00000000ffff55f6       0x30 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.20
+                0x00000000ffff5626       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.19
+                0x00000000ffff5646       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.18
+                0x00000000ffff5666       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.17
+                0x00000000ffff5686       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.16
+                0x00000000ffff56a6       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.15
+                0x00000000ffff56c6       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.14
+                0x00000000ffff56e6       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.13
+                0x00000000ffff5706       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.12
+                0x00000000ffff5726       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.11
+                0x00000000ffff5742       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.10
+                0x00000000ffff575e       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.9
+                0x00000000ffff577a       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.8
+                0x00000000ffff5796       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.7
+                0x00000000ffff57b2       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.6
+                0x00000000ffff57ce       0x1c /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.5
+                0x00000000ffff57ea       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.4
+                0x00000000ffff5808       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.3
+                0x00000000ffff5826       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.2
+                0x00000000ffff5844       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.1
+                0x00000000ffff5862       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.__compound_literal.0
+                0x00000000ffff5880       0x1e /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.pinctrl_functions
+                0x00000000ffff589e      0x474 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .data.timestamp_ref_nodes
+                0x00000000ffff5d12       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.dll_ref_nodes
+                0x00000000ffff5d2a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.cpu_r5_core_nodes
+                0x00000000ffff5d32        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.can1_nodes
+                0x00000000ffff5d3a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.can0_nodes
+                0x00000000ffff5d42        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.can1_mio_nodes
+                0x00000000ffff5d4a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.can0_mio_nodes
+                0x00000000ffff5d52        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem_tsu_nodes
+                0x00000000ffff5d5a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem_rx_nodes
+                0x00000000ffff5d62        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem_tx_nodes
+                0x00000000ffff5d6a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem3_ref_nodes
+                0x00000000ffff5d72        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem2_ref_nodes
+                0x00000000ffff5d7a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem1_ref_nodes
+                0x00000000ffff5d82        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem0_ref_nodes
+                0x00000000ffff5d8a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gem_ref_ungated_nodes
+                0x00000000ffff5d92       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gpu_pp1_nodes
+                0x00000000ffff5daa        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.gpu_pp0_nodes
+                0x00000000ffff5db2        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.pl_nodes
+                0x00000000ffff5dba       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.ddr_nodes
+                0x00000000ffff5dda       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.wdt_nodes
+                0x00000000ffff5dea        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.acpu_full_nodes
+                0x00000000ffff5df2        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.acpu_half_nodes
+                0x00000000ffff5dfa       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.rpll_to_fpd_nodes
+                0x00000000ffff5e0a        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_domain_crossing_nodes
+                0x00000000ffff5e12        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.usb_nodes
+                0x00000000ffff5e1a       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.dp_audio_video_ref_nodes
+                0x00000000ffff5e3a       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_mux_div_div_gate_nodes
+                0x00000000ffff5e5a       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_mux_div_unused_gate_nodes
+                0x00000000ffff5e7a       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_mux_div_gate_nodes
+                0x00000000ffff5e92       0x18 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_mux_div_nodes
+                0x00000000ffff5eaa       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.acpu_nodes
+                0x00000000ffff5eba       0x10 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_pll_system_nodes
+                0x00000000ffff5eca        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_pll_post_src_nodes
+                0x00000000ffff5ed2        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_pll_int_nodes
+                0x00000000ffff5eda        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_pll_half_nodes
+                0x00000000ffff5ee2        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_pll_pre_src_nodes
+                0x00000000ffff5eea        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.ignore_unused_pll_nodes
+                0x00000000ffff5ef2        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.generic_pll_nodes
+                0x00000000ffff5efa        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .data.crash_console_triggered
+                0x00000000ffff5f02        0x1 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .data.ext_clocks
+                0x00000000ffff5f03      0x5e0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+                0x00000000ffff64e3                __DATA_END__ = .
+
+.igot.plt       0x00000000ffff64e8        0x0
+ .igot.plt      0x00000000ffff64e8        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+
+.rela.dyn       0x00000000ffff64e8        0x0
+                0x00000000ffff64e8                __RELA_START__ = .
+ *(SORT_BY_ALIGNMENT(.rela*))
+ .rela.iplt     0x00000000ffff64e8        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .rela.text.asm.bl31_entrypoint
+                0x00000000ffff64e8        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .rela.text.asm.sync_exception_handler
+                0x00000000ffff64e8        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .rela.text.asm.get_cpu_ops_ptr
+                0x00000000ffff64e8        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .rela.text     0x00000000ffff64e8        0x0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+                0x00000000ffff64e8                __RELA_END__ = .
+
+.stacks         0x00000000ffff6500     0x1100
+                0x00000000ffff6500                __STACKS_START__ = .
+ *(SORT_BY_ALIGNMENT(.tzfw_normal_stacks))
+ .tzfw_normal_stacks
+                0x00000000ffff6500     0x1100 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+                0x00000000ffff7600                __STACKS_END__ = .
+
+.bss            0x00000000ffff7600      0xfe0
+                0x00000000ffff7600                __BSS_START__ = .
+ *(SORT_BY_ALIGNMENT(.bss*))
+ .bss           0x00000000ffff7600      0xf90 /tmp/ccPtnAi6.ltrans0.ltrans.o
+                0x00000000ffff7608                console_list
+                0x00000000ffff8130                per_world_context
+                0x00000000ffff8150                rt_svc_descs_indices
+                0x00000000ffff82f0                mmu_cfg_params
+                0x00000000ffff8340                percpu_data
+ .bss.pm_ctx    0x00000000ffff8590       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .bss.ipi_irq_flag
+                0x00000000ffff85b0        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .bss.pm_up     0x00000000ffff85b4        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+ .bss.suspend_mode
+                0x00000000ffff85b8        0x4 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ *(SORT_BY_ALIGNMENT(COMMON))
+                0x00000000ffff85c0                . = ALIGN (0x40)
+ *fill*         0x00000000ffff85bc        0x4 
+                0x00000000ffff85c0                __PMF_TIMESTAMP_START__ = .
+ *(SORT_BY_ALIGNMENT(.pmf_timestamp_array))
+                0x00000000ffff85c0                . = ALIGN (0x40)
+                0x00000000ffff85c0                __PMF_PERCPU_TIMESTAMP_END__ = .
+                0x0000000000000000                __PERCPU_TIMESTAMP_SIZE__ = ABSOLUTE ((. - __PMF_TIMESTAMP_START__))
+                0x00000000ffff85c0                . = (. + (__PERCPU_TIMESTAMP_SIZE__ * 0x3))
+                0x00000000ffff85c0                __PMF_TIMESTAMP_END__ = .
+                0x00000000ffff85c0                . = ALIGN (0x10)
+                0x00000000ffff85c0                __BASE_XLAT_TABLE_START__ = .
+ *(SORT_BY_ALIGNMENT(.base_xlat_table))
+ .base_xlat_table
+                0x00000000ffff85c0       0x20 /tmp/ccPtnAi6.ltrans0.ltrans.o
+                0x00000000ffff85e0                __BASE_XLAT_TABLE_END__ = .
+                0x00000000ffff85e0                __BSS_END__ = .
+
+.xlat_table     0x00000000ffff9000     0x5000
+                0x00000000ffff9000                __XLAT_TABLE_START__ = .
+ *(SORT_BY_ALIGNMENT(.xlat_table))
+ .xlat_table    0x00000000ffff9000     0x5000 /tmp/ccPtnAi6.ltrans0.ltrans.o
+                0x00000000ffffe000                __XLAT_TABLE_END__ = .
+
+.coherent_ram   0x00000000ffffe000     0x1000
+                0x00000000ffffe000                __COHERENT_RAM_START__ = .
+ *(SORT_BY_ALIGNMENT(.bakery_lock))
+ .bakery_lock   0x00000000ffffe000       0x20 /tmp/ccPtnAi6.ltrans0.ltrans.o
+ .bakery_lock   0x00000000ffffe020        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+                0x00000000ffffe020                pm_client_secure_lock
+ .bakery_lock   0x00000000ffffe028        0x8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+ *(SORT_BY_ALIGNMENT(.tzfw_coherent_mem))
+ .tzfw_coherent_mem
+                0x00000000ffffe030       0x40 /tmp/ccPtnAi6.ltrans0.ltrans.o
+                0x00000000ffffe070                __COHERENT_RAM_END_UNALIGNED__ = .
+                0x00000000fffff000                . = ALIGN (0x1000)
+ *fill*         0x00000000ffffe070      0xf90 
+                0x00000000fffff000                __COHERENT_RAM_END__ = .
+                0x00000000fffff000                __RW_END__ = .
+                0x00000000fffff000                __BL31_END__ = .
+                0x0000000000000001                ASSERT ((. <= 0x100000000), BL31 image has exceeded its limit.)
+                0x00000000fffff000                RAM_REGION_END = .
+
+/DISCARD/
+ *(SORT_BY_ALIGNMENT(.dynsym) SORT_BY_ALIGNMENT(.dynstr) SORT_BY_ALIGNMENT(.hash) SORT_BY_ALIGNMENT(.gnu.hash))
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_context_mgmt.o
+LOAD /tmp/ccPtnAi6.ltrans0.ltrans.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_main.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_traps.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/interrupt_mgmt.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_fixup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_wrappers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_svc.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/tf_log.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cci.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/dcc_console.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/gicdv2_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/gicv2_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/gicv2_main.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/multi_console.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/delay_timer.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/generic_delay_timer.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/popcountdi2.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/popcountsi2.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/errata_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/errata_report.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context_mgmt.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data_array.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/simd_ctx.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/mpam.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/pmuv3.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spe.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_addresses.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_empty_tree.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_ro.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_rw.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_strerror.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_sw.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/fdt_wip.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bakery_lock_coherent.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_main.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_mem_protect.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_off.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_on.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_setup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_suspend.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_system_off.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/xlat_tables_arch.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/xlat_tables_context.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/xlat_tables_core.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/xlat_tables_utils.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/arm_cci.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/arm_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_bl_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_gicv2.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_gicv2_base.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_log_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_psci_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/ipi.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/ipi_mailbox_svc.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_console.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_fdt.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_startup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_common.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_zynqmp_setup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/custom_sip_svc.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_psci.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_topology.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/plat_zynqmp.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/sip_svc_setup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_ipi.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/arm_arch_svc_setup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/std_svc_setup.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libfdt.a
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a
+LOAD /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a
+OUTPUT(/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31.elf elf64-littleaarch64)
+LOAD linker stubs
+
+.comment        0x0000000000000000       0x20
+ .comment       0x0000000000000000       0x21 /tmp/ccPtnAi6.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x20 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_svc_main.o)
+                                         0x21 (size before relaxing)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(zynqmp_pm_api_sys.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_pinctrl.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_ioctl.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_api_clock.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_client.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libpm.a(pm_ipi.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memcpy.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memmove.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(printf.o)
+ .comment       0x0000000000000020       0x21 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/lib/libc.a(memset.o)
+
+.debug_frame    0x0000000000000000      0xac0
+ .debug_frame   0x0000000000000000       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/bl31_entrypoint.o
+ .debug_frame   0x0000000000000040       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_reporting.o
+ .debug_frame   0x0000000000000080      0x1f0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/runtime_exceptions.o
+ .debug_frame   0x0000000000000270       0x88 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/debug.o
+ .debug_frame   0x00000000000002f8       0xd0 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cdns_console.o
+ .debug_frame   0x00000000000003c8      0x118 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cache_helpers.o
+ .debug_frame   0x00000000000004e0       0xe8 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/misc_helpers.o
+ .debug_frame   0x00000000000005c8       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/aem_generic.o
+ .debug_frame   0x0000000000000620       0x88 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cortex_a53.o
+ .debug_frame   0x00000000000006a8       0x70 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_helpers.o
+ .debug_frame   0x0000000000000718       0x70 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/context.o
+ .debug_frame   0x0000000000000788       0x28 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/cpu_data.o
+ .debug_frame   0x00000000000007b0       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/spinlock.o
+ .debug_frame   0x00000000000007f0       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/psci_helpers.o
+ .debug_frame   0x0000000000000848       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/enable_mmu.o
+ .debug_frame   0x00000000000008a0       0x58 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/crash_console_helpers.o
+ .debug_frame   0x00000000000008f8      0x100 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_helpers.o
+ .debug_frame   0x00000000000009f8       0x40 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/platform_mp_stack.o
+ .debug_frame   0x0000000000000a38       0x88 /home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/build/mcuboot/tfa/zynqmp/release/bl31/zynqmp_helpers.o

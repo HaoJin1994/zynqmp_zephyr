@@ -1,0 +1,2 @@
+# Load Zephyr board Kconfig descriptions.
+osource "/home/ubuntu/zephyrproject/zephyr/boards/amd/zynqmp_apu/Kconfig"

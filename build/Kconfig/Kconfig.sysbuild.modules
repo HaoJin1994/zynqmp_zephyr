@@ -49,3 +49,6 @@ config ZEPHYR_MCUBOOT_MODULE
 config ZEPHYR_TRUSTED_FIRMWARE_A_MODULE
    bool
    default y
+config ZEPHYR_ZCBOR_MODULE
+   bool
+   default y

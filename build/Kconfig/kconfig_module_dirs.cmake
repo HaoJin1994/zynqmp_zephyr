@@ -16,3 +16,4 @@ list(APPEND kconfig_env_dirs ZEPHYR_QUICKLOGIC_MODULE_DIR=/home/ubuntu/zephyrpro
 list(APPEND kconfig_env_dirs ZEPHYR_LITTLEFS_MODULE_DIR=/home/ubuntu/zephyrproject/modules/fs/littlefs)
 list(APPEND kconfig_env_dirs ZEPHYR_MCUBOOT_MODULE_DIR=/home/ubuntu/zephyrproject/bootloader/mcuboot)
 list(APPEND kconfig_env_dirs ZEPHYR_TRUSTED_FIRMWARE_A_MODULE_DIR=/home/ubuntu/zephyrproject/modules/tee/tf-a/trusted-firmware-a)
+list(APPEND kconfig_env_dirs ZEPHYR_ZCBOR_MODULE_DIR=/home/ubuntu/zephyrproject/modules/lib/zcbor)

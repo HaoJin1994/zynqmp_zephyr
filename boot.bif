@@ -1,0 +1,21 @@
+// ZynqMP (ZCU106) bootgen BIF: FSBL + PMUFW + PL bit + TF-A BL31 + MCUboot(BL33)
+// MCUboot runs from DDR 0x0 (PRELOADED_BL33_BASE=0x0, zephyr,sram = /memory@0),
+// in RAM_LOAD mode, loading the signed app image from QSPI slot0 (0x2000000).
+//
+// Build BOOT.BIN from this project directory:
+//   bootgen -arch zynqmp -image boot.bif -o BOOT.BIN -w
+//
+// FSBL / PMUFW / bitstream come from the Vivado/Vitis hardware platform export
+// (replace the paths below with your own). BL31 and MCUboot come from this build.
+// The signed app image (build/zcu106_sample/zephyr/zephyr.signed.bin) is NOT part
+// of BOOT.BIN; program it to QSPI offset 0x2000000 separately.
+
+//arch = zynqmp; split = false; format = BIN
+the_ROM_image:
+{
+    [bootloader, destination_cpu = a53-0] /path/to/fsbl.elf
+    [destination_cpu = pmu] /path/to/pmufw.elf
+    [destination_device = pl] /path/to/design_1_wrapper.bit
+    [destination_cpu = a53-0, exception_level = el-3, trustzone] build/mcuboot/tfa/zynqmp/release/bl31/bl31.elf
+    [destination_cpu = a53-0, exception_level = el-2, load = 0x0] build/mcuboot/zephyr/zephyr.elf
+}
