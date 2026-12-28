@@ -12994,7 +12994,7 @@ bss             0x0000000010067000   0x14e8e0
  *(SORT_BY_ALIGNMENT(.kernel_bss.*))
                 0x00000000101b58e0                __bss_end = ALIGN (0x8)
 
-noinit          0x00000000101b58e0    0x486a0
+noinit          0x00000000101b58e0    0x4bea0
  *(SORT_BY_ALIGNMENT(.noinit))
  *(SORT_BY_ALIGNMENT(.noinit.*))
  .noinit."CMAKE_SOURCE_DIR/src/shell_uart1_cmd.c".1
@@ -13010,69 +13010,69 @@ noinit          0x00000000101b58e0    0x486a0
                 0x00000000101bf0e0      0x320 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_mgmt.c.obj)
                 0x00000000101bf0e0                mgmt_stack
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_tc.c".1
-                0x00000000101bf400      0x800 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_tc.c.obj)
+                0x00000000101bf400     0x4000 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_tc.c.obj)
                 0x00000000101bf400                rx_stack
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/tcp.c".0
-                0x00000000101bfc00     0x2000 zephyr/subsys/net/ip/libsubsys__net__ip.a(tcp.c.obj)
+                0x00000000101c3400     0x2000 zephyr/subsys/net/ip/libsubsys__net__ip.a(tcp.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/net/lib/zperf/zperf_common.c".0
-                0x00000000101c1c00      0x800 zephyr/subsys/net/lib/zperf/libzperf.a(zperf_common.c.obj)
-                0x00000000101c1c00                zperf_work_q_stack
+                0x00000000101c5400      0x800 zephyr/subsys/net/lib/zperf/libzperf.a(zperf_common.c.obj)
+                0x00000000101c5400                zperf_work_q_stack
  .noinit."WEST_TOPDIR/zephyr/subsys/net/conn_mgr/conn_mgr_monitor.c".0
-                0x00000000101c2400      0x200 zephyr/subsys/net/conn_mgr/libsubsys__net__conn_mgr.a(conn_mgr_monitor.c.obj)
+                0x00000000101c5c00      0x200 zephyr/subsys/net/conn_mgr/libsubsys__net__conn_mgr.a(conn_mgr_monitor.c.obj)
  .noinit."WEST_TOPDIR/zephyr/kernel/init.c".2
-                0x00000000101c2600     0x4000 zephyr/kernel/libkernel.a(init.c.obj)
-                0x00000000101c2600                z_interrupt_stacks
+                0x00000000101c5e00     0x4000 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000101c5e00                z_interrupt_stacks
  .noinit."WEST_TOPDIR/zephyr/kernel/init.c".1
-                0x00000000101c6600     0x4000 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000101c9e00     0x4000 zephyr/kernel/libkernel.a(init.c.obj)
  .noinit."WEST_TOPDIR/zephyr/kernel/init.c".0
-                0x00000000101ca600     0x1000 zephyr/kernel/libkernel.a(init.c.obj)
-                0x00000000101ca600                z_main_stack
+                0x00000000101cde00     0x1000 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000101cde00                z_main_stack
  .noinit."WEST_TOPDIR/zephyr/kernel/system_work_q.c".0
-                0x00000000101cb600     0x1000 zephyr/kernel/libkernel.a(system_work_q.c.obj)
+                0x00000000101cee00     0x1000 zephyr/kernel/libkernel.a(system_work_q.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/shell/backends/shell_uart.c".kheap_buf_shell_uart_history_heap
-                0x00000000101cc600      0x200 zephyr/libzephyr.a(shell_uart.c.obj)
-                0x00000000101cc600                kheap_shell_uart_history_heap
+                0x00000000101cfe00      0x200 zephyr/libzephyr.a(shell_uart.c.obj)
+                0x00000000101cfe00                kheap_shell_uart_history_heap
  .noinit."WEST_TOPDIR/zephyr/lib/libc/common/source/stdlib/malloc.c".0
-                0x00000000101cc800     0x4000 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+                0x00000000101d0000     0x4000 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/fs/fat_fs.c".k_mem_slab_buf_fatfs_filep_pool
-                0x00000000101d0800      0x230 zephyr/subsys/fs/libsubsys__fs.a(fat_fs.c.obj)
-                0x00000000101d0800                _k_mem_slab_buf_fatfs_filep_pool
+                0x00000000101d4000      0x230 zephyr/subsys/fs/libsubsys__fs.a(fat_fs.c.obj)
+                0x00000000101d4000                _k_mem_slab_buf_fatfs_filep_pool
  .noinit."WEST_TOPDIR/zephyr/subsys/fs/fat_fs.c".k_mem_slab_buf_fatfs_dirp_pool
-                0x00000000101d0a30      0x280 zephyr/subsys/fs/libsubsys__fs.a(fat_fs.c.obj)
-                0x00000000101d0a30                _k_mem_slab_buf_fatfs_dirp_pool
+                0x00000000101d4230      0x280 zephyr/subsys/fs/libsubsys__fs.a(fat_fs.c.obj)
+                0x00000000101d4230                _k_mem_slab_buf_fatfs_dirp_pool
  .noinit."WEST_TOPDIR/zephyr/subsys/fs/littlefs_fs.c".kheap_buf_file_cache_heap
-                0x00000000101d0cb0      0x180 zephyr/subsys/fs/libsubsys__fs.a(littlefs_fs.c.obj)
+                0x00000000101d44b0      0x180 zephyr/subsys/fs/libsubsys__fs.a(littlefs_fs.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/fs/littlefs_fs.c".k_mem_slab_buf_lfs_dir_pool
-                0x00000000101d0e30       0xe0 zephyr/subsys/fs/libsubsys__fs.a(littlefs_fs.c.obj)
+                0x00000000101d4630       0xe0 zephyr/subsys/fs/libsubsys__fs.a(littlefs_fs.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/fs/littlefs_fs.c".k_mem_slab_buf_file_data_pool
-                0x00000000101d0f10      0x220 zephyr/subsys/fs/libsubsys__fs.a(littlefs_fs.c.obj)
+                0x00000000101d4710      0x220 zephyr/subsys/fs/libsubsys__fs.a(littlefs_fs.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/mgmt/mcumgr/transport/src/smp.c".2
-                0x00000000101d1130     0x1000 zephyr/subsys/mgmt/mcumgr/transport/libsubsys__mgmt__mcumgr__transport.a(smp.c.obj)
+                0x00000000101d4930     0x1000 zephyr/subsys/mgmt/mcumgr/transport/libsubsys__mgmt__mcumgr__transport.a(smp.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/mgmt/mcumgr/transport/src/smp.c".1
-                0x00000000101d2130       0x70 zephyr/subsys/mgmt/mcumgr/transport/libsubsys__mgmt__mcumgr__transport.a(smp.c.obj)
+                0x00000000101d5930       0x70 zephyr/subsys/mgmt/mcumgr/transport/libsubsys__mgmt__mcumgr__transport.a(smp.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_pkt.c".3
-                0x00000000101d21a0    0x10000 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
+                0x00000000101d59a0    0x10000 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_pkt.c".2
-                0x00000000101e21a0     0x1c00 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
+                0x00000000101e59a0     0x1c00 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_pkt.c".1
-                0x00000000101e3da0    0x10000 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
+                0x00000000101e75a0    0x10000 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_pkt.c".0
-                0x00000000101f3da0     0x1c00 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
+                0x00000000101f75a0     0x1c00 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_pkt.c".k_mem_slab_buf_tx_pkts
-                0x00000000101f59a0     0x3400 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
-                0x00000000101f59a0                _k_mem_slab_buf_tx_pkts
+                0x00000000101f91a0     0x3400 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
+                0x00000000101f91a0                _k_mem_slab_buf_tx_pkts
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_pkt.c".k_mem_slab_buf_rx_pkts
-                0x00000000101f8da0     0x3400 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
-                0x00000000101f8da0                _k_mem_slab_buf_rx_pkts
+                0x00000000101fc5a0     0x3400 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_pkt.c.obj)
+                0x00000000101fc5a0                _k_mem_slab_buf_rx_pkts
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/tcp.c".k_mem_slab_buf_tcp_conns_slab
-                0x00000000101fc1a0     0x1800 zephyr/subsys/net/ip/libsubsys__net__ip.a(tcp.c.obj)
+                0x00000000101ff9a0     0x1800 zephyr/subsys/net/ip/libsubsys__net__ip.a(tcp.c.obj)
  .noinit."WEST_TOPDIR/zephyr/kernel/mempool.c".kheap_buf__system_heap
-                0x00000000101fd9a0      0x328 zephyr/kernel/libkernel.a(mempool.c.obj)
-                0x00000000101fd9a0                kheap__system_heap
+                0x00000000102011a0      0x328 zephyr/kernel/libkernel.a(mempool.c.obj)
+                0x00000000102011a0                kheap__system_heap
  .noinit."WEST_TOPDIR/zephyr/subsys/net/ip/net_mgmt.c".1
-                0x00000000101fdcc8      0x1b8 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_mgmt.c.obj)
+                0x00000000102014c8      0x1b8 zephyr/subsys/net/ip/libsubsys__net__ip.a(net_mgmt.c.obj)
  .noinit."CMAKE_SOURCE_DIR/src/shell_uart1_cmd.c".0
-                0x00000000101fde80      0x100 app/libapp.a(shell_uart1_cmd.c.obj)
+                0x0000000010201680      0x100 app/libapp.a(shell_uart1_cmd.c.obj)
                 0x0000000020000000                __kernel_ram_end = 0x20000000
                 0x000000000ff9e000                __kernel_ram_size = (__kernel_ram_end - __kernel_ram_start)
 
@@ -13092,13 +13092,13 @@ noinit          0x00000000101b58e0    0x486a0
  .intList       0x00000000ffff8128       0x18 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
 
 .last_ram_section
-                0x00000000101fdf80       0x80
-                0x00000000101fe000                . = ALIGN (_region_min_align)
- *fill*         0x00000000101fdf80       0x80 
-                0x00000000101fe000                _image_ram_end = .
-                0x000000000019c000                _image_ram_size = (_image_ram_end - _image_ram_start)
-                0x00000000101fe000                _end = .
-                0x00000000101fe000                z_mapped_end = .
+                0x0000000010201780      0x880
+                0x0000000010202000                . = ALIGN (_region_min_align)
+ *fill*         0x0000000010201780      0x880 
+                0x0000000010202000                _image_ram_end = .
+                0x00000000001a0000                _image_ram_size = (_image_ram_end - _image_ram_start)
+                0x0000000010202000                _end = .
+                0x0000000010202000                z_mapped_end = .
 
 .stab
  *(SORT_BY_ALIGNMENT(.stab))
@@ -15699,8 +15699,8 @@ RetainedMem     0x00000000fffc0000        0x0
                 0x0000000000000000                __RetainedMem_size = (__RetainedMem_end - __RetainedMem_start)
                 0x00000000fffc0000                __RetainedMem_load_start = LOADADDR (RetainedMem)
 
-.last_section   0x00000000101fe000        0x0
+.last_section   0x0000000010202000        0x0
  *(SORT_BY_ALIGNMENT(.last_section))
-                0x00000000001fe000                _flash_used = ((LOADADDR (.last_section) + SIZEOF (.last_section)) - __rom_region_start)
+                0x0000000000202000                _flash_used = ((LOADADDR (.last_section) + SIZEOF (.last_section)) - __rom_region_start)
 OUTPUT(zephyr/zephyr_pre0.elf elf64-littleaarch64)
 LOAD linker stubs

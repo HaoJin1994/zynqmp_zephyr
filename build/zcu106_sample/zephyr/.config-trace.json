@@ -1866,7 +1866,7 @@
     "CONFIG_MCUBOOT_IMGTOOL_SIGN_VERSION",
     "y",
     "string",
-    "1.0.1",
+    "1.0.2",
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/ota/ota.conf",
@@ -2411,22 +2411,22 @@
     "CONFIG_NET_TX_STACK_SIZE",
     "y",
     "int",
-    "2048",
+    "8192",
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      64
+      66
     ]
   ],
   [
     "CONFIG_NET_RX_STACK_SIZE",
     "y",
     "int",
-    "2048",
+    "16384",
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      65
+      67
     ]
   ],
   [
@@ -6934,7 +6934,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      84
+      86
     ]
   ],
   [
@@ -9667,7 +9667,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      82
+      84
     ]
   ],
   [
@@ -12851,7 +12851,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      79
+      81
     ]
   ],
   [
@@ -12895,7 +12895,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      78
+      80
     ]
   ],
   [
@@ -13185,7 +13185,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      75
+      77
     ]
   ],
   [
@@ -13196,7 +13196,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      76
+      78
     ]
   ],
   [
@@ -13207,7 +13207,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      69
+      71
     ]
   ],
   [
@@ -13218,7 +13218,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      74
+      76
     ]
   ],
   [
@@ -13248,7 +13248,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      68
+      70
     ]
   ],
   [
@@ -13503,7 +13503,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      81
+      83
     ]
   ],
   [
@@ -14117,7 +14117,7 @@
     "assign",
     [
       "/home/ubuntu/work/zynqmp_zcu106_zephyr/zcu106_sample/modules/net/net.conf",
-      83
+      85
     ]
   ],
   [
